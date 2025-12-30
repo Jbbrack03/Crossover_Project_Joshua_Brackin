@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Bb Football Scouting J.D.O.O.",
+    "cost_usd": 823.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian football/soccer talent scouting and recruitment services company.",
+    "needs_correction": true,
+    "research_notes": "BB Football Scouting j.d.o.o. is a Croatian micro enterprise registered for sports activities (code 93190). As a talent scouting service for football players, this is a recruitment/HR-related function rather than general G&A."
+  },
+  {
+    "vendor_name": "Boe Croatia D.O.O.",
+    "cost_usd": 814.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Real estate and parking garage management company specializing in property management services.",
+    "needs_correction": true,
+    "research_notes": "BOE Croatia d.o.o. is a subsidiary of BOE REAL ESTATE from Austria, specializing in parking garage and real estate management. They manage over 93 garages with 31,900+ parking spaces across Austria, Hungary, Slovakia and Croatia. Registered activity is 'Property management for a fee or on a contract basis' (code 68.32). Should be classified under Facilities & Real Estate."
+  },
+  {
+    "vendor_name": "Potomac D.O.O.",
+    "cost_usd": 806.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian fashion company producing luxury silk neckties, scarves, and accessories under the CROATA brand.",
+    "needs_correction": false,
+    "research_notes": "Potomac Group d.o.o. (also known as CROATA) is a Croatian fashion company established in 1990, designing and producing prestigious silk products including neckties, scarves, women's shawls, and accessories. Known for handcrafted luxury items inspired by Croatian cultural heritage. G&A is appropriate for corporate gifting/promotional merchandise."
+  },
+  {
+    "vendor_name": "President Hotel And Tower Co., Ltd",
+    "cost_usd": 803.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Bangkok-based hotel and accommodation company operating traveler lodging facilities.",
+    "needs_correction": false,
+    "research_notes": "President Hotel and Tower Company Limited is located at 971 Phloen Chit Road, Pathum Wan, Bangkok, Thailand. The company operates in the Traveler Accommodation industry. Related properties include Grand President Bangkok and Royal President Bangkok. Classification is correct."
+  },
+  {
+    "vendor_name": "Friends Sports Club",
+    "cost_usd": 797.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Social sports club offering recreational sports activities and event facilities.",
+    "needs_correction": false,
+    "research_notes": "Friends Sports Club appears to be a social/cultural sports club. One location in Chennai, India offers outdoor catering services. Another location specializes in horse riding, show jumping, and sports academies (tennis, volleyball, pickleball). Likely used for team-building events or corporate entertainment. G&A classification is appropriate."
+  },
+  {
+    "vendor_name": "The Cycle Gap Adyar",
+    "cost_usd": 765.0,
+    "current_department": "HR & People",
+    "verified_department": "G&A",
+    "verified_description": "Restaurant and bar (restrobar) venue in Adyar, Chennai offering food, drinks, and entertainment.",
+    "needs_correction": true,
+    "research_notes": "The Cycle Gap is NOT a cycle-to-work scheme provider. It is an F&B-Nightlife outlet (restaurant and bar) located in Adyar, Chennai, India. Serves Andhra, North Indian, Italian, Continental, Pan Asian, and Oriental cuisines. Features live music, DJs, and karaoke. Should be G&A for corporate entertainment/dining, not HR & People."
+  },
+  {
+    "vendor_name": "Klg - Kalra Legal Group",
+    "cost_usd": 681.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK-based boutique employment law firm providing specialist legal and HR advisory services.",
+    "needs_correction": false,
+    "research_notes": "Kalra Legal Group (KLG) is a boutique digital law firm based in Maidenhead, Berkshire, UK. Specializes exclusively in employment law, providing legal and HR advice to businesses and individuals. Services include HR support, workplace discipline, employment disputes, discrimination cases, settlement agreements, and redundancy. Rated 4.9/5 with 286 reviews."
+  },
+  {
+    "vendor_name": "Kilgannon & Partners Llp",
+    "cost_usd": 681.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK employment law and immigration law firm providing professional legal and HR support services.",
+    "needs_correction": false,
+    "research_notes": "Kilgannon & Partners LLP (OC425271) is a UK law firm incorporated in 2018, headquartered in Godalming, Surrey. Specializes in employment law and HR, serving business owners, HR professionals, and individuals. Also trades as Springhouse Solicitors and Just Employment Solicitors. SRA-authorized for litigation, rights of audience, and other legal activities."
+  },
+  {
+    "vendor_name": "Uk Postbox Limited",
+    "cost_usd": 670.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Virtual mail forwarding and postal management service providing UK addresses and mail handling.",
+    "needs_correction": false,
+    "research_notes": "UK Postbox is the first UK-based Online Post Office, offering virtual UK addresses and mail management services. Users can have mail opened, forwarded, shredded, or recycled. Features include cloud integration, cheque deposit services, and shop-and-ship forwarding. Used by over 10,000 individuals and businesses worldwide. Trustpilot rating 4.5/5."
+  },
+  {
+    "vendor_name": "Catering Ivic D.O.O.",
+    "cost_usd": 669.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian catering and banquet services company providing food and event services for corporate and private functions.",
+    "needs_correction": false,
+    "research_notes": "Catering Ivic d.o.o. is a professional catering company in Zagreb, Croatia. Provides food supply services for events including business promotions, product presentations, weddings, and corporate receptions. Can cater for 10 to 2,500 people. Also offers event consulting, equipment rental, and venue services at Laduc estate."
+  },
+  {
+    "vendor_name": "Blink Events",
+    "cost_usd": 664.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Event management and planning company providing corporate event, activation, and entertainment services.",
+    "needs_correction": false,
+    "research_notes": "There are multiple Blink Events companies globally. Blink Experience is a GCC-based event management company with 21+ years experience. Blink! Events & Entertainment is Singapore-based with 18+ years in events management, serving automotive, property, healthcare, and media clients. All provide corporate event services fitting G&A classification."
+  },
+  {
+    "vendor_name": "Grafo-Jan",
+    "cost_usd": 662.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian graphic design and printing services company providing design, prepress, and digital printing.",
+    "needs_correction": false,
+    "research_notes": "Grafo-Jan is a Zagreb-based company specializing in graphic design (grafoicko oblikovanje), graphic preparation, film exposure, CTP plates, digital printing, and large format printing. Located at Medarska 56a, Zagreb. General administrative/office services vendor - classification is correct."
+  },
+  {
+    "vendor_name": "Mesa Verde",
+    "cost_usd": 662.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Restaurant, hospitality, or business services company (likely corporate dining or entertainment venue).",
+    "needs_correction": false,
+    "research_notes": "Multiple Mesa Verde companies exist. Mesa Verde Enterprises Inc. provides Accommodation, Food Services, Business Support Services, and Office Administrative Services. Mesa Verde Restaurant (Santa Barbara) is an organic vegan restaurant. Without more specific context, G&A is appropriate for corporate dining/entertainment or general business services."
+  },
+  {
+    "vendor_name": "Pixsy Inc",
+    "cost_usd": 613.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "AI-powered image copyright protection and enforcement service for photographers and creatives.",
+    "needs_correction": false,
+    "research_notes": "Pixsy, Inc. was founded by photographers in 2014 to protect image copyrights. Provides AI-powered image monitoring, copyright registration, takedown notices, and legal enforcement services. Used by 200,000+ photographers and companies including The New York Times. Awarded 'Top 10 IP Management Service Companies 2021'. Legal classification is correct for copyright/IP protection."
+  },
+  {
+    "vendor_name": "Dun & Bradstreet D.O.O.",
+    "cost_usd": 610.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Business intelligence and credit analytics provider offering company data, risk assessment, and compliance solutions.",
+    "needs_correction": false,
+    "research_notes": "Dun & Bradstreet is a global leader in business data and analytics with nearly two centuries of expertise. The Croatian subsidiary (D.O.O.) provides business intelligence, credit risk assessment, supply chain analytics, and compliance solutions. Maintains extensive business directory with company profiles, financials, and contacts. Finance & Accounting classification is correct."
+  },
+  {
+    "vendor_name": "Induslaw",
+    "cost_usd": 596.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Top-tier Indian full-service law firm providing corporate, M&A, litigation, and regulatory legal services.",
+    "needs_correction": false,
+    "research_notes": "CMS INDUSLAW (formerly IndusLaw) is the 7th largest law firm in India, founded in 2000. Has 60+ partners and 400+ lawyers across Bengaluru, Chennai, Delhi, Gurugram, Hyderabad, and Mumbai. Practice areas include banking, capital markets, M&A, PE, IP, litigation, real estate, and tax. Recently joined CMS global law network. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Trans-Agram Obrt Za Dostavu",
+    "cost_usd": 581.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian courier and delivery service providing urgent city delivery in the Zagreb metropolitan area.",
+    "needs_correction": false,
+    "research_notes": "Trans-Agram is a courier service founded in 2012, specializing in urgent city delivery in Zagreb. First service in Zagreb for door-to-door mail and package delivery. Currently employs around 15 workers and uses scooters, cars, pick-ups, and vans with 45-minute arrival times. Located in Zapresic, Zagreb County. G&A classification is appropriate for courier/mail services."
+  },
+  {
+    "vendor_name": "Landu Law Solicitors",
+    "cost_usd": 568.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK employment law firm specializing in legal services for employees and senior executives.",
+    "needs_correction": false,
+    "research_notes": "Most likely refers to Landau Law, a nationally recognized UK employment law firm. Exclusively represents employees, senior executives, and high-profile individuals in employment matters. Over 30 years experience, 25,000+ clients served. Offers no-win-no-fee arrangements. SRA-regulated. Based near Tower Hill and Liverpool Street, London. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Arena Center Zagreb D.O.O.",
+    "cost_usd": 567.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Operator of Arena Centar, Zagreb's largest shopping and entertainment center complex.",
+    "needs_correction": false,
+    "research_notes": "Arena Center Zagreb d.o.o. operates Arena Centar, the largest 4th generation shopping/entertainment center in Zagreb. Located near Arena Zagreb sports hall. Features 200+ shops, multiplex cinema, wellness center, restaurants, 3,000 free parking spots. Shared services with Arena Zagreb arena. Facilities & Real Estate classification is correct for venue/property operations."
+  },
+  {
+    "vendor_name": "Obrt Za Ugostiteljstvo Mirakul",
+    "cost_usd": 565.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian hospitality trade business providing restaurant, catering, or food service operations.",
+    "needs_correction": false,
+    "research_notes": "Obrt za ugostiteljstvo MIRAKUL is a hospitality business owned by Ivan Condic-Bijader in Split, Croatia. 'Obrt za ugostiteljstvo' translates to hospitality/catering craft business. Listed under restaurants/taverns/pizzerias category. G&A is appropriate for corporate dining/catering services."
+  },
+  {
+    "vendor_name": "Oakberry Jr D.O.O.",
+    "cost_usd": 535.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian franchise of OAKBERRY acai bowl restaurant chain serving healthy fast-food options.",
+    "needs_correction": false,
+    "research_notes": "OAKBERRY is a global acai brand from Brazil operating in Croatia with locations in Zagreb and Split. Oakberry Jr D.O.O. appears to be the Croatian franchise entity. Offers healthy acai bowls, smoothies, and superfoods. G&A classification is appropriate for corporate dining/food services."
+  },
+  {
+    "vendor_name": "Tau On-Line D.O.O.",
+    "cost_usd": 534.0,
+    "current_department": "IT & Security",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian IT company operating MojPosao, the leading job board and recruitment platform in Croatia.",
+    "needs_correction": true,
+    "research_notes": "Tau on-line d.o.o. operates MojPosao, Croatia's leading job advertising and recruitment portal since 2000. Used by 60,000+ companies with 2,000+ daily job postings and 1.87 million monthly visits. Part of Alma Career (Finnish Alma Media group) since 2012. While technically an IT company, its primary service is recruitment/job advertising, making HR & People more appropriate."
+  },
+  {
+    "vendor_name": "Magic Mountain Saloon",
+    "cost_usd": 524.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Melbourne CBD Thai restaurant and bar venue offering dining, drinks, and private event spaces.",
+    "needs_correction": false,
+    "research_notes": "Magic Mountain Saloon is a three-level Thai restaurant and bar at 62 Little Collins Street, Melbourne CBD, Australia. Features neon-lit ambiance, Thai cuisine by Chef Karen Batson, cocktail bar, DJ nights, and function spaces. Open Tuesday-Saturday with 3am closing. Rated 4.2/5 on Tripadvisor. G&A classification appropriate for corporate entertainment/dining venue."
+  },
+  {
+    "vendor_name": "Hotel Zonar",
+    "cost_usd": 523.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Modern 4-star hotel in Zagreb, Croatia with 299 rooms and rooftop pool, operated by Maistra.",
+    "needs_correction": false,
+    "research_notes": "Hotel Zonar Zagreb is a 4-star hotel operated by Maistra, located in one of Zagreb's tallest buildings. Features 299 rooms across 19 floors, rooftop swimming pool with panoramic views, gym, 9 conference rooms, and multiple restaurants/bars. Near Dom Sportova Sports Arena. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Roto Dinamic D.O.O.",
+    "cost_usd": 512.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian beverage distribution company providing soft drinks, alcoholic beverages, and HoReCa supplies.",
+    "needs_correction": false,
+    "research_notes": "Roto Dinamic d.o.o. is NOT a printing company. It is Croatia's leading beverage distributor, founded in 1992 in Samobor. Operates 16 sales centers, 26 retail outlets, 32,000+ sqm warehouse space, and 140 delivery vehicles serving 8,000+ customers daily. Distributes soft drinks, alcoholic beverages, and HoReCa equipment. Part of Fortenova Group. G&A is appropriate for office beverage/supply services."
+  }
+]

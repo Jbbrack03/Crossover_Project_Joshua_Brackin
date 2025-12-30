@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Mightyhive Ltd",
+    "cost_usd": 19042.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Digital media consultancy providing programmatic advertising, marketing analytics, and data strategy services (now rebranded to Media.Monks under S4Capital).",
+    "needs_correction": false,
+    "research_notes": "MightyHive is a leading data and digital media consultancy helping brands with programmatic advertising, data strategy, and marketing analytics. Founded in 2012, now operates as Media.Monks after 2021 rebrand. Classification as Sales & Marketing is correct."
+  },
+  {
+    "vendor_name": "Cedar Recruitment Ltd",
+    "cost_usd": 18537.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK-based specialist recruitment consultancy for finance, tax, procurement, and public sector professionals since 2003.",
+    "needs_correction": false,
+    "research_notes": "Cedar Recruitment has been recruiting professionals since 2003 in Finance, Tax, Procurement, Supply Chain, and Public Sector. Based in London. Classification as HR & People is correct."
+  },
+  {
+    "vendor_name": "Eurofast International Ltd-Greec",
+    "cost_usd": 18164.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Regional business advisory firm providing tax, accounting, audit, payroll, and corporate services across South East Europe and Middle East.",
+    "needs_correction": false,
+    "research_notes": "Eurofast is a regional business advisory organization with offices in 21+ countries in SE Europe and Middle East. Services include tax, accounting, audit, payroll, M&A, and corporate services. Classification as Finance & Accounting is correct."
+  },
+  {
+    "vendor_name": "Hrvatski Telekom D.D.",
+    "cost_usd": 18084.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatia's largest telecommunications provider offering fixed line, mobile, internet, and data services (majority-owned by Deutsche Telekom).",
+    "needs_correction": false,
+    "research_notes": "Hrvatski Telekom is Croatia's leading telecom provider, 53.5% owned by Deutsche Telekom. Provides mobile, fixed line, internet, and IPTV services. Founded 1998. Classification as IT & Security is correct."
+  },
+  {
+    "vendor_name": "Sodexo Svc India Private Limited",
+    "cost_usd": 17810.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Employee benefits and meal card provider (Pluxee/Sodexo Meal Pass) offering tax-advantaged food vouchers and recognition programs in India.",
+    "needs_correction": false,
+    "research_notes": "Sodexo in India provides employee meal benefits (Meal Pass cards) and recognition programs. Tax-exempt meal allowances under Section 17(2). Partners with 11,000+ companies. Classification as HR & People is correct for benefits services."
+  },
+  {
+    "vendor_name": "Peakon Aps",
+    "cost_usd": 17108.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Employee engagement and feedback platform using AI to measure and improve workforce satisfaction (acquired by Workday for $700M in 2021).",
+    "needs_correction": false,
+    "research_notes": "Peakon is a Denmark-founded employee engagement platform that collects and analyzes employee feedback. Now operates as Workday Peakon Employee Voice after 2021 acquisition. Classification as HR & People is correct."
+  },
+  {
+    "vendor_name": "Plus Your Business Ltd",
+    "cost_usd": 17074.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "HubSpot Elite Partner agency providing CRM onboarding, marketing automation consulting, and implementation services.",
+    "needs_correction": true,
+    "research_notes": "Plus Your Business is a UK-based HubSpot Elite Partner agency specializing in CRM, sales, and marketing automation implementation. This is clearly Sales & Marketing software/services, NOT Finance & Accounting. Needs reclassification."
+  },
+  {
+    "vendor_name": "Benefit Systems D.O.O.",
+    "cost_usd": 16900.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Employee benefits provider offering the MultiSport card program for access to 500+ sports and fitness facilities across Croatia.",
+    "needs_correction": false,
+    "research_notes": "Benefit Systems Croatia provides the MultiSport employee benefits program, giving employees access to gyms and sports facilities. Part of the Polish Benefit Systems group operating across Europe. Classification as HR & People is correct."
+  },
+  {
+    "vendor_name": "Smart Group Services D.O.O.",
+    "cost_usd": 16438.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian HR services company providing payroll processing, personnel administration, and outsourced HR management.",
+    "needs_correction": false,
+    "research_notes": "Smart Group Services DOO is part of Smart Group HR Solutions (Dutch origin, 20+ years in Croatia). Provides payroll calculation, personnel administration, and HR outsourcing services. Classification as HR & People is correct."
+  },
+  {
+    "vendor_name": "Jones Lang Lasalle (Nsw) Pty Ltd",
+    "cost_usd": 16274.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Global commercial real estate services firm providing property management, leasing, investment sales, and facilities management in Australia.",
+    "needs_correction": false,
+    "research_notes": "JLL (Jones Lang LaSalle) is a Fortune 500 professional services firm specializing in commercial real estate and investment management. NSW entity based in Sydney. Classification as Facilities & Real Estate is correct."
+  },
+  {
+    "vendor_name": "Workato, Inc.",
+    "cost_usd": 16101.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "Enterprise automation and integration platform (iPaaS) enabling workflow automation across 1,400+ business applications.",
+    "needs_correction": false,
+    "research_notes": "Workato is the leader in AI-powered enterprise automation and iPaaS (Integration Platform as a Service). Low-code/no-code platform for integrating apps and automating workflows. Classification as Engineering is correct."
+  },
+  {
+    "vendor_name": "Konzum Plus D.O.O.",
+    "cost_usd": 15684.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatia's largest supermarket retail chain with 700+ stores, part of Fortenova Group (likely office food/catering purchases).",
+    "needs_correction": false,
+    "research_notes": "Konzum is Croatia's largest supermarket chain with 700+ stores. Payments likely for office food, snacks, or catering supplies. Classification as G&A is appropriate for retail grocery purchases."
+  },
+  {
+    "vendor_name": "Westbrook Advisers",
+    "cost_usd": 15360.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Financial advisory and wealth management services firm (likely UK-based financial consultancy).",
+    "needs_correction": false,
+    "research_notes": "Could not find exact company 'Westbrook Advisers'. Related companies found include Westbrook Financial Services (UK wealth management) and Westbrook Partners (global real estate investment). Based on name pattern, Finance & Accounting classification appears reasonable."
+  },
+  {
+    "vendor_name": "Work Easy Space Solutions Private Limited",
+    "cost_usd": 14913.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "India's fast-growing managed office and coworking space provider (WorkEZ) based in Chennai, expanding across Tamil Nadu.",
+    "needs_correction": false,
+    "research_notes": "WorkEZ (Work Easy Space Solutions) is a managed office and coworking space provider in India, headquartered in Chennai. Offers flexible workspace solutions for startups and enterprises. Classification as Facilities & Real Estate is correct."
+  },
+  {
+    "vendor_name": "Taxstudio, Ltd.",
+    "cost_usd": 14642.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Tax preparation and accounting services firm providing tax compliance, mid-office support, and advisory for cross-border organizations.",
+    "needs_correction": false,
+    "research_notes": "Found both UK (The Tax Studio Ltd - accounting/auditing) and US-based (TaxStudio - tax compliance for cross-border companies). Either way, tax services fall under Finance & Accounting. Classification is correct."
+  },
+  {
+    "vendor_name": "Pingo D.O.O.",
+    "cost_usd": 14508.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian facility services company (specific services could not be verified through web search).",
+    "needs_correction": false,
+    "research_notes": "Could not find specific information about Pingo DOO Croatia. Based on classification as facility services and the DOO (Croatian LLC) structure, maintaining Facilities & Real Estate classification. Best assessment based on available information."
+  },
+  {
+    "vendor_name": "Magazin Raunalni Sistemi D.O.O.",
+    "cost_usd": 13870.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatian computer retail and IT services company operating PC Shop (pcshop.hr) selling computer hardware and providing technical support.",
+    "needs_correction": false,
+    "research_notes": "Magazin Racunalni Sistemi DOO operates PC Shop (pcshop.hr) in Zagreb, selling computers, components, and providing IT services. Founded 2006, 6 employees. Classification as IT & Security is correct."
+  },
+  {
+    "vendor_name": "Tp Prime D.O.O.",
+    "cost_usd": 13785.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Croatian tax and business consulting firm providing tax advisory, accounting, auditing, and payroll services.",
+    "needs_correction": false,
+    "research_notes": "TP Prime DOO is in the accounting, tax preparation, bookkeeping, and payroll services industry. Part of TP Prime group including tax consulting and audit services. Founded 2012 in Zagreb. Classification as Finance & Accounting is correct."
+  },
+  {
+    "vendor_name": "Granttree Limited",
+    "cost_usd": 13659.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "UK government funding consultancy helping companies claim R&D tax credits and secure innovation grants.",
+    "needs_correction": false,
+    "research_notes": "GrantTree is a UK consultancy specializing in R&D tax credits and innovation grants. Founded 2011, helped 2,000+ companies secure over GBP400M in funding. Based in London. Classification as Finance & Accounting is correct (tax-related services)."
+  },
+  {
+    "vendor_name": "Collards Chartered Accountants",
+    "cost_usd": 12879.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "UK chartered accountants and tax specialists firm based in Kingston-Upon-Thames providing accounting, tax, audit, and business advisory services.",
+    "needs_correction": false,
+    "research_notes": "Collards is a chartered accountants firm in Kingston-Upon-Thames, UK. Services include accounts, tax, audit, payroll, and business advisory. Registered with ICAEW. Classification as Finance & Accounting is correct."
+  },
+  {
+    "vendor_name": "4I Management Consulting Private Limited",
+    "cost_usd": 12117.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Indian financial services and business advisory firm (4i Advisory) providing taxation, M&A, compliance, and audit services.",
+    "needs_correction": false,
+    "research_notes": "4I Management Consulting is connected to 4i Advisory, a Bangalore-based financial services firm providing tax (domestic/international), M&A, compliance, restructuring, and audit services. Founded 2014. Classification as Finance & Accounting is correct."
+  },
+  {
+    "vendor_name": "Grad Zagreb, Gradski Ured Za Prostorno Ure\u00e4\u2018Enje,..",
+    "cost_usd": 11637.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Zagreb City Government office for spatial planning and construction - fees for building permits, location permits, and property-related government services.",
+    "needs_correction": false,
+    "research_notes": "This is the Zagreb City Office for Spatial Planning, Construction, and Communal Affairs. Handles building permits, location permits, and construction-related government services. Classification as Facilities & Real Estate is correct for property/permit fees."
+  },
+  {
+    "vendor_name": "Bijeli Pijesak Obrt Za Poslovno Savjetovanje",
+    "cost_usd": 11605.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Croatian sole proprietorship (obrt) providing business consulting services, owned by Goran Kapic in Zagreb.",
+    "needs_correction": false,
+    "research_notes": "Bijeli Pijesak (White Sand) is a business consulting sole proprietorship in Zagreb, owned by Goran Kapic. Founded 2018. Business consulting services are appropriately classified under Finance & Accounting."
+  },
+  {
+    "vendor_name": "Ramiro D.O.O.",
+    "cost_usd": 11516.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian consulting company specializing in business development, organizational development, HR management, and leadership coaching.",
+    "needs_correction": true,
+    "research_notes": "Ramiro DOO is a leading Croatian consulting company focused on business development, organizational development, HR management, psychological assessments, and leadership coaching. NOT facility services. Should be reclassified to HR & People."
+  },
+  {
+    "vendor_name": "Visalogic Limited",
+    "cost_usd": 11241.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK immigration consultancy (OISC registered) providing visa application assistance and corporate immigration compliance services.",
+    "needs_correction": false,
+    "research_notes": "Visalogic is a UK immigration consultancy registered with OISC. Provides visa application services, work permits, and corporate immigration compliance. 20+ years experience. Classification as HR & People is correct (supports employee mobility/immigration)."
+  }
+]

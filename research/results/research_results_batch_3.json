@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Poles Ltd - Hanbury Manor",
+    "cost_usd": 10488.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Marriott hotel and country club venue in Hertfordshire UK providing event spaces, meetings, and hospitality services.",
+    "needs_correction": true,
+    "research_notes": "Hanbury Manor is a Marriott Hotel & Country Club in Ware, Hertfordshire with 161 guest rooms, 14 event spaces, and conference facilities. Better classified as Facilities & Real Estate for venue/event space usage rather than G&A."
+  },
+  {
+    "vendor_name": "Shoff Darby Companies",
+    "cost_usd": 10100.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "Independent insurance agency specializing in group benefits, property & casualty, and employee benefits consulting.",
+    "needs_correction": false,
+    "research_notes": "Shoff Darby (now Lawley Shoff Darby after 2023 acquisition) is a Connecticut-based independent insurance agency offering group health, dental, life, and disability insurance. Classification as Insurance is correct."
+  },
+  {
+    "vendor_name": "Emerge Development Consultancy Ltd",
+    "cost_usd": 10046.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK-based learning and development consultancy providing leadership training, coaching, and corporate people development programs.",
+    "needs_correction": false,
+    "research_notes": "Emerge UK is an established coaching, learning and development consultancy operating since 1997, offering management training, team building, graduate development, and leadership programs. HR & People classification is correct."
+  },
+  {
+    "vendor_name": "Performancepro",
+    "cost_usd": 10018.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Cloud-based employee performance management software for appraisals, goal tracking, and compensation management.",
+    "needs_correction": false,
+    "research_notes": "Performance Pro by HR Performance Solutions is a cloud-based performance appraisal system for SMBs with 25-2500 employees. Features include check-ins, 360-degree reviews, and pay-for-performance. HR & People classification is correct."
+  },
+  {
+    "vendor_name": "Catering Muring",
+    "cost_usd": 9603.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian catering company providing food services for corporate events and functions since 1999.",
+    "needs_correction": false,
+    "research_notes": "Catering Muring is a Croatian catering company operating since 1999 with motto 'Cook with Love, Serve with Heart'. Contact: info@cateringmuring.hr. G&A classification for catering services is appropriate."
+  },
+  {
+    "vendor_name": "Omonia D.O.O.",
+    "cost_usd": 9559.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatian telecommunications company providing internet, telephony, cloud services, DDoS protection, and datacenter services.",
+    "needs_correction": true,
+    "research_notes": "Omonia D.O.O. is an international telecommunications company based in Zagreb, Croatia, operating since 2007. They build fiber-optic networks and provide internet, VoIP, cloud services, and DDoS protection. Should be IT & Security, not Facilities."
+  },
+  {
+    "vendor_name": "Outreach Corporation",
+    "cost_usd": 9206.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "AI-powered sales engagement and execution platform for prospecting, deal management, and revenue intelligence.",
+    "needs_correction": false,
+    "research_notes": "Outreach is the leading sales execution platform used by 5,500+ companies including Zoom, Siemens, and DocuSign. Provides sales engagement, revenue intelligence, and automation. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "Cbre Limited",
+    "cost_usd": 8395.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Global leader in commercial real estate services including property management, leasing, and investment consulting.",
+    "needs_correction": false,
+    "research_notes": "CBRE is the world's largest commercial real estate services company, serving clients in 100+ countries. Services include facilities management, property management, leasing, and capital markets. Classification is correct."
+  },
+  {
+    "vendor_name": "Studentski Centar - Split",
+    "cost_usd": 8269.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian student center providing dormitory accommodation, dining facilities, and campus services for University of Split students.",
+    "needs_correction": false,
+    "research_notes": "Studentski Centar Split serves 22,000+ students with dormitories, restaurants, sports facilities, and student services. Founded 1960, operates multiple facilities including Bruno Busic dormitory and Hostel Spinut. Facilities classification is appropriate."
+  },
+  {
+    "vendor_name": "The Guardian",
+    "cost_usd": 8070.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "British newspaper and media company offering advertising, branded content, and sponsorship opportunities across print and digital platforms.",
+    "needs_correction": false,
+    "research_notes": "The Guardian offers advertising through display ads, branded content, podcasts, and sponsorships. About 25% of their funding comes from advertising. Sales & Marketing classification for media advertising is correct."
+  },
+  {
+    "vendor_name": "Intertrust Singapore Corporate Services Pte Ltd - Csc",
+    "cost_usd": 7360.0,
+    "current_department": "G&A",
+    "verified_department": "Legal",
+    "verified_description": "Global corporate services provider (now CSC) offering company secretarial, compliance, fund administration, and legal entity management.",
+    "needs_correction": true,
+    "research_notes": "Intertrust was acquired by CSC in November 2022 for $2 billion. CSC is the world's leading provider of business administration and compliance solutions. Services include corporate secretarial, fund administration, and regulatory compliance. Better classified as Legal for corporate/compliance services."
+  },
+  {
+    "vendor_name": "Goto Technologies Uk Limited",
+    "cost_usd": 7316.0,
+    "current_department": "Engineering",
+    "verified_department": "IT & Security",
+    "verified_description": "Provider of video conferencing (GoToMeeting) and webinar software (GoToWebinar) for business communications.",
+    "needs_correction": true,
+    "research_notes": "GoTo Technologies provides GoToMeeting and GoToWebinar collaboration tools. This is communication/IT software rather than engineering/development tools. Should be classified as IT & Security for business communication software."
+  },
+  {
+    "vendor_name": "Hrsolution International Ag",
+    "cost_usd": 6987.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Swiss HR consulting firm providing global payroll, employer of record (EOR), staffing, and international HR services.",
+    "needs_correction": false,
+    "research_notes": "HRsolution International AG is a Swiss company offering recruitment, interim management, global payroll, PEO/EOR services across 24+ countries. Based in Herisau, Switzerland. HR & People classification is correct."
+  },
+  {
+    "vendor_name": "Obrt Sjaj Sunca",
+    "cost_usd": 6596.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian cleaning agency providing professional cleaning and property maintenance services in Split.",
+    "needs_correction": false,
+    "research_notes": "Sjaj Sunca Agencija Za Ciscenje is a cleaning service company in Split, Croatia offering professional cleaning and maintenance for commercial and residential properties. Facilities & Real Estate classification is correct."
+  },
+  {
+    "vendor_name": "Telefonica Compras Electronicas S.L.",
+    "cost_usd": 6157.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Telefonica Group subsidiary managing e-procurement strategy, development, and electronic purchasing operations.",
+    "needs_correction": false,
+    "research_notes": "Telefonica Compras Electronicas S.L. is Telefonica's e-commerce/procurement subsidiary based in Madrid. Manages electronic purchasing platforms and procurement tools for the Telefonica Group. IT & Security classification is appropriate for procurement technology services."
+  },
+  {
+    "vendor_name": "Icici Lombard Gic Ltd",
+    "cost_usd": 5972.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "India's largest private general insurance company offering health, motor, property, liability, and travel insurance.",
+    "needs_correction": false,
+    "research_notes": "ICICI Lombard is India's largest non-life insurer with 9.4% market share. Founded 2001 as joint venture between ICICI Bank and Fairfax. Offers health, motor, property, marine, and travel insurance. Insurance classification is correct."
+  },
+  {
+    "vendor_name": "Mosaic Concept D.O.O.",
+    "cost_usd": 5731.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian company providing facility or interior design services.",
+    "needs_correction": false,
+    "research_notes": "Limited specific information found about Mosaic Concept D.O.O. Based on the D.O.O. suffix (Croatian limited company) and original classification context, appears to be a Croatian company in facilities/design sector. Retaining current classification."
+  },
+  {
+    "vendor_name": "Limes Plus D.O.O.",
+    "cost_usd": 5624.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "G&A",
+    "verified_description": "Croatian office supplies company providing catalogue sales of office equipment, stationery, printers, and accessories.",
+    "needs_correction": true,
+    "research_notes": "Limes Plus D.O.O. is Croatia's first catalogue office supplies company founded in 1991. Offers 7,000+ products including office equipment, printers, toners, and stationery. 24-hour delivery to offices. Should be G&A for office supplies, not Facilities."
+  },
+  {
+    "vendor_name": "Mercer Limited",
+    "cost_usd": 5444.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "World's largest HR consulting firm providing employee benefits, retirement, compensation, and talent management services.",
+    "needs_correction": false,
+    "research_notes": "Mercer is the world's #1 HR consulting firm and subsidiary of Marsh McLennan. Provides health benefits, retirement consulting, compensation strategy, and talent management. Over $300 billion in outsourced assets. HR & People classification is correct."
+  },
+  {
+    "vendor_name": "Acclime Corporate Services",
+    "cost_usd": 5413.0,
+    "current_department": "G&A",
+    "verified_department": "Legal",
+    "verified_description": "Asia-Pacific corporate services provider offering company formation, corporate secretarial, compliance, and entity management.",
+    "needs_correction": true,
+    "research_notes": "Acclime, founded 2019, specializes in corporate formation, compliance, and entity management across 14 Asia-Pacific markets. Services include company registration, corporate secretarial, and regulatory compliance. Better classified as Legal for corporate/compliance services."
+  },
+  {
+    "vendor_name": "Green Commute Initiative",
+    "cost_usd": 5402.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK not-for-profit cycle to work scheme provider enabling employees to purchase bikes through salary sacrifice.",
+    "needs_correction": false,
+    "research_notes": "Green Commute Initiative is the only not-for-profit cycle to work scheme in UK. No price limit, 5% commission rate, FCA regulated. Employee benefit enabling tax-efficient bike purchases. HR & People classification for employee benefits is correct."
+  },
+  {
+    "vendor_name": "Tattu Manchester Limited",
+    "cost_usd": 5366.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Contemporary Chinese restaurant in Manchester Spinningfields providing corporate dining and event catering.",
+    "needs_correction": false,
+    "research_notes": "Tattu is an upscale contemporary Chinese restaurant in Spinningfields, Manchester, opened 2015. Features iconic cherry blossom decor. Rated 4.5/5 on TripAdvisor. G&A classification for corporate dining/catering is appropriate."
+  },
+  {
+    "vendor_name": "Athlete Service Ltd",
+    "cost_usd": 5285.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "UK-based cycling and triathlon shop providing bike sales, servicing, and custom builds.",
+    "needs_correction": false,
+    "research_notes": "Athlete Service is a cycling and triathlon shop in Henley-on-Thames offering custom bike builds, servicing, and bike fitting. Limited company information found. G&A classification is reasonable for miscellaneous sports/equipment services."
+  },
+  {
+    "vendor_name": "Telemach Hrvatska D.O.O.",
+    "cost_usd": 5134.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatian telecommunications provider offering mobile services, fiber optic internet, 5G network, and television packages.",
+    "needs_correction": false,
+    "research_notes": "Telemach Hrvatska (formerly Tele2 Croatia until 2020) is a major Croatian telecom provider owned by United Group. Offers mobile, fiber internet, and TV services. First Croatian operator with 10 Gbps fiber network. IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Acclime Usa, Inc",
+    "cost_usd": 4995.0,
+    "current_department": "G&A",
+    "verified_department": "Legal",
+    "verified_description": "US corporate services provider offering company formation, tax registration, accounting, and compliance services for international businesses.",
+    "needs_correction": true,
+    "research_notes": "Acclime USA is part of Acclime Group, providing formation, accounting, tax, HR, and advisory services for international companies entering the US market. Services include company registration, tax compliance, and corporate secretarial. Better classified as Legal for corporate/compliance services."
+  }
+]

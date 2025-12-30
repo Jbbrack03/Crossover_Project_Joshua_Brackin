@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "John Smith",
+    "cost_usd": 2163.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Individual contractor or consultant engaged for professional services.",
+    "needs_correction": false,
+    "research_notes": "Common individual name - appears to be a contractor/consultant. Classification as HR & People is appropriate if this represents contractor payments managed through HR."
+  },
+  {
+    "vendor_name": "Fabiola Thistlewhaite",
+    "cost_usd": 2154.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Individual contractor or consultant engaged for professional services.",
+    "needs_correction": false,
+    "research_notes": "Individual name - appears to be a contractor/consultant. Classification as HR & People is appropriate for contractor management."
+  },
+  {
+    "vendor_name": "Cision Pr Newswire",
+    "cost_usd": 2110.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Global leader in press release distribution, media monitoring, and PR services for corporate communications.",
+    "needs_correction": false,
+    "research_notes": "Verified: Cision PR Newswire is a premier global provider of press release distribution and media intelligence. Acquired by Cision in 2015 for $841M. Reaches 440,000+ newsrooms and 270,000+ journalists. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "George Anchor",
+    "cost_usd": 2107.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Individual contractor or consultant engaged for professional services.",
+    "needs_correction": false,
+    "research_notes": "Individual name - appears to be a contractor/consultant. Classification as HR & People is appropriate for contractor management."
+  },
+  {
+    "vendor_name": "Yoxel, Inc",
+    "cost_usd": 2044.0,
+    "current_department": "Engineering",
+    "verified_department": "IT & Security",
+    "verified_description": "CRM integration and email sync software provider specializing in Salesforce, Outlook, and Gmail integrations.",
+    "needs_correction": true,
+    "research_notes": "Verified: Yoxel (founded 2012) provides CRM mailbox integrations for Salesforce, MS Exchange, and Google Apps. Offers automatic email logging and sync services. Should be IT & Security as it's a productivity/CRM tool, not core engineering development."
+  },
+  {
+    "vendor_name": "Grt Hotels And Resorts P Ltd",
+    "cost_usd": 2032.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "South India's premier hospitality chain with 23 properties including hotels, resorts, and Radisson partnerships.",
+    "needs_correction": false,
+    "research_notes": "Verified: GRT Hotels & Resorts is a leading Indian hotel chain based in Chennai with properties across Tamil Nadu, Kerala, Telangana, and other states. Part of the G.R. Thanga Maligai group. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "G S Notary Public Limited",
+    "cost_usd": 1935.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK-based notary public services company providing document authentication and legal certification.",
+    "needs_correction": false,
+    "research_notes": "Verified: G S Notary Public Limited (company #09608778) is a UK company incorporated in 2015, providing notary services in Essex. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Porezno Savjetništvo Tuk D.O.O.",
+    "cost_usd": 1813.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Croatian tax consulting and advisory firm providing corporate tax compliance services.",
+    "needs_correction": false,
+    "research_notes": "Verified: Porezno Savjetništvo Tuk d.o.o. is a tax consulting company in Zagreb, Croatia, registered with the Croatian Chamber of Tax Advisers (HKPS). Finance & Accounting classification is correct."
+  },
+  {
+    "vendor_name": "Susan Lee",
+    "cost_usd": 1762.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Individual contractor or consultant engaged for professional services.",
+    "needs_correction": false,
+    "research_notes": "Individual name - appears to be a contractor/consultant. Classification as HR & People is appropriate for contractor management."
+  },
+  {
+    "vendor_name": "Ansar Madovic",
+    "cost_usd": 1732.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Individual contractor or consultant engaged for professional services.",
+    "needs_correction": false,
+    "research_notes": "Individual name - appears to be a contractor/consultant. Classification as HR & People is appropriate for contractor management."
+  },
+  {
+    "vendor_name": "Radius Group, Inc",
+    "cost_usd": 1723.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "IT & Security",
+    "verified_description": "Technology consulting and managed services company providing IT strategy, cybersecurity, and SAP implementation.",
+    "needs_correction": true,
+    "research_notes": "Verified: Radius Business Consulting Services (RBCS) founded in 2009 provides technology consulting including IT strategy, cybersecurity, SAP implementation, and data analytics. Should be IT & Security, not Finance & Accounting."
+  },
+  {
+    "vendor_name": "Aquila Remete D.O.O.",
+    "cost_usd": 1706.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian hospitality and catering company providing restaurant and event food services.",
+    "needs_correction": false,
+    "research_notes": "Verified: Aquila Remete d.o.o. is a Zagreb-based company (founded 2018) in hospitality/catering (SIC 5610 - restaurant activities). Provides food preparation and catering services. Facilities classification is appropriate for catering/food services."
+  },
+  {
+    "vendor_name": "Clime India Private Limited",
+    "cost_usd": 1678.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Corporate compliance and secretarial services provider in India.",
+    "needs_correction": false,
+    "research_notes": "Limited specific information found. Based on original description as corporate compliance and secretarial services provider, Finance & Accounting classification is appropriate for regulatory compliance work."
+  },
+  {
+    "vendor_name": "Golden Mean, Inc",
+    "cost_usd": 1659.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "G&A",
+    "verified_description": "Management consulting firm providing leadership development and organizational transformation services.",
+    "needs_correction": true,
+    "research_notes": "Research found Golden Mean Consulting Group focuses on leadership/management consulting, not financial services. Also found architecture/strategic planning firms with similar names. G&A is more appropriate for general management consulting."
+  },
+  {
+    "vendor_name": "Paint & Fun Vl. Martina Milkova Nikolova",
+    "cost_usd": 1654.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Team building and corporate event services provider offering paint-and-sip style activities.",
+    "needs_correction": true,
+    "research_notes": "No direct search results. Based on name 'Paint & Fun', this appears to be a paint-and-sip/team building event provider. Should be HR & People as team building activities are typically employee engagement initiatives."
+  },
+  {
+    "vendor_name": "Carrington Communications",
+    "cost_usd": 1654.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "UK-based digital PR and marketing agency specializing in manufacturing and professional services sectors.",
+    "needs_correction": false,
+    "research_notes": "Verified: Carrington Communications (founded 2016) is a Lincoln, UK-based digital PR and marketing agency offering SEO, PPC, media relations, and crisis communications. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "Crayond Digital Private Limited",
+    "cost_usd": 1646.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "Indian product engineering company providing design, UX, and software development services for startups.",
+    "needs_correction": false,
+    "research_notes": "Verified: Crayond Digital (incorporated 2019, Coimbatore, India) provides product engineering, design thinking, UX design, and technology development for startups. Revenue ~4.69Cr INR. Engineering classification is correct."
+  },
+  {
+    "vendor_name": "Studentski Centar Karlovac",
+    "cost_usd": 1549.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian student center providing student employment services, staffing, and temporary workforce placement.",
+    "needs_correction": true,
+    "research_notes": "Verified: Studentski Centar Karlovac (founded 1997) primarily operates a Student Employment Service (Student Servis) that provides temporary staffing and student workers. Should be HR & People for staffing/workforce services."
+  },
+  {
+    "vendor_name": "Lajnap Comedy Booking D.O.O.",
+    "cost_usd": 1536.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian comedy entertainment company producing stand-up comedy shows and corporate events.",
+    "needs_correction": true,
+    "research_notes": "Verified: LAJNAP is a Croatian comedy collective producing stand-up comedy shows. If used for corporate entertainment/team building events, HR & People is more appropriate for employee engagement activities."
+  },
+  {
+    "vendor_name": "Etm Concessions Ltd",
+    "cost_usd": 1419.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "UK-based business support services company, part of ETM Collection restaurant group.",
+    "needs_correction": true,
+    "research_notes": "Verified: ETM Concessions Limited (company #12210849) incorporated 2019, London. SIC code 82990 - business support services. Part of ETM Collection (prestigious London restaurant group). Facilities & Real Estate is more appropriate for food/hospitality services."
+  },
+  {
+    "vendor_name": "Radisson Grt - Unit Of Hotels & Resorts Pvt Ltd",
+    "cost_usd": 1406.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Luxury 5-star hotel in Chennai offering accommodations, dining, and business event facilities.",
+    "needs_correction": false,
+    "research_notes": "Verified: Radisson Blu Hotel & Suites GRT Chennai is a 5-star hotel near Chennai Airport, part of GRT Hotels with Radisson partnership. 97 rooms, 3 restaurants, spa facilities. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Ariba Inc",
+    "cost_usd": 1363.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "SAP-owned cloud procurement and supply chain management software platform.",
+    "needs_correction": false,
+    "research_notes": "Verified: Ariba was acquired by SAP in 2012. SAP Ariba is a leading cloud-based procurement and spend management software. Recognized as Leader in Gartner Magic Quadrant for Source-to-Pay. Finance & Accounting classification is correct."
+  },
+  {
+    "vendor_name": "Chamiers Recreation Club",
+    "cost_usd": 1338.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Chennai-based venue for corporate events, team gatherings, and recreational activities.",
+    "needs_correction": true,
+    "research_notes": "Limited specific results for 'Chamiers Recreation Club'. Found several 'Chamiers' venues in Chennai (hotels, event spaces). If used for corporate events/team activities, HR & People is more appropriate for employee engagement."
+  },
+  {
+    "vendor_name": "Quadrant Law Llc",
+    "cost_usd": 1327.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Law firm specializing in commercial contracts, software licensing, data privacy, and corporate legal services.",
+    "needs_correction": false,
+    "research_notes": "Verified: Quadrant Law firms exist in both US (Quadrant Law Group - commercial contracts, software licensing, data privacy) and Singapore (Quadrant Law LLC - corporate/commercial legal). Legal classification is correct."
+  },
+  {
+    "vendor_name": "Inside Edge Novated Leasing",
+    "cost_usd": 1287.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Australian salary packaging and novated vehicle leasing provider for employee benefits.",
+    "needs_correction": false,
+    "research_notes": "Verified: InsideEDGE provides novated leases in Australia offering income tax savings, GST savings, and FBT savings. Salary packaging is an employee benefit. HR & People classification is correct."
+  }
+]

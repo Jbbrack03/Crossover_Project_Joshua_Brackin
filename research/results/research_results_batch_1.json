@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Zagrebtower D.O.O.",
+    "cost_usd": 183754.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Commercial real estate company that owns and operates the Zagrebtower office building in Zagreb, Croatia.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Zagrebtower d.o.o. owns an office building (gross size 25,899 m2) at Radnicka cesta 80, Zagreb. Recently acquired by OTP Group in March 2024. Previously known as EUROPOLIS Zagrebtower d.o.o."
+  },
+  {
+    "vendor_name": "Innovent Spaces Private Limited",
+    "cost_usd": 147348.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Managed flexible workspace provider (IndiQube) offering coworking spaces, private offices, and conference facilities across India.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Innovent Spaces is now known as IndiQube Spaces Limited. Manages 8.4 million sq ft across 115 centers in 15 Indian cities, serving 750+ clients. Headquartered in Bengaluru."
+  },
+  {
+    "vendor_name": "Weking D.O.O.",
+    "cost_usd": 144093.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Office space or coworking provider in Croatia (limited information available).",
+    "needs_correction": false,
+    "research_notes": "Unable to find specific information about Weking D.O.O. in web searches. Based on the D.O.O. designation (Croatian LLC), the cost level, and current classification as Facilities, retaining classification as office space provider is reasonable. May be a local coworking or office lease."
+  },
+  {
+    "vendor_name": "Jensten Insurance Brokers",
+    "cost_usd": 142700.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "UK-based specialist insurance broker providing commercial and personal insurance solutions across multiple sectors.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Jensten Insurance Brokers is one of UK's fastest growing insurance brokers, launched in 2022 by consolidating several brokers. Company number 08284692, registered in Huntingdon. Part of larger Jensten Group with retail broking, London Market, and underwriting divisions."
+  },
+  {
+    "vendor_name": "Hr Solution International Gmbh",
+    "cost_usd": 80823.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "HR services provider offering international payroll, staffing solutions, PEO/EOR services, and HR consulting across multiple countries.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - HRsolution International AG provides HR services including international payroll, temporary staffing, permanent recruitment, interim management, PEO, EOR, and company setup services. Has multilingual team with operations across 24+ countries."
+  },
+  {
+    "vendor_name": "Bisley Law Ltd",
+    "cost_usd": 67414.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Boutique UK law firm specializing in commercial, technology, and corporate law (merged with Gordons Partnership in Jan 2024).",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Bisley Law Limited (Company number 08264866) is an SRA-regulated law firm in London. Merged with Gordons Partnership on 31 January 2024. Specializes in commercial, technology, and corporate law."
+  },
+  {
+    "vendor_name": "Cloud Technology Solutions Ltd",
+    "cost_usd": 60661.0,
+    "current_department": "IT & Security",
+    "verified_department": "Engineering",
+    "verified_description": "Europe's largest dedicated Google Cloud partner providing cloud migration, AI/ML, data analytics, and digital transformation consulting.",
+    "needs_correction": true,
+    "research_notes": "Reclassification recommended - CTS (now Qodea) is a Google Cloud Premier Partner providing cloud consulting, AI, data, and digital transformation services. Founded 2008 in Manchester. While they deliver IT services, their focus is on cloud development platforms, engineering solutions, and developer tools, which aligns better with Engineering than general IT & Security."
+  },
+  {
+    "vendor_name": "Kimble Applications Ltd",
+    "cost_usd": 52825.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Professional services automation (PSA) software built on Salesforce for resource planning, project management, and financial tracking.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Kimble PSA (now Kantata after merger with Mavenlink) provides professional services automation software on Salesforce platform. Used by NTT Data, Sage, Canon. Handles pipeline forecasting, resource planning, delivery management, and project accounting."
+  },
+  {
+    "vendor_name": "Sage Uk Limited",
+    "cost_usd": 46895.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Major enterprise software company providing accounting, payroll, HR, and business management software solutions.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Sage Group plc is UK's second largest tech company. Founded 1981, headquartered Newcastle. Third largest ERP supplier globally, largest SME accounting software provider with 6.1 million users. Half of UK accountants use Sage. Listed on LSE, FTSE 100 constituent."
+  },
+  {
+    "vendor_name": "Sveu\u00e4\u008dIli\u00e5\u00a1Te U Zagrebu, Studentski Centar",
+    "cost_usd": 44299.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "University of Zagreb Student Centre providing student dormitories, dining facilities, and event spaces in Croatia.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Sveuciliste u Zagrebu Studentski Centar is the University of Zagreb Student Centre, Croatia's largest. Manages student dormitories (7,500 beds across 4 dorms), restaurants, cultural and sports facilities. Likely providing venue or facility services."
+  },
+  {
+    "vendor_name": "Ss&C Intralinks Inc",
+    "cost_usd": 39966.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Enterprise virtual data room (VDR) platform for secure document sharing in M&A, due diligence, and financial transactions.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - SS&C Intralinks is the pioneer of virtual data rooms, managing $35+ trillion in financial transactions with 6.6M+ users. Acquired by SS&C in 2018. Used for M&A deals, due diligence, fundraising, and board reporting. ISO 27701 certified. Facilitated major deals including Raytheon/United Technologies ($89.8B)."
+  },
+  {
+    "vendor_name": "Accutrainee Limited",
+    "cost_usd": 38841.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK legal trainee recruitment and placement firm providing solicitor training contracts and secondments to law firms and in-house legal teams.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Accutrainee provides trainee solicitor placements via training contracts or SQE route. Operates for 12+ years, placing trainees at FTSE100 companies, US/UK law firms, and boutiques. Strong diversity focus with ~50% ethnic minority trainees."
+  },
+  {
+    "vendor_name": "Mason Frank International Ltd",
+    "cost_usd": 38148.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Global Salesforce-specialist recruitment agency providing contract and permanent talent across 87+ countries.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Mason Frank International is the world's largest Salesforce-specific recruiter. Founded 2010, part of Tenth Revolution Group. 70+ consultants across 5 global hubs, 70,000+ professionals in database. Headquartered in London."
+  },
+  {
+    "vendor_name": "Houlihan Lokey Advisors, Llc",
+    "cost_usd": 37461.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Global investment bank specializing in M&A advisory, financial restructuring, capital markets, and valuation services.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Houlihan Lokey (NYSE:HLI) is a top-ranked investment bank. #1 M&A advisor in US for 10 years, #1 global restructuring advisor for 11 years. Founded 1972, headquartered in Century City, LA. 2,600+ employees worldwide. Covers Business Services, Consumer, Energy, Financial Services, Healthcare, Industrials, Real Estate, Tech sectors."
+  },
+  {
+    "vendor_name": "Vector Capital Management Lp",
+    "cost_usd": 32427.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Private equity firm focused on transformative investments in technology and technology-enabled businesses.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Vector Capital is a San Francisco-based PE firm focused on technology sector. Founded 1997, spun out of Ziff Brothers Investments. ~$4B AUM. Notable investments include Aspect Software, Corel, SafeNet, WatchGuard, Planful. Recent acquisitions include Showpad and Bigtincan."
+  },
+  {
+    "vendor_name": "Nefron - Obrt Za Poslovne Usluge",
+    "cost_usd": 30614.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "G&A",
+    "verified_description": "Croatian sole proprietorship (obrt) providing business services, tourism, and agriculture-related consulting.",
+    "needs_correction": true,
+    "research_notes": "Reclassification recommended - NEFRON is a Croatian obrt (sole proprietorship) for business services, tourism, and agriculture, owned by Dragan Ljutic in Podstrana. 2024 revenues of 178,449 EUR with 1 employee. Activity code 99999 indicates general business services rather than specifically finance/accounting. Better classified as G&A (general admin/consulting)."
+  },
+  {
+    "vendor_name": "Planful, Inc.",
+    "cost_usd": 27741.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Cloud-based financial planning and analysis (FP&A) software for budgeting, forecasting, consolidations, and reporting.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Planful (formerly Host Analytics) is a pioneer in FP&A cloud software. 1,000+ customers including Boston Red Sox, Del Monte, TGI Friday's, 23andMe. Backed by Vector Capital. Features include financial planning, close management, cash forecasting, scenario planning, workforce planning, and AI-powered automation."
+  },
+  {
+    "vendor_name": "Cognism Limited",
+    "cost_usd": 27013.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "B2B sales intelligence platform providing verified contact data, prospecting tools, and intent signals for sales acceleration.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Cognism is a B2B sales intelligence platform founded 2015 in London. Offers Diamond Data (phone-verified mobiles), 440M+ contacts, intent signals, and CRM integrations. GDPR/CCPA compliant, SOC 2 Type 2 certified. Strong in EMEA, US, and DACH regions."
+  },
+  {
+    "vendor_name": "Uberflip",
+    "cost_usd": 26091.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Content experience platform enabling personalized content delivery for ABM, demand generation, and sales enablement.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Uberflip is a content experience platform (now part of PathFactory) for creating personalized content-driven web pages. Used for ABM, demand generation, inbound marketing, and sales engagement. Features include AI-driven personalization, centralized content hub, and analytics."
+  },
+  {
+    "vendor_name": "Agram Life Osiguranje D.O.O.",
+    "cost_usd": 24952.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "Croatian life, health, and accident insurance provider offering personal and voluntary health insurance products.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - AGRAM LIFE osiguranje d.d. (note: d.d. not d.o.o.) is a Croatian insurance company founded 1997. Specializes in life, health, and accident insurance. Regulatory capital 337M+ HRK. Operates via 5 regions (Zagreb, Osijek, Rijeka, Split, Varazdin). Also operates SUNCE voluntary health insurance and polyclinic."
+  },
+  {
+    "vendor_name": "Zuric I Partneri Odvjetnicko Drustvo D.O.O.",
+    "cost_usd": 24135.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Full-service Croatian business law firm specializing in M&A, banking/finance, dispute resolution, and infrastructure projects.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Zuric i Partneri is a leading Croatian law firm affiliated with Kinstellar. 25+ years serving international and local clients. Ranked by Chambers and Legal500. Strong in banking/finance, corporate M&A, dispute resolution, energy, and infrastructure. Key partners include Dusko Zuric, Miroslav Plascar, Edin Karakas. Member of AmCham Croatia."
+  },
+  {
+    "vendor_name": "Care Health Insurance Company Limited",
+    "cost_usd": 24045.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "Indian standalone health insurance company offering health, travel, personal accident, and critical illness coverage.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Care Health Insurance (formerly Religare Health Insurance) is a specialist health insurer in India. Started 2012, headquartered Gurgaon. 24,800+ network hospitals, 7 Crore+ lives covered. 100% claim settlement ratio (2023-24). Subsidiary of Religare Enterprises (Burman/Dabur family). Products include retail health, top-up, travel, critical illness, and group insurance."
+  },
+  {
+    "vendor_name": "New Star Networks(Nsn)",
+    "cost_usd": 23887.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Cloud telephony and telecommunications provider offering hosted phone systems, VoIP, broadband, and IT services.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - New Star Networks (NSN) is a UK-based telecom provider founded 2010. Specializes in cloud-based telephony, VoIP, broadband, and IT support. Now part of SCG Together (merged with 2 Circles and Hello Telecom). Note: Search results focused on UK operations; India-specific info not found but IT & Security classification is appropriate for telecom/network services."
+  },
+  {
+    "vendor_name": "Shree Info System Solutions Pvt Ltd",
+    "cost_usd": 22275.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Indian IT distributor and solutions provider specializing in video conferencing equipment, headsets, and IT hardware.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - Shree Info System Solutions (SISS) is an IT distributor in India, incorporated Dec 2011 in Chennai. Authorized national distributor for Logitech, Accutone, Matica, Toshiba. 100+ employees across 10 states, 11 locations. Products include video conferencing, webcams, speakerphones, headsets, IT accessories. Revenue Rs 92.6Cr (FY2018)."
+  },
+  {
+    "vendor_name": "Technet It Recruitment",
+    "cost_usd": 21952.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK-based specialist IT and technology recruitment agency providing permanent, contract, and RPO services.",
+    "needs_correction": false,
+    "research_notes": "Confirmed - TechNET IT Recruitment founded January 2001. Leading specialist IT/tech recruiter offering permanent, contract, headhunting, and RPO services. Offices in Milton Keynes, London, Cheltenham. 4.5/5 Glassdoor rating. Related brands include TechNET Digital and TechNET Immersive."
+  }
+]

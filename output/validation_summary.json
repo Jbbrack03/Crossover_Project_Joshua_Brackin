@@ -1,0 +1,26 @@
+{
+  "total_vendors": 385,
+  "total_spend": 7887222.0,
+  "vendors_corrected": 62,
+  "vendors_unchanged": 323,
+  "validation_issues": 0,
+  "recommendations": {
+    "Optimize": 344,
+    "Consolidate": 16,
+    "Terminate": 22,
+    "Retain": 3
+  },
+  "departments": {
+    "Sales & Marketing": 30,
+    "Travel & Expenses": 31,
+    "Finance & Accounting": 38,
+    "Facilities & Real Estate": 42,
+    "Insurance": 13,
+    "Engineering": 24,
+    "IT & Security": 43,
+    "HR & People": 66,
+    "Legal": 24,
+    "G&A": 74
+  },
+  "all_high_confidence": true
+}

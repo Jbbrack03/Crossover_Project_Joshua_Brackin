@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Rhea D.O.O.",
+    "cost_usd": 1253.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian courier and express delivery services company providing national and international postal and courier services.",
+    "needs_correction": false,
+    "research_notes": "Rhea D.O.O. is located in Buzin, Zagreb, Croatia and provides postal and courier services including national courier, international courier, and air courier services. G&A is appropriate for general business logistics/courier services."
+  },
+  {
+    "vendor_name": "P S Recreation Club",
+    "cost_usd": 1219.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Employee recreation club providing social and recreational activities for staff members.",
+    "needs_correction": true,
+    "research_notes": "Based on naming convention, this appears to be an employee recreation club (similar to Pacific Service Employees Association). Employee recreation programs are HR/People initiatives for employee engagement and benefits. Should be HR & People rather than G&A."
+  },
+  {
+    "vendor_name": "Fastspring",
+    "cost_usd": 1179.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Full-stack digital commerce platform for software and SaaS companies providing payment processing, subscription management, and global tax compliance.",
+    "needs_correction": true,
+    "research_notes": "FastSpring is a merchant of record e-commerce platform specifically designed for selling software, SaaS, and digital goods. It handles checkout, subscriptions, and payment processing. This is a sales/commerce enablement platform, not internal accounting software. Should be Sales & Marketing."
+  },
+  {
+    "vendor_name": "Dsv Solutions A/S",
+    "cost_usd": 1162.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Danish global transport and logistics company providing supply chain solutions including air, sea, road, and rail freight services.",
+    "needs_correction": false,
+    "research_notes": "DSV A/S is one of the world's largest transport and logistics companies headquartered in Denmark. They provide global freight forwarding and supply chain management. In Sept 2024, they agreed to purchase DB Schenker for 14.3 billion euros. G&A is appropriate for general logistics/supply chain services."
+  },
+  {
+    "vendor_name": "Curzon Green Solicitors",
+    "cost_usd": 1158.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Award-winning UK law firm providing legal services including employment law, family law, property, immigration, and dispute resolution.",
+    "needs_correction": false,
+    "research_notes": "Curzon Green Solicitors is a distinguished UK law firm with offices in London, Aylesbury, Marlow, and High Wycombe. They are accredited by the Law Society and recommended by Legal 500. Recently awarded Employment Law Firm of the Year 2025. Classification as Legal is correct."
+  },
+  {
+    "vendor_name": "Icare Nsw",
+    "cost_usd": 1150.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "NSW Government agency providing workers compensation insurance and care services for employers and injured workers in New South Wales, Australia.",
+    "needs_correction": false,
+    "research_notes": "iCare (Insurance and Care NSW) is a NSW Government agency formed in 2015. They are the single largest workers compensation insurer in NSW, insuring 326,000+ employers and 3.6 million workers with over $32 billion in assets. Classification as Insurance is correct."
+  },
+  {
+    "vendor_name": "Thomas Mansfield Solicitors Limited",
+    "cost_usd": 1135.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Award-winning UK law firm specializing exclusively in employment law for businesses, employees, and senior executives.",
+    "needs_correction": false,
+    "research_notes": "Thomas Mansfield Solicitors is a national UK firm founded in 2004 specializing exclusively in employment law. They are ranked in The Legal 500, hold the Lexcel quality mark, and are past winners of the Law Society Excellence Award. Classification as Legal is correct."
+  },
+  {
+    "vendor_name": "Backoffice Associates",
+    "cost_usd": 1080.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Enterprise data management and migration software company (now Syniti) specializing in SAP data migration, data quality, and master data management.",
+    "needs_correction": false,
+    "research_notes": "BackOffice Associates (now rebranded as Syniti) is a Massachusetts-based software company focused on data migration, data quality, and master data management for SAP and Oracle systems. They were acquired by Capgemini in August 2024. IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Oladi D.O.O.",
+    "cost_usd": 1064.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian limited liability company based in Zagreb providing general business services.",
+    "needs_correction": false,
+    "research_notes": "Limited information available. Oladi D.O.O. is a company registered in Zagreb, Croatia. Owner Lucia Cvitanic has connections to University of Vienna. Without more specific information about their services, G&A classification is reasonable as a default for general business services."
+  },
+  {
+    "vendor_name": "Integrated Personnel Services",
+    "cost_usd": 1054.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "HR consulting and staffing services company providing manpower outsourcing, contract staffing, payroll management, and recruitment solutions.",
+    "needs_correction": false,
+    "research_notes": "Integrated Personnel Services Limited (IPS Group) is an HR consulting and staffing company listed on NSE India. They provide manpower outsourcing, contract staffing, payroll management, and HR solutions across 500+ locations in India. HR & People classification is correct."
+  },
+  {
+    "vendor_name": "Muller Trgovina Zagreb D.O.O.",
+    "cost_usd": 1051.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian subsidiary of German Muller retail chain operating drugstore/retail locations selling cosmetics, pharmaceuticals, office supplies, and household products.",
+    "needs_correction": true,
+    "research_notes": "Muller Trgovina Zagreb D.O.O. is the Croatian subsidiary of German retail chain Muller GmbH & Co. KG. They operate retail stores selling cosmetics, pharmaceuticals, office supplies, toys, and household products. Likely office supply/facilities purchases. Should be Facilities & Real Estate."
+  },
+  {
+    "vendor_name": "Lunch Nutrition D.O.O.",
+    "cost_usd": 1012.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian food and catering services company based in Zagreb.",
+    "needs_correction": true,
+    "research_notes": "Lunch Nutrition D.O.O. is registered in Zagreb, Croatia at Ulica grada Vukovara 284. Based on the company name, this is clearly a food/catering service for employee meals. Workplace food services fall under Facilities & Real Estate, not G&A."
+  },
+  {
+    "vendor_name": "Winmaxi Tours & Travels",
+    "cost_usd": 1001.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Indian travel agency based in Coimbatore providing flight booking, hotel reservations, holiday packages, bus rentals, and corporate travel services.",
+    "needs_correction": false,
+    "research_notes": "Winmaxi Tours & Travels is a travel agency established in 2004 based in Coimbatore, Tamil Nadu, India. They provide flight booking, hotel reservations, holiday packages, and transportation services. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Digitalna Produkcija J.D.O.O.",
+    "cost_usd": 993.0,
+    "current_department": "Engineering",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Small Croatian digital production company specializing in professional photography services.",
+    "needs_correction": true,
+    "research_notes": "Digitalna Produkcija J.D.O.O. is a 1-person Croatian company founded in 2014 by Vedran Tolic, a professional photographer. The company provides photography services. Photography services are typically used for marketing materials, not engineering. Should be Sales & Marketing."
+  },
+  {
+    "vendor_name": "Computershare-Caboodle Technology Limited",
+    "cost_usd": 981.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Joint venture providing employee equity plan administration and employee benefits platform services.",
+    "needs_correction": true,
+    "research_notes": "Computershare partners with Caboodle Technology Limited to provide employee equity plans (stock options, ESPP) and employee benefits platforms. Computershare manages employee equity plans for 35+ years across major markets. Employee equity/benefits administration is an HR function. Should be HR & People."
+  },
+  {
+    "vendor_name": "Trending Technology Services Gmbh",
+    "cost_usd": 961.0,
+    "current_department": "IT & Security",
+    "verified_department": "Engineering",
+    "verified_description": "German management consultancy specializing in software quality assurance, testing, agile transformation, and developer training (also known as trendig).",
+    "needs_correction": true,
+    "research_notes": "trendig technology services GmbH is a Berlin-based management consultancy for software quality since 1998. They provide software testing, automation, AI implementation, agile coaching, and professional certifications (ISTQB, IREB). They host Agile Testing Days conference. This is engineering/developer training and quality services. Should be Engineering."
+  },
+  {
+    "vendor_name": "Godaddy.Com, Llc",
+    "cost_usd": 923.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "World's largest domain registrar and web hosting company providing domain registration, website hosting, SSL certificates, and online marketing tools.",
+    "needs_correction": false,
+    "research_notes": "GoDaddy Inc. is the world's largest domain registrar managing 82+ million domains and serving 20+ million customers. They provide domain registration, web hosting, SSL certificates, and website building tools. Headquartered in Tempe, Arizona. IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Time Out Group",
+    "cost_usd": 920.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Global media and hospitality company providing multichannel advertising solutions and content about city events, entertainment, and culture.",
+    "needs_correction": false,
+    "research_notes": "Time Out Group is a British media and hospitality company founded in 1968, operating in 108 cities across 39 countries with 242 million monthly audience reach. They offer 360-degree multichannel advertising solutions. Listed on London AIM exchange. Sales & Marketing classification is correct for advertising spend."
+  },
+  {
+    "vendor_name": "Raiffeisenbank Austria D.D.",
+    "cost_usd": 920.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Croatian subsidiary of Raiffeisen Bank International providing retail and corporate banking services including accounts, deposits, loans, and trade finance.",
+    "needs_correction": false,
+    "research_notes": "Raiffeisenbank Austria d.d. (RBA) is a Croatian bank wholly-owned by Raiffeisen Bank International, Vienna. Founded in 1994, it's the 6th largest bank in Croatia with 8.14% market share. Provides retail, SME, and corporate banking services. Finance & Accounting classification is correct."
+  },
+  {
+    "vendor_name": "Galop-Prijevoz D.O.O.",
+    "cost_usd": 908.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Croatian transportation company providing passenger transport services including bus rentals, VIP transfers, minibus services, and airport shuttles.",
+    "needs_correction": false,
+    "research_notes": "Galop Prijevoz D.O.O. is a family-owned transportation company founded in 2004 based near Zagreb, Croatia. They provide bus rentals, VIP transport, minibus services, and airport transfers for domestic and international travel. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Lane Ip Limited",
+    "cost_usd": 851.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK-based intellectual property law firm specializing in trademark, copyright, design, and patent prosecution and enforcement (now part of Abion).",
+    "needs_correction": false,
+    "research_notes": "Lane IP Limited is a London-based IP law firm with international offices including Ireland, Hong Kong, and China. They specialize in trademarks, copyright, designs, patents, and domain names. Clients include Premier League, Universal Music, and Charlotte Tilbury. Acquired by Swedish firm Abion in 2024. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Urbani Eventi D.O.O.",
+    "cost_usd": 851.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian event production and DJ entertainment agency providing corporate event services, artist bookings, and audio-visual equipment rental.",
+    "needs_correction": true,
+    "research_notes": "Urbani Eventi D.O.O. is a Zagreb-based agency for DJ services, event production, and artist bookings. They handle corporate events including Christmas parties, team building, and company celebrations. Notable clients include Porsche Croatia, T-Mobile, Red Bull Croatia, and Elle Style Awards. Corporate events are typically HR/People functions. Should be HR & People."
+  },
+  {
+    "vendor_name": "Smashing Media Ag",
+    "cost_usd": 850.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "German publisher of Smashing Magazine, an online publication for web developers, and organizer of SmashingConf web development conferences.",
+    "needs_correction": false,
+    "research_notes": "Smashing Media AG is the German company behind Smashing Magazine, a leading online publication for web developers and designers since 2006. They also organize SmashingConf conferences in Freiburg, New York, and other locations covering front-end, UX, and web design topics. Engineering classification is correct for developer resources and training."
+  },
+  {
+    "vendor_name": "Epignosis Llc",
+    "cost_usd": 833.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "eLearning solutions company providing TalentLMS, a cloud-based learning management system for employee training and development.",
+    "needs_correction": false,
+    "research_notes": "Epignosis LLC is a San Francisco-based eLearning company founded in 2012. They provide TalentLMS, a cloud LMS serving 70,000+ teams and 11 million learners worldwide. The platform is used for employee training and development. HR & People classification is correct for learning management systems."
+  },
+  {
+    "vendor_name": "Croatia Airlines",
+    "cost_usd": 832.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Flag carrier airline of Croatia, wholly-owned by the Croatian Government, operating domestic and European flights as a Star Alliance member.",
+    "needs_correction": false,
+    "research_notes": "Croatia Airlines is the national flag carrier of Croatia, formed in 1989 and wholly-owned by the Croatian Government. They are a Star Alliance member operating from Zagreb hub with flights to 30+ European destinations. Travel & Expenses classification is correct."
+  }
+]

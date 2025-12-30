@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Tm Forum",
+    "cost_usd": 510.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Engineering",
+    "verified_description": "Global telecommunications industry association providing standards, APIs, and best practices for telecom and digital service providers.",
+    "needs_correction": true,
+    "research_notes": "TM Forum is a global industry association for telecommunications and digital service providers with 800+ member organizations. They provide technical standards, APIs (downloaded over 1M times), and the Open Digital Architecture framework. More appropriate for Engineering/IT as it focuses on technical operations support systems and telecom standards rather than marketing activities."
+  },
+  {
+    "vendor_name": "Marvie Hotel - Krupa D.O.O.",
+    "cost_usd": 502.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Four-star health and wellness hotel in Split, Croatia operated by Krupa d.o.o.",
+    "needs_correction": false,
+    "research_notes": "Marvie Hotel & Health is a boutique hotel in Split, Croatia opened in 2017. Operated by KRUPA d.o.o. (OIB: 46746041826). Features spa center, rooftop pool, and restaurant. Classification as Travel & Expenses is correct."
+  },
+  {
+    "vendor_name": "Merchandise Ltd",
+    "cost_usd": 490.0,
+    "current_department": "G&A",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "UK-based promotional merchandise and branded products supplier established in 2007.",
+    "needs_correction": true,
+    "research_notes": "Merchandise Ltd is a UK promotional products company based in Middlesex, established in 2007. They provide branded merchandise, printed promotional items, and eco-friendly marketing gifts. Promotional merchandise is typically a marketing expense for brand promotion, making Sales & Marketing more appropriate than G&A."
+  },
+  {
+    "vendor_name": "Yellow Submarine D.O.O.",
+    "cost_usd": 486.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian gourmet burger restaurant chain operating under the Submarine brand with 20+ outlets.",
+    "needs_correction": false,
+    "research_notes": "Yellow Submarine d.o.o. operates Croatia's largest craft burger chain (Submarine brand). Based in Zagreb since 2013, 20+ outlets, revenues exceeding EUR 15M in 2023. Was on FT's 1000 fastest growing companies in 2020. Likely used for employee meals/catering. G&A classification is appropriate."
+  },
+  {
+    "vendor_name": "Streamlinereforms Inc",
+    "cost_usd": 483.0,
+    "current_department": "G&A",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Marketing data solutions provider offering B2B mailing lists, email campaigns, and data services.",
+    "needs_correction": true,
+    "research_notes": "Streamlinereforms Inc is a qualitative marketing company providing mailing lists, data rejuvenation services, email campaigns, and technology user lists for B2B marketing. Their services are marketing-focused (lead generation, email campaigns), making Sales & Marketing the appropriate department."
+  },
+  {
+    "vendor_name": "Make And Grow Ltd",
+    "cost_usd": 483.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "HR & People",
+    "verified_description": "UK software company operating Progression, an employee career development and growth platform.",
+    "needs_correction": true,
+    "research_notes": "Make And Grow Ltd (company 11495051) operates 'Progression' - a platform for 'helping makers grow at work.' They provide IT services, web portals, and software publishing focused on employee career development. This is an HR/People tool for employee growth and development, not marketing."
+  },
+  {
+    "vendor_name": "Obiteljski Hoteli D.O.O.",
+    "cost_usd": 474.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Croatian hotel company based in Zagreb, operating family-oriented accommodation properties.",
+    "needs_correction": false,
+    "research_notes": "Obiteljski Hoteli d.o.o. (translates to 'Family Hotels') is registered in Zagreb since December 2020. Director: Marko Sliško. Classification as Travel & Expenses for hotel accommodation is correct."
+  },
+  {
+    "vendor_name": "Rudan D.O.O.",
+    "cost_usd": 473.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian energy efficiency and ESCO company specializing in building energy renovations and management systems.",
+    "needs_correction": true,
+    "research_notes": "Rudan d.o.o. (est. 1994, Žminj) is Croatia's leading energy efficiency company using the ESCO model for building renovations and water-saving projects. 197 employees, ISO 50001 certified, operates from Croatia's first passive commercial building. Serves major clients including hotels, shipyards, and municipalities. Facilities & Real Estate is more appropriate for energy management services."
+  },
+  {
+    "vendor_name": "Entrio Tehnologije D.O.O.",
+    "cost_usd": 473.0,
+    "current_department": "G&A",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Croatian event ticketing platform (Entrio.hr) for concerts, festivals, and corporate events.",
+    "needs_correction": true,
+    "research_notes": "Entrio Tehnologije d.o.o. operates Entrio.hr/Entrio.com, Croatia's leading event ticketing platform. Merged with Dekod (Ulaznice.hr) in Dec 2024 to become Croatia's largest ticketing group. Based in Zagreb. If used for corporate events/conferences, Sales & Marketing is more appropriate than G&A."
+  },
+  {
+    "vendor_name": "Vivat Fina Vina D.O.O.",
+    "cost_usd": 467.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian wine wholesaler and retail chain operating since 1993 with wine bars and shops in Zagreb.",
+    "needs_correction": false,
+    "research_notes": "Vivat Fina Vina d.o.o. has been in fine wine trade since 1993. They operate wine shops and a wine bar in Zagreb, offering Croatian and international wines, spirits, olive oils, and wine accessories. Likely used for corporate hospitality/entertainment. G&A classification is appropriate."
+  },
+  {
+    "vendor_name": "E-Disti D.O.O.",
+    "cost_usd": 458.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Value-added IT distributor for Adriatic region specializing in UPS power systems, document scanners, and CAD software.",
+    "needs_correction": false,
+    "research_notes": "E-DISTI d.o.o. Croatia (est. 2014, Zagreb) is a Value Add Distributor covering Slovenia, Croatia, Serbia, and other Adriatic countries. Specializes in UPS power systems, document scanners, and CAD/BIM software. Parent company in Slovenia (est. 2010). IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Greencell Express Private Limited",
+    "cost_usd": 457.0,
+    "current_department": "G&A",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Indian transportation company operating NueGo electric bus services across 800+ routes in India.",
+    "needs_correction": true,
+    "research_notes": "Greencell Express Private Limited (est. 2021, Mumbai) operates NueGo electric bus services covering 813+ routes in India with 254 employees. This is a passenger transportation company, not courier/delivery services as originally described. Travel & Expenses is more appropriate for transportation services."
+  },
+  {
+    "vendor_name": "Edwardian Pastoria Hotels Ltd (The Londoner)",
+    "cost_usd": 433.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Luxury five-star hotel in Leicester Square, London, part of Edwardian Hotels group.",
+    "needs_correction": false,
+    "research_notes": "Edwardian Pastoria Hotels Ltd (company 05986690) operates The Londoner, a 350-room 'super boutique hotel' on Leicester Square opened in 2021. Part of Edwardian Hotels London group founded in 1977. BREEAM Excellent rated. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Tiganda J.D.O.O.",
+    "cost_usd": 432.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian company providing energy certification, building inspections, and HVAC system assessments.",
+    "needs_correction": true,
+    "research_notes": "Tiganda j.d.o.o. is a Croatian company based in Zagreb providing energy certification, energy inspection of buildings, and regular inspection of heating/cooling/air conditioning systems. These are building-related professional services, making Facilities & Real Estate more appropriate than G&A."
+  },
+  {
+    "vendor_name": "Franklin, Gringer & Cohen, P.C.",
+    "cost_usd": 427.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "New York law firm specializing in labor and employment law, commercial litigation, and real estate.",
+    "needs_correction": false,
+    "research_notes": "Franklin, Gringer & Cohen, P.C. is a Garden City, NY law firm with 30+ years experience. AV Preeminent rated in 2025. Practice areas include labor/employment law, commercial litigation, real estate, and family law. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Blitz - Cinestar D.O.O.",
+    "cost_usd": 426.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatia's largest cinema chain operator with 28 multiplexes and 182 screens across the Adriatic region.",
+    "needs_correction": false,
+    "research_notes": "Blitz-Cinestar d.o.o. (est. 2003, Zagreb) is a joint venture operating the largest cinema chain in Croatia and former Yugoslavia. 28 multiplexes, 182 halls, 27,500 seats, ~4.5M tickets/year. Won International Exhibitor of the Year 2019. Likely used for corporate entertainment/events. G&A is appropriate."
+  },
+  {
+    "vendor_name": "Lancefield Bus Service",
+    "cost_usd": 412.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Australian regional bus service operator in Victoria connecting Lancefield with Melbourne and surrounding areas.",
+    "needs_correction": false,
+    "research_notes": "Lancefield Bus Service is based at 71 Beckermans Lane, Lancefield VIC, Australia. Operates bus routes connecting Lancefield/Romsey with Sunbury and Melbourne. Victoria government expanded services with 60+ additional bus runs. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Super OdrediåTe D.O.O.",
+    "cost_usd": 378.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian business services company (limited information available).",
+    "needs_correction": false,
+    "research_notes": "Unable to find specific information about this Croatian company. The name appears to be 'Super Odredište' (meaning 'Super Destination') with encoding issues. Based on the limited cost and generic naming, maintaining G&A classification as best assessment."
+  },
+  {
+    "vendor_name": "Pmi Global Operations Center",
+    "cost_usd": 378.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Project Management Institute operations center providing professional certifications including PMP and CAPM.",
+    "needs_correction": false,
+    "research_notes": "PMI Global Operations Center is part of Project Management Institute, offering professional certifications (PMP, CAPM, etc.) and accreditation services. PMI certifications require 35 hours of project management education. Professional development/training falls under HR & People. Classification is correct."
+  },
+  {
+    "vendor_name": "Student Packers & Movers",
+    "cost_usd": 371.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Indian packing and moving service provider for relocations and luggage transport.",
+    "needs_correction": false,
+    "research_notes": "Student Packers & Movers is a Chennai-based moving company providing packing and relocation services across Tamil Nadu, Andhra Pradesh, Telangana, and other South Indian states. Originally started as student enterprise. Travel & Expenses classification for relocation services is correct."
+  },
+  {
+    "vendor_name": "Del Posto D.O.O.",
+    "cost_usd": 364.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Italian restaurant and wine bar located in Grand Hotel Slavia, Baška Voda, Croatia.",
+    "needs_correction": false,
+    "research_notes": "Del Posto is an upscale Italian restaurant & wine bar in Grand Hotel Slavia, Baška Voda, Croatia. Offers fine dining with seafood, meat dishes, and extensive wine list. Likely used for corporate dining/entertainment. G&A classification is appropriate."
+  },
+  {
+    "vendor_name": "Inicijativa Centar Za Edukaciju",
+    "cost_usd": 358.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian education center offering English language courses, Erasmus+ teacher training, and professional development.",
+    "needs_correction": false,
+    "research_notes": "Inicijativa - Centre for Education (est. 2003) in Zagreb and Split offers English courses using Callan Method, Erasmus+ teacher training, business English, digital marketing workshops, and soft skills development. Professional training/education falls under HR & People. Classification is correct."
+  },
+  {
+    "vendor_name": "Niva Transport J.D.O.O.",
+    "cost_usd": 358.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Croatian transportation services company.",
+    "needs_correction": false,
+    "research_notes": "Limited specific information found about Niva Transport j.d.o.o. Based on the company name indicating transportation services and the j.d.o.o. Croatian business structure, maintaining Travel & Expenses classification for transportation services."
+  },
+  {
+    "vendor_name": "Doctor Anywhere Operations Pte Ltd",
+    "cost_usd": 347.0,
+    "current_department": "Insurance",
+    "verified_department": "HR & People",
+    "verified_description": "Singapore-based telehealth company providing video consultations and digital healthcare services across Asia.",
+    "needs_correction": true,
+    "research_notes": "Doctor Anywhere (est. 2016, Singapore) is a telehealth platform serving 2.8M+ users across Southeast Asia. Offers video consultations, physical clinics, and corporate health solutions. Partners with major insurers (Cigna, AIA, etc.). While they partner with insurers, they are a healthcare service provider. HR & People is more appropriate as this is likely an employee healthcare benefit."
+  },
+  {
+    "vendor_name": "Spar Hrvatska D.O.O.",
+    "cost_usd": 341.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatia's third-largest supermarket chain with 140 SPAR and INTERSPAR stores nationwide.",
+    "needs_correction": false,
+    "research_notes": "SPAR Hrvatska d.o.o. (est. 2004, Zagreb) is part of SPAR Austria group. Operates 140 stores across 51 Croatian cities, 4,600+ employees, ~10% market share. Third-largest retailer in Croatia. Likely used for office supplies, catering, or employee refreshments. G&A classification is appropriate."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "row_num": 384,
+    "vendor_name": "Ustanova Za Medicinu Rada I Sporta Dr. Novacki",
+    "cost_usd": 20.0,
+    "cost_original": "$20",
+    "department": "HR & People",
+    "description": "Occupational and sports medicine clinic in Krapina, Croatia providing workplace health examinations and sports medicine services with over 35 years of experience",
+    "recommendation": "Consolidate",
+    "confidence": "HIGH",
+    "confidence_reason": "Verified as occupational health and sports medicine institution (Ustanova za medicinu rada i sporta dr. Novacki) in Krapina, Croatia. HR & People classification is correct as this relates to employee occupational health services. Consolidate recommendation appropriate for low-cost regional medical provider that could potentially be consolidated with other occupational health vendors."
+  },
+  {
+    "row_num": 385,
+    "vendor_name": "M&S Simply Food",
+    "cost_usd": 19.0,
+    "cost_original": "$19",
+    "department": "G&A",
+    "description": "Marks & Spencer convenience food retail stores - UK-based grocery chain specializing in premium ready meals, sandwiches, and food products",
+    "recommendation": "Optimize",
+    "confidence": "HIGH",
+    "confidence_reason": "Verified as Marks & Spencer Simply Food - a convenience food retail format of the major British retailer Marks & Spencer. G&A classification is correct for office food/refreshment purchases. Optimize recommendation appropriate as this is a low-value convenience food purchase that could be managed through expense policies or consolidated with other food vendors."
+  },
+  {
+    "row_num": 386,
+    "vendor_name": "Bakemono Bakers Melbourne",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Japanese-inspired artisan bakery in Melbourne CBD (Little Lonsdale Street/Drewery Lane) specializing in Japanese-French hybrid pastries, croissants, and baked goods",
+    "recommendation": "Optimize",
+    "confidence": "HIGH",
+    "confidence_reason": "Verified as Bakemono Bakers - a popular Japanese-style artisan bakery located at 273 Little Lonsdale Street, Melbourne. G&A classification is correct for office food/catering purchases. Optimize recommendation appropriate as this is a minimal expense for office food/meetings that should be managed through expense policies."
+  },
+  {
+    "row_num": 387,
+    "vendor_name": "Coles",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Coles Supermarkets - one of Australia's two largest supermarket chains with over 1,800 retail outlets nationwide, selling groceries and household items",
+    "recommendation": "Optimize",
+    "confidence": "HIGH",
+    "confidence_reason": "Verified as Coles Supermarkets - Australia's second-largest grocery retailer (27.9% market share) founded in 1914. G&A classification is correct for office supply/food purchases. Optimize recommendation appropriate as this is a minimal grocery expense that should be managed through expense policies rather than formal vendor management."
+  }
+]

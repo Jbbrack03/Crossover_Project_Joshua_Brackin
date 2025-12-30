@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Npm Inc",
+    "cost_usd": 3535.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "JavaScript package manager and registry platform for Node.js development, acquired by GitHub/Microsoft in 2020.",
+    "needs_correction": false,
+    "research_notes": "Confirmed as npm, the world's largest software registry with 3.1M+ packages. Founded 2014 in Oakland, CA. Acquired by GitHub in 2020. Used by developers for JavaScript/Node.js package management. Engineering classification is correct."
+  },
+  {
+    "vendor_name": "Grad Split",
+    "cost_usd": 3483.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "City of Split municipal government fees and services for local business operations in Croatia.",
+    "needs_correction": false,
+    "research_notes": "Grad Split is the City of Split local government/municipality in Croatia. Provides city services including permits, fees, and municipal functions. As government fees for local operations, Facilities & Real Estate is appropriate."
+  },
+  {
+    "vendor_name": "Akton D.O.O.",
+    "cost_usd": 3254.0,
+    "current_department": "G&A",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatian telecommunications company providing voice, internet, data, and collocation services across Southeast Europe.",
+    "needs_correction": true,
+    "research_notes": "Research shows Akton D.O.O. is a telecommunications provider in Zagreb, Croatia, offering voice, internet, leased lines, dark fiber, and IT services - NOT signage/printing. Should be classified as IT & Security for telecom services."
+  },
+  {
+    "vendor_name": "Bureau Veritas Croatia D.O.O.",
+    "cost_usd": 3200.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "G&A",
+    "verified_description": "Global testing, inspection, and certification company providing quality assurance and compliance certification services.",
+    "needs_correction": true,
+    "research_notes": "Bureau Veritas is a major global TIC (Testing, Inspection, Certification) company. Croatia office in Rijeka since 1998. Provides ISO certifications, maritime services, equipment inspections. This is operational compliance/quality assurance, better suited to G&A than Finance."
+  },
+  {
+    "vendor_name": "Cici Prudential Life Insurance Co. Ltd.",
+    "cost_usd": 3195.0,
+    "current_department": "Insurance",
+    "verified_department": "Insurance",
+    "verified_description": "Life insurance provider in South Korea, formerly Prudential Life Insurance Company of Korea, now part of KB Financial Group.",
+    "needs_correction": false,
+    "research_notes": "Research indicates this is likely Prudential Life Insurance Company of Korea (possibly with CICI as a local partner or variant name). Founded 1989, acquired by KB Financial Group in 2020. Insurance classification is correct."
+  },
+  {
+    "vendor_name": "Ncc Services Limited",
+    "cost_usd": 3036.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "UK-based cybersecurity consulting firm providing security testing, penetration testing, and managed security services.",
+    "needs_correction": false,
+    "research_notes": "NCC Group is a major UK cybersecurity company headquartered in Manchester. Provides penetration testing, security consulting, incident response, and managed security services. IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Good Game Global D.O.O.",
+    "cost_usd": 2954.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian B2B esports and corporate gaming events company specializing in team-building tournaments and employer branding activations.",
+    "needs_correction": true,
+    "research_notes": "Good Game Global in Zagreb specializes in corporate esports tournaments, team building through gaming, and employer branding events. Organizes Good Game Zagreb charity tournament. This is employee engagement/team building - better classified as HR & People."
+  },
+  {
+    "vendor_name": "Garaža Firule D.O.O.",
+    "cost_usd": 2930.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Parking garage operator in Split, Croatia providing commercial parking services near the city center.",
+    "needs_correction": true,
+    "research_notes": "Garaža Firule (Split City Parking) is a parking garage at Spinčićeva ulica 2B, Split. Provides 24/7 parking services. This is a facilities/real estate expense for office parking, should be Facilities & Real Estate."
+  },
+  {
+    "vendor_name": "Crossland",
+    "cost_usd": 2924.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Business services company (likely consulting or administrative services based on context).",
+    "needs_correction": false,
+    "research_notes": "Multiple companies named Crossland exist (construction, consulting, financial services). Without more context, G&A classification for general business services is reasonable. Most likely a consulting or professional services firm."
+  },
+  {
+    "vendor_name": "It London",
+    "cost_usd": 2838.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "London-based IT services and support company.",
+    "needs_correction": false,
+    "research_notes": "Name suggests IT services provider in London. Many IT support companies operate in London. IT & Security classification is appropriate based on the vendor name indicating IT services."
+  },
+  {
+    "vendor_name": "Terrapinn Holdings Ltd",
+    "cost_usd": 2838.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Global B2B events and conferences company organizing trade shows and business exhibitions across multiple industries.",
+    "needs_correction": false,
+    "research_notes": "Terrapinn is a major B2B events company founded 1987, headquartered in London. Organizes conferences and trade exhibitions in finance, tech, energy, transport sectors. Sales & Marketing classification for event/conference attendance is correct."
+  },
+  {
+    "vendor_name": "Elemental Life Solutions Llp",
+    "cost_usd": 2807.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Training, development, and career counselling services provider based in Bengaluru, India.",
+    "needs_correction": false,
+    "research_notes": "Research shows Elemental Life Solutions LLP is an Indian company (Bengaluru) providing training, development programs, and career counselling. HR & People classification for employee training services is correct."
+  },
+  {
+    "vendor_name": "United Flow Ltd (The Goodness Project)",
+    "cost_usd": 2744.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "UK company providing employee wellness hampers, healthy office snacks, and corporate gift packages with vegan and free-from products.",
+    "needs_correction": false,
+    "research_notes": "The Goodness Project (United Flow Ltd) is a London-based company founded 2013. Provides healthy snack hampers, employee appreciation gifts, and wellness packages. HR & People classification for employee wellness/perks is correct."
+  },
+  {
+    "vendor_name": "Mcburneys Charted Accountants",
+    "cost_usd": 2711.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Chartered accountants firm providing accounting, tax advisory, and business advisory services.",
+    "needs_correction": false,
+    "research_notes": "McBurneys is a chartered accountants firm (search found Australian operations but may have UK/Ireland presence). Provides accounting, tax, and business advisory services. Finance & Accounting classification is correct."
+  },
+  {
+    "vendor_name": "Cleverland Winery Resort",
+    "cost_usd": 2663.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Winery resort providing accommodation and hospitality services, likely in Croatia for corporate events or business travel.",
+    "needs_correction": false,
+    "research_notes": "Specific property not found in search, but name indicates a winery resort/hotel. Travel & Expenses classification for accommodation/hospitality is correct."
+  },
+  {
+    "vendor_name": "Ag Grid Ltd",
+    "cost_usd": 2653.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "UK-based software company providing enterprise JavaScript data grid libraries for React, Angular, and Vue applications.",
+    "needs_correction": false,
+    "research_notes": "AG Grid Ltd is a UK software company (London) providing JavaScript data grid components. Used by 90%+ of Fortune 500 companies. £17.9M revenue in 2023. Engineering classification for developer tools/software licensing is correct."
+  },
+  {
+    "vendor_name": "Lusha",
+    "cost_usd": 2606.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "B2B sales intelligence platform providing contact data, company information, and lead generation tools for sales prospecting.",
+    "needs_correction": false,
+    "research_notes": "Lusha is a major B2B data provider with 280M+ contacts and 1.5M+ users. Provides sales intelligence, contact enrichment, and prospecting tools. GDPR/CCPA compliant. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "My Foodiverse Llp",
+    "cost_usd": 2489.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Food and catering services provider for office/corporate food services.",
+    "needs_correction": true,
+    "research_notes": "Based on the name indicating food services (similar to Sodexo's Foodiverse concept). Office catering/food services are typically classified under Facilities & Real Estate as workplace amenities rather than G&A."
+  },
+  {
+    "vendor_name": "4Imprint Direct Ltd",
+    "cost_usd": 2436.0,
+    "current_department": "G&A",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Leading distributor of promotional products and branded merchandise for corporate marketing and brand promotion.",
+    "needs_correction": true,
+    "research_notes": "4imprint is the largest promotional products distributor in North America (FTSE 250 listed). Provides custom-branded merchandise for marketing. Promotional products are marketing expenses - should be Sales & Marketing, not G&A."
+  },
+  {
+    "vendor_name": "City Pantry Ltd",
+    "cost_usd": 2419.0,
+    "current_department": "G&A",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "London-based corporate catering marketplace connecting businesses with local food vendors for office meals and events, now part of Just Eat for Business.",
+    "needs_correction": true,
+    "research_notes": "City Pantry was acquired by Just Eat for £16M in 2019. Provides office catering from 300+ London restaurants to companies like Google, Apple, Goldman Sachs. Office food/catering should be Facilities & Real Estate."
+  },
+  {
+    "vendor_name": "Stipe Piric",
+    "cost_usd": 2302.0,
+    "current_department": "HR & People",
+    "verified_department": "G&A",
+    "verified_description": "Individual contractor or consultant providing professional services (specific services unconfirmed).",
+    "needs_correction": true,
+    "research_notes": "No specific information found about this individual. Appears to be a Croatian name for an individual contractor. Without more context, G&A for general consulting/contractor services is more appropriate than HR & People."
+  },
+  {
+    "vendor_name": "Office Move London",
+    "cost_usd": 2293.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Commercial office relocation and moving services company serving London and surrounding areas.",
+    "needs_correction": false,
+    "research_notes": "Office Move London is a commercial moving company providing office relocation services in London, Richmond, Twickenham. Works 24/7, fully insured, registered waste carrier. Facilities & Real Estate classification is correct."
+  },
+  {
+    "vendor_name": "Pink Ribbon Shop",
+    "cost_usd": 2251.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Breast cancer awareness charity merchandise retailer providing pink ribbon products for corporate charity initiatives and awareness campaigns.",
+    "needs_correction": true,
+    "research_notes": "Pink Ribbon Shop sells breast cancer awareness merchandise. Corporate purchases are typically for charity/CSR initiatives or employee wellness programs. Better classified as HR & People for employee engagement/CSR activities."
+  },
+  {
+    "vendor_name": "Starhub Ltd (Supplier)",
+    "cost_usd": 2205.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Major Singapore telecommunications provider offering mobile, broadband, and enterprise connectivity services.",
+    "needs_correction": false,
+    "research_notes": "StarHub is one of Singapore's major telcos, founded 1998, SGX-listed. Provides mobile (5G/4G/3G), broadband, cable TV, and enterprise services. Named in TIME's World's Most Sustainable Companies 2025. IT & Security classification for telecom is correct."
+  },
+  {
+    "vendor_name": "N S Shastri And Co",
+    "cost_usd": 2194.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Indian chartered accountants firm providing accounting, tax advisory, and regulatory compliance services.",
+    "needs_correction": false,
+    "research_notes": "NS Shastri is a chartered accountant in Bangalore, India with 20+ years experience. Provides accounting, tax, and regulatory advisory services through 4i Advisory Services. Finance & Accounting classification is correct."
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "row_num": 384,
+    "vendor_name": "Ustanova Za Medicinu Rada I Sporta Dr. Novacki",
+    "cost_usd": 20.0,
+    "cost_original": "$20",
+    "department": "HR & People",
+    "description": "Occupational health clinic (Croatia)",
+    "recommendation": "Consolidate",
+    "confidence": "NEEDS_RESEARCH",
+    "confidence_reason": "Vendor identity/classification not verified"
+  },
+  {
+    "row_num": 385,
+    "vendor_name": "M&S Simply Food",
+    "cost_usd": 19.0,
+    "cost_original": "$19",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize",
+    "confidence": "NEEDS_RESEARCH",
+    "confidence_reason": "Vendor identity/classification not verified"
+  },
+  {
+    "row_num": 386,
+    "vendor_name": "Bakemono Bakers Melbourne",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize",
+    "confidence": "NEEDS_RESEARCH",
+    "confidence_reason": "Vendor identity/classification not verified"
+  },
+  {
+    "row_num": 387,
+    "vendor_name": "Coles",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize",
+    "confidence": "NEEDS_RESEARCH",
+    "confidence_reason": "Vendor identity/classification not verified"
+  }
+]

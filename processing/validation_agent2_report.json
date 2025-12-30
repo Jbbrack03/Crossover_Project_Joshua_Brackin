@@ -1,0 +1,36 @@
+{
+  "total_vendors": 385,
+  "fields_validation": {
+    "vendor_name": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    },
+    "department": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    },
+    "description": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    },
+    "recommendation": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    },
+    "confidence": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    },
+    "cost_usd": {
+      "complete": 385,
+      "missing": 0,
+      "invalid": []
+    }
+  },
+  "vendors_with_issues": []
+}

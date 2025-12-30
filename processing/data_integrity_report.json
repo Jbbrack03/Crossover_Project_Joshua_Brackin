@@ -1,0 +1,74 @@
+{
+  "vendor_count": {
+    "json": 385,
+    "csv": 385,
+    "summary": 385,
+    "opportunities": 385,
+    "expected": 385,
+    "match": true
+  },
+  "total_spend": {
+    "calculated": 7887222.0,
+    "stated": 7887222.0,
+    "summary_stated": 7887222.0,
+    "opportunities_stated": 7887222,
+    "difference": 0.0,
+    "match": true
+  },
+  "recommendation_counts": {
+    "calculated": {
+      "Optimize": 344,
+      "Consolidate": 16,
+      "Terminate": 22,
+      "Retain": 3
+    },
+    "stated": {
+      "Optimize": 344,
+      "Terminate": 22,
+      "Consolidate": 16,
+      "Retain": 3
+    },
+    "summary": {
+      "Optimize": 344,
+      "Consolidate": 16,
+      "Terminate": 22,
+      "Retain": 3
+    },
+    "match": true
+  },
+  "department_counts": {
+    "calculated": {
+      "Sales & Marketing": 30,
+      "Travel & Expenses": 31,
+      "Finance & Accounting": 38,
+      "Facilities & Real Estate": 42,
+      "Insurance": 13,
+      "Engineering": 24,
+      "IT & Security": 43,
+      "HR & People": 66,
+      "Legal": 24,
+      "G&A": 74
+    },
+    "stated": {
+      "Sales & Marketing": 30,
+      "Travel & Expenses": 31,
+      "Finance & Accounting": 38,
+      "Facilities & Real Estate": 41,
+      "Insurance": 13,
+      "Engineering": 24,
+      "IT & Security": 43,
+      "HR & People": 65,
+      "Legal": 23,
+      "G&A": 74,
+      "Facilities": 1,
+      "HR": 1,
+      "Legal & Compliance": 1
+    },
+    "non_standard_departments": [],
+    "match": false
+  },
+  "data_integrity_score": 9,
+  "discrepancies": [
+    "Department count mismatch"
+  ]
+}

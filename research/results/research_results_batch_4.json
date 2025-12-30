@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Centar Za Sigurnost D.O.O.",
+    "cost_usd": 4991.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Croatian technical testing and analysis company providing security certification and compliance services",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Company registered in Zagreb, Croatia with primary business activity 7120 - Technical testing and analysis. Operates in professional, scientific and technical activities sector. Founded in 2004, had 11 employees and €475,711 revenue in 2023. Classification as IT & Security is appropriate for security certification and compliance services."
+  },
+  {
+    "vendor_name": "Profi Bar D.O.O.",
+    "cost_usd": 4917.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian bar and hospitality equipment/supplies supplier",
+    "needs_correction": false,
+    "research_notes": "Limited online information found. Based on name structure (D.O.O. is Croatian for LLC) and 'Profi Bar' naming convention, company appears to be a bar/hospitality equipment supplier. Classification as G&A for office/hospitality supplies is appropriate."
+  },
+  {
+    "vendor_name": "Pinnacle Partnership Ca",
+    "cost_usd": 4836.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "California-based business consulting firm providing strategic management and consulting services",
+    "needs_correction": false,
+    "research_notes": "Multiple Pinnacle consulting firms exist in California including Pinnacle Consulting Services (LA), Pinnacle Partners (sales/marketing consulting), and Pinnacle Consulting Group (Newport Beach). Without specific identifier, most likely a business/financial consulting firm. Finance & Accounting classification is reasonable for business consulting services."
+  },
+  {
+    "vendor_name": "The Virtual Legal Counsel Ltd",
+    "cost_usd": 4800.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "UK-based legal services company providing virtual legal counsel services",
+    "needs_correction": false,
+    "research_notes": "Confirmed: UK registered company (number 11957484) incorporated April 2019, currently Active. Registered in Bristol, England. Provides virtual/remote legal counsel services. Legal department classification is correct."
+  },
+  {
+    "vendor_name": "Australian Payroll Professionals Pty Ltd",
+    "cost_usd": 4399.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Australian payroll outsourcing and processing services provider",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Australian proprietary company registered July 2002 (ACN 101239285), headquartered in NSW post code 2150. Provides payroll processing and outsourcing services. HR & People classification is correct for payroll services."
+  },
+  {
+    "vendor_name": "Inter Continental Chennai Mahabalipuram Resort",
+    "cost_usd": 4393.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "5-star luxury IHG resort hotel located on Bay of Bengal coast near Chennai, India",
+    "needs_correction": false,
+    "research_notes": "Confirmed: InterContinental Chennai Mahabalipuram Resort by IHG is a 5-star luxury resort with 105 rooms on East Coast Road near UNESCO World Heritage sites. First InterContinental resort in India. Features include private beach, Ayurvedic spa, outdoor pool. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Pinsent Masons Mpillay Llp",
+    "cost_usd": 4078.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "International law firm joint venture in Singapore specializing in construction, infrastructure, and TMT sectors",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Pinsent Masons MPillay LLP is one of the first international law firms with Joint Law Venture in Singapore since 2010. Founded by Mohan Pillay. Specializes in construction, engineering, energy, infrastructure law. Ranked Band 1 for Construction in Singapore by Chambers 2025. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Calm Achiever(A Unit Of Mohsin Ali Vakil)",
+    "cost_usd": 4071.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Indian training and coaching company specializing in GTD (Getting Things Done) productivity training and Holacracy organizational coaching",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Calm Achiever is co-founded by Mohammed Ali Vakil, based in Bangalore, India. They are the Master Franchise holder for GTD (Getting Things Done) training in India and only certified Holacracy licensee in India. Provides productivity training, corporate workshops, and organizational coaching. HR & People classification is correct for training/coaching services."
+  },
+  {
+    "vendor_name": "Puducherry Backwater Resort Private Limited",
+    "cost_usd": 4056.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Indian resort hotel company operating Lagoon Sarovar Premiere Resort in Pondicherry",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Private Limited Company incorporated October 2006 in Pondicherry, India. Operates Lagoon Sarovar Premiere Resort overlooking Paradise Backwaters (Bay of Bengal). Classified as Micro enterprise in Short Term Accommodation Activities. Authorized capital Rs 5 Cr. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Orionw Llc",
+    "cost_usd": 4025.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Legal",
+    "verified_description": "Singapore-based boutique law firm specializing in TMT (Technology, Media, Telecommunications) and FinTech legal services",
+    "needs_correction": true,
+    "research_notes": "CORRECTION NEEDED: OrionW LLC is actually a boutique law firm in Singapore (6 Battery Road) specializing in TMT, FinTech, data protection, corporate, and IP law. They advise technology companies, startups, and enterprises on regulatory compliance and transactions. Should be reclassified from Finance & Accounting to Legal."
+  },
+  {
+    "vendor_name": "Pluxee India Private Limited",
+    "cost_usd": 3994.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Indian employee benefits platform (formerly Sodexo BRS) providing meal cards, gift cards, and employee reward programs",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Pluxee (formerly Sodexo BRS) is India's leading employee benefits and engagement solutions provider. Partners with 11,000+ companies. Offers meal cards (tax savings up to Rs 12,000 annually), gift cards, wellness programs, and recognition programs. Accepted at 1800+ cities. HR & People classification is correct for employee benefits."
+  },
+  {
+    "vendor_name": "O'Donnell Salzano Lawyers",
+    "cost_usd": 3955.0,
+    "current_department": "Legal",
+    "verified_department": "Legal",
+    "verified_description": "Melbourne-based boutique law firm specializing in commercial transactions, property, and dispute resolution",
+    "needs_correction": false,
+    "research_notes": "Confirmed: O'Donnell Salzano Lawyers is a boutique legal practice in Melbourne (Level 4, Bank House, 11-19 Bank Place). Founded ~20 years ago. Specializes in commercial transactions, property, litigation, IP, and corporate law. Serves technology, manufacturing, finance, utilities sectors. Legal classification is correct."
+  },
+  {
+    "vendor_name": "Papertrail Inc",
+    "cost_usd": 3900.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "SolarWinds cloud-hosted log management and aggregation service for infrastructure and application troubleshooting",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Papertrail (now SolarWinds Papertrail) is a cloud-based log management SaaS platform. Aggregates logs from applications, servers, network devices, and services. Features include real-time log tailing, search, alerts, and integrations with Slack, PagerDuty, etc. Engineering classification is correct for dev/ops tooling."
+  },
+  {
+    "vendor_name": "Sniper Systems And Solutions Private Limited",
+    "cost_usd": 3899.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Chennai-based enterprise IT solutions provider and authorized reseller for Nvidia, Apple, Autodesk, Adobe",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Sniper Systems & Solutions Pvt Ltd is a comprehensive enterprise IT solutions provider based in Chennai, India. Founded June 2009, has 82 employees. Authorized reseller for major brands (Nvidia, Apple, Autodesk, Adobe). Serves IT/ITeS, healthcare, education, government. Revenue INR 100-500 Cr. IT & Security classification is correct."
+  },
+  {
+    "vendor_name": "Trocadero (London) Hotel Ltd",
+    "cost_usd": 3868.0,
+    "current_department": "Travel & Expenses",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "London hotel property company operating Zedwell Piccadilly with 728 rooms near Piccadilly Circus",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Trocadero (London) Hotel Ltd is registered with UK Companies House. The Trocadero building at Piccadilly Circus was converted to Zedwell Hotel Piccadilly, which opened February 2020 with 728 rooms. Owned by Criterion Capital. Travel & Expenses classification is correct."
+  },
+  {
+    "vendor_name": "Common Desk, Llc",
+    "cost_usd": 3842.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Texas-based coworking and flexible office space provider with 43+ locations across TX and NC",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Common Desk offers coworking spaces, private offices, and conference rooms. Founded 2015 with first location in Dallas. Now has 43 locations in 9 cities including Dallas, Fort Worth, Austin, Houston, San Antonio. Features include 24/7 access, monitors, WiFi, coffee. Facilities & Real Estate classification is correct."
+  },
+  {
+    "vendor_name": "Hep Elektra D.O.O.",
+    "cost_usd": 3735.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian national electricity supply company serving household and business customers",
+    "needs_correction": false,
+    "research_notes": "Confirmed: HEP Elektra d.o.o. was established November 2016 as electricity supply subsidiary of Hrvatska elektroprivreda (Croatian national power company). Supplies 2+ million household metering points (89% market share) and 76,000 other customers. 257 employees in 2024. Facilities & Real Estate classification is appropriate for utility services."
+  },
+  {
+    "vendor_name": "Semrush Inc",
+    "cost_usd": 3730.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "AI-powered digital marketing platform providing SEO, competitive research, content, and advertising tools",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Semrush is a publicly traded company (NYSE: SEMR) founded by Oleg Shchegolev and Dmitri Melnikov. Went public March 2021. 1000+ employees. Offers 55+ tools for SEO, keyword research, competitor analysis, content marketing. Used by Tesla, Samsung, P&G. Adobe announced $1.9B acquisition in Nov 2025. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "Golubica Parking D.O.O.",
+    "cost_usd": 3726.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "Croatian parking services company operating four parking facilities in Zagreb",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Golubica Parking d.o.o. is based in Zagreb, Croatia (MBS: 080828665). Founded January 2013. Operates 4 parking facilities: Parking Branimirova, Parking Cibona, Parking Radnicka, and Parking Zavrtnica. 4 employees, €659,140 revenue in 2023. Facilities & Real Estate classification is correct for parking services."
+  },
+  {
+    "vendor_name": "Zivi Napitak D.O.O.",
+    "cost_usd": 3700.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian vending machine operator providing beverage and snack vending services under VIVASVENDING brand",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Zivi Napitak d.o.o. founded 2013 in Zagreb (Karlovacka cesta 92). Operates under VIVASVENDING brand with 800+ vending machines across Croatia. Part of VIVAS group (AQUAVIVA, VIVASBAR, VIVASCAFFE). HACCP certified. G&A classification is appropriate for office vending/beverage services."
+  },
+  {
+    "vendor_name": "Gym4You D.O.O.",
+    "cost_usd": 3692.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatia's largest fitness center chain with 43 locations across 9 cities offering 24/7 gym access",
+    "needs_correction": true,
+    "research_notes": "CORRECTION NEEDED: Gyms4you D.O.O. (MBS 080928102) is Croatia's largest fitness chain, not events/entertainment. Founded 2015, now has 43 locations in Zagreb, Split, Rijeka, Osijek, etc. Features Technogym equipment, Les Mills group classes, 24/7 access. This appears to be an employee wellness/fitness benefit, which should be classified under HR & People rather than G&A."
+  },
+  {
+    "vendor_name": "Aha! Labs Inc",
+    "cost_usd": 3689.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "Product roadmap and development software platform for strategy, planning, and team collaboration",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Aha! Labs Inc was founded 2013 in Menlo Park, California by Brian de Haaff and Chris Waters. Self-funded company. Offers SaaS products: Aha! Roadmaps, Aha! Ideas, Aha! Develop, Aha! Notebooks, Aha! Discovery. 1+ million users. Integrates with Jira, GitHub, Slack. Pricing $59-149/user/month. Engineering classification is correct for product development software."
+  },
+  {
+    "vendor_name": "Orcola D.O.O.",
+    "cost_usd": 3545.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Croatian food and beverage services company",
+    "needs_correction": false,
+    "research_notes": "Limited information found. Based on D.O.O. (Croatian LLC) structure and current classification as food/beverage services, maintaining G&A classification. Company may be a local catering or food service provider for office operations."
+  },
+  {
+    "vendor_name": "Kryterion, Inc.",
+    "cost_usd": 3541.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Global leader in online certification testing and proctored assessment platform services",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Kryterion established 2001, pioneered online proctoring in 2005. Their Webassessor SaaS platform enables exam authoring, delivery, proctoring, and reporting. 96% candidate satisfaction. Serves professional associations, tech companies, regulatory bodies. Used for certification programs. HR & People classification is correct for testing/certification services."
+  },
+  {
+    "vendor_name": "Info Edge India Limited",
+    "cost_usd": 3536.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Indian internet company operating Naukri.com job portal and recruitment platform",
+    "needs_correction": false,
+    "research_notes": "Confirmed: Info Edge is India's premier internet company in recruitment. Operates naukri.com (46M registered job seekers), naukrigulf.com, iimjobs.com, firstnaukri.com. Also owns 99acres.com, jeevansathi.com, shiksha.com. Revenue from job listings, resume database access, employer branding. HR & People classification is correct for recruitment services."
+  }
+]

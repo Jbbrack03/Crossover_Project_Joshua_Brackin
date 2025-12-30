@@ -1,0 +1,158 @@
+{
+  "analysis_date": "2025-12-30",
+  "total_annual_spend": 7887222,
+  "total_vendors": 385,
+  "executive_summary": {
+    "total_savings_potential": {
+      "conservative": 225021,
+      "moderate": 447248,
+      "aggressive": 669474
+    },
+    "moderate_scenario_breakdown": {
+      "salesforce_optimization_10_percent": 311723,
+      "facilities_consolidation_10_percent": 131982,
+      "discretionary_termination_100_percent": 2045,
+      "vendor_consolidation_20_percent": 1498,
+      "total": 447248
+    },
+    "savings_as_percentage_of_spend": {
+      "conservative": "2.9%",
+      "moderate": "5.7%",
+      "aggressive": "8.5%"
+    }
+  },
+  "top_3_strategic_opportunities": [
+    {
+      "rank": 1,
+      "opportunity": "Salesforce Contract Renegotiation",
+      "vendor": "Salesforce Uk Ltd-Uk",
+      "current_spend": 3117226,
+      "spend_percentage": "39.5%",
+      "department": "Sales & Marketing",
+      "savings_estimate": {
+        "conservative_5_percent": 155861,
+        "moderate_10_percent": 311723,
+        "aggressive_15_percent": 467584
+      },
+      "recommended_savings_target": 311723,
+      "rationale": "As the single largest vendor representing nearly 40% of total spend, Salesforce presents the highest-impact optimization opportunity. Industry benchmarks suggest 10-15% savings are achievable through license optimization, user audit, and contract renegotiation.",
+      "action_items": [
+        "Conduct full user license audit to identify unused/underutilized seats",
+        "Review feature usage to determine if downgrade to lower tier is possible",
+        "Engage Salesforce account team for contract renegotiation",
+        "Consider multi-year commitment in exchange for discount",
+        "Evaluate Salesforce alternatives for non-critical functions"
+      ],
+      "implementation_timeline": "90 days",
+      "risk_level": "Low - optimization does not impact business operations"
+    },
+    {
+      "rank": 2,
+      "opportunity": "Facilities & Real Estate Portfolio Consolidation",
+      "current_spend": 1319825,
+      "spend_percentage": "16.7%",
+      "vendor_count": 42,
+      "key_vendors": [
+        {"name": "Tog Uk Properties Limited", "spend": 263821},
+        {"name": "Cloudcrossing Bvba", "spend": 208675},
+        {"name": "Zagrebtower D.O.O.", "spend": 183754},
+        {"name": "Innovent Spaces Private Limited", "spend": 147348},
+        {"name": "Weking D.O.O.", "spend": 144093},
+        {"name": "Gpt Space & Co", "spend": 133507},
+        {"name": "Wework Singapore Pte. Ltd.", "spend": 64373}
+      ],
+      "savings_estimate": {
+        "conservative_5_percent": 65991,
+        "moderate_10_percent": 131982,
+        "aggressive_15_percent": 197974
+      },
+      "recommended_savings_target": 131982,
+      "rationale": "The acquired company operates from 21+ office/workspace locations across multiple countries with fragmented vendors. Post-acquisition presents an opportunity to consolidate into preferred corporate facilities and renegotiate rates leveraging combined entity scale.",
+      "action_items": [
+        "Map all physical office locations and headcount by site",
+        "Identify opportunities to consolidate into existing parent company offices",
+        "Renegotiate coworking agreements (WeWork, TOG, etc.) using combined volume",
+        "Review lease terms for flexibility/early termination options",
+        "Develop hybrid work policy to reduce real estate footprint"
+      ],
+      "implementation_timeline": "180 days",
+      "risk_level": "Medium - requires coordination with local teams"
+    },
+    {
+      "rank": 3,
+      "opportunity": "Discretionary & Non-Essential Vendor Termination",
+      "current_spend": 2045,
+      "vendor_count": 22,
+      "savings_estimate": {
+        "immediate_termination": 2045
+      },
+      "recommended_savings_target": 2045,
+      "savings_rate": "100%",
+      "categories": {
+        "food_beverage": {
+          "count": 8,
+          "spend": 639,
+          "vendors": ["The Cook Kitchen", "Kat's Kitchen", "Soho Kitchen Ltd", "Axil Coffee Roasters", "Istra Wine", "Cupcake Central", "Harissa D.O.O.", "Fortis Trade J.D.O.O. (BANKRUPT)"]
+        },
+        "retail_personal": {
+          "count": 6,
+          "spend": 582,
+          "vendors": ["Notino S.R.O. (beauty retailer)", "Monile J.D.O.O. (clothing)", "Pepco Croatia D.O.O.", "Meluba Limited", "Sportska Udruga Split", "Sport Vision D.O.O."]
+        },
+        "gifts_flowers": {
+          "count": 1,
+          "spend": 162,
+          "vendors": ["Floom Ltd (flower delivery)"]
+        },
+        "other_non_essential": {
+          "count": 7,
+          "spend": 662,
+          "vendors": ["Illunis D.O.O.", "Bonus Opinio D.O.O.", "Till Trade D.O.O.", "Retriever Llc", "Lider Media D.O.O.", "Mithras Consultants", "6Sense Insights Inc"]
+        }
+      },
+      "rationale": "These vendors represent non-business-essential spending including personal retail purchases, discretionary food/beverage, and gifts that should not be corporate expenses. One vendor (Fortis Trade) is confirmed bankrupt.",
+      "action_items": [
+        "Immediately stop payments to Fortis Trade J.D.O.O. (bankrupt company)",
+        "Review expense policy to eliminate personal retail reimbursements",
+        "Consolidate team building/catering under approved vendors only",
+        "Implement pre-approval workflow for discretionary spending",
+        "Communicate expense policy changes to all employees"
+      ],
+      "implementation_timeline": "30 days",
+      "risk_level": "Very Low - no business impact",
+      "urgent_action": {
+        "vendor": "Fortis Trade J.D.O.O.",
+        "reason": "Company is in bankruptcy ('u stečaju') and removed from Croatian business registry",
+        "required_action": "Cease all payments immediately and verify no outstanding receivables"
+      }
+    }
+  ],
+  "additional_opportunities": {
+    "telecommunications_consolidation": {
+      "vendors": ["Telefonica Compras Electronicas S.L.", "Zettanet", "Avoxi Inc", "Click Send Pty Ltd"],
+      "current_spend": 6573,
+      "potential_savings": "15-25% through vendor consolidation"
+    },
+    "courier_shipping_consolidation": {
+      "vendors": ["Parcelforce Worldwide", "Wolt Enterprises Oy", "Gophr", "Uber Eats"],
+      "current_spend": 319,
+      "potential_savings": "Negotiate corporate rates with single provider"
+    },
+    "printing_promotional_consolidation": {
+      "vendors": ["Puzzle Promotion", "Vistaprint", "Kall Kwik"],
+      "current_spend": 328,
+      "potential_savings": "Consolidate under single preferred vendor"
+    }
+  },
+  "mandatory_expenses_cannot_cut": [
+    {"vendor": "Cayman Islands Government", "spend": 56, "reason": "Mandatory business registration fees"},
+    {"vendor": "Post Office Ltd", "spend": 32, "reason": "Essential postal services"},
+    {"vendor": "Axosoft GitKraken", "spend": 54, "reason": "Essential developer productivity tool"}
+  ],
+  "recommendations_summary": {
+    "Terminate": {"count": 22, "spend": 2045},
+    "Consolidate": {"count": 16, "spend": 7487},
+    "Optimize": {"count": 344, "spend": 7877548},
+    "Retain": {"count": 3, "spend": 142}
+  }
+}

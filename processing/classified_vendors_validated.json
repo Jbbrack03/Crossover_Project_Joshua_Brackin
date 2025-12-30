@@ -1,0 +1,3473 @@
+[
+  {
+    "row_num": 2,
+    "vendor_name": "Salesforce Uk Ltd-Uk",
+    "cost_usd": 3117226.0,
+    "cost_original": "$3,117,226",
+    "department": "Sales & Marketing",
+    "description": "Customer relationship management (CRM) platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 3,
+    "vendor_name": "Navan (Tripactions Inc)",
+    "cost_usd": 357984.0,
+    "cost_original": "$357,984",
+    "department": "Travel & Expenses",
+    "description": "Corporate travel and expense management",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 4,
+    "vendor_name": "Bdo Llp",
+    "cost_usd": 343081.0,
+    "cost_original": "$343,081",
+    "department": "Finance & Accounting",
+    "description": "Global accounting and advisory firm",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 5,
+    "vendor_name": "Tog Uk Properties Limited",
+    "cost_usd": 263821.0,
+    "cost_original": "$263,821",
+    "department": "Facilities & Real Estate",
+    "description": "Flexible office space provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 6,
+    "vendor_name": "Cloudcrossing Bvba",
+    "cost_usd": 208675.0,
+    "cost_original": "$208,675",
+    "department": "Engineering",
+    "description": "Salesforce document automation apps (PDF Butler, Collaboration Butler)",
+    "recommendation": "Optimize",
+    "validation_note": "Corrected from Facilities & Real Estate based on web research"
+  },
+  {
+    "row_num": 7,
+    "vendor_name": "Zagrebtower D.O.O.",
+    "cost_usd": 183754.0,
+    "cost_original": "$183,754",
+    "department": "Facilities & Real Estate",
+    "description": "Office building (Croatia)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 8,
+    "vendor_name": "Innovent Spaces Private Limited",
+    "cost_usd": 147348.0,
+    "cost_original": "$147,348",
+    "department": "Facilities & Real Estate",
+    "description": "Office space provider (India)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 9,
+    "vendor_name": "Weking D.O.O.",
+    "cost_usd": 144093.0,
+    "cost_original": "$144,093",
+    "department": "Facilities & Real Estate",
+    "description": "Office space (Croatia)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 10,
+    "vendor_name": "Jensten Insurance Brokers",
+    "cost_usd": 142700.0,
+    "cost_original": "$142,700",
+    "department": "Insurance",
+    "description": "Insurance broker",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 11,
+    "vendor_name": "Gpt Space & Co",
+    "cost_usd": 133507.0,
+    "cost_original": "$133,507",
+    "department": "Facilities & Real Estate",
+    "description": "Office space provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 12,
+    "vendor_name": "Aetna Life And Casualty Ltd",
+    "cost_usd": 124661.0,
+    "cost_original": "$124,661",
+    "department": "Insurance",
+    "description": "Health insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 13,
+    "vendor_name": "Rsm Uk Corporate Finance Llp",
+    "cost_usd": 117078.0,
+    "cost_original": "$117,078",
+    "department": "Finance & Accounting",
+    "description": "Audit, tax, and consulting services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 14,
+    "vendor_name": "Amazon Web Services Llc",
+    "cost_usd": 106399.0,
+    "cost_original": "$106,399",
+    "department": "Engineering",
+    "description": "Cloud infrastructure provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 15,
+    "vendor_name": "Telefonica Global Services Gmbh",
+    "cost_usd": 89880.0,
+    "cost_original": "$89,880",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 16,
+    "vendor_name": "Hr Solution International Gmbh",
+    "cost_usd": 80823.0,
+    "cost_original": "$80,823",
+    "department": "HR & People",
+    "description": "HR consulting and services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 17,
+    "vendor_name": "4I Advisory Services",
+    "cost_usd": 71860.0,
+    "cost_original": "$71,860",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 18,
+    "vendor_name": "Bisley Law Ltd",
+    "cost_usd": 67414.0,
+    "cost_original": "$67,414",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 19,
+    "vendor_name": "Infosys",
+    "cost_usd": 66570.0,
+    "cost_original": "$66,570",
+    "department": "IT & Security",
+    "description": "IT consulting and services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 20,
+    "vendor_name": "Big Frontier Pty Ltd (Cult Of Monday)",
+    "cost_usd": 66131.0,
+    "cost_original": "$66,131",
+    "department": "HR & People",
+    "description": "Leadership development and organizational consulting firm",
+    "recommendation": "Optimize",
+    "validation_note": "Corrected from Finance & Accounting based on web research"
+  },
+  {
+    "row_num": 21,
+    "vendor_name": "Harmonic Group Limited",
+    "cost_usd": 65418.0,
+    "cost_original": "$65,418",
+    "department": "HR & People",
+    "description": "Finance and operations recruitment agency (B Corp certified)",
+    "recommendation": "Consolidate",
+    "validation_note": "Corrected from Finance & Accounting based on web research"
+  },
+  {
+    "row_num": 22,
+    "vendor_name": "Wework Singapore Pte. Ltd.",
+    "cost_usd": 64373.0,
+    "cost_original": "$64,373",
+    "department": "Facilities & Real Estate",
+    "description": "Flexible coworking office space",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 23,
+    "vendor_name": "Cloud Technology Solutions Ltd",
+    "cost_usd": 60661.0,
+    "cost_original": "$60,661",
+    "department": "IT & Security",
+    "description": "Cloud consulting and services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 24,
+    "vendor_name": "Navan, Inc",
+    "cost_usd": 57929.0,
+    "cost_original": "$57,929",
+    "department": "Travel & Expenses",
+    "description": "Corporate travel and expense management (duplicate entry with Navan Tripactions)",
+    "recommendation": "Consolidate",
+    "validation_note": "Corrected from Travel & Expenses based on web research"
+  },
+  {
+    "row_num": 25,
+    "vendor_name": "Tmforum",
+    "cost_usd": 57560.0,
+    "cost_original": "$57,560",
+    "department": "G&A",
+    "description": "Telecommunications industry association membership",
+    "recommendation": "Optimize",
+    "validation_note": "Corrected from Sales & Marketing based on web research"
+  },
+  {
+    "row_num": 26,
+    "vendor_name": "Linkedin Ireland Limited",
+    "cost_usd": 55573.0,
+    "cost_original": "$55,573",
+    "department": "Sales & Marketing",
+    "description": "Professional networking and recruiting platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 27,
+    "vendor_name": "Kimble Applications Ltd",
+    "cost_usd": 52825.0,
+    "cost_original": "$52,825",
+    "department": "Finance & Accounting",
+    "description": "Professional services automation and financials",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 28,
+    "vendor_name": "Sage Uk Limited",
+    "cost_usd": 46895.0,
+    "cost_original": "$46,895",
+    "department": "Finance & Accounting",
+    "description": "Accounting and business management software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 29,
+    "vendor_name": "Grant Thornton",
+    "cost_usd": 46539.0,
+    "cost_original": "$46,539",
+    "department": "Finance & Accounting",
+    "description": "Audit, tax, and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 30,
+    "vendor_name": "SveuäIliå¡Te U Zagrebu, Studentski Centar",
+    "cost_usd": 44299.0,
+    "cost_original": "$44,299",
+    "department": "Facilities & Real Estate",
+    "description": "University student center facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 31,
+    "vendor_name": "Ss&C Intralinks Inc",
+    "cost_usd": 39966.0,
+    "cost_original": "$39,966",
+    "department": "Finance & Accounting",
+    "description": "Secure document sharing for financial transactions",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 32,
+    "vendor_name": "Veniture D.O.O.",
+    "cost_usd": 39342.0,
+    "cost_original": "$39,342",
+    "department": "Engineering",
+    "description": "Atlassian solutions and DevOps consultancy (now part of Adaptavist)",
+    "recommendation": "Optimize",
+    "validation_note": "Corrected from Finance & Accounting based on web research"
+  },
+  {
+    "row_num": 33,
+    "vendor_name": "Accutrainee Limited",
+    "cost_usd": 38841.0,
+    "cost_original": "$38,841",
+    "department": "HR & People",
+    "description": "Legal trainee recruitment",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 34,
+    "vendor_name": "Mason Frank International Ltd",
+    "cost_usd": 38148.0,
+    "cost_original": "$38,148",
+    "department": "HR & People",
+    "description": "Salesforce recruitment agency",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 35,
+    "vendor_name": "Houlihan Lokey Advisors, Llc",
+    "cost_usd": 37461.0,
+    "cost_original": "$37,461",
+    "department": "Finance & Accounting",
+    "description": "Investment banking and financial advisory",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 36,
+    "vendor_name": "Vector Capital Management Lp",
+    "cost_usd": 32427.0,
+    "cost_original": "$32,427",
+    "department": "Finance & Accounting",
+    "description": "Private equity and financial advisory",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 37,
+    "vendor_name": "Hubspot Ireland Limited",
+    "cost_usd": 32187.0,
+    "cost_original": "$32,187",
+    "department": "Sales & Marketing",
+    "description": "Inbound marketing, sales, and CRM platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 38,
+    "vendor_name": "Nefron - Obrt Za Poslovne Usluge",
+    "cost_usd": 30614.0,
+    "cost_original": "$30,614",
+    "department": "Finance & Accounting",
+    "description": "Business consulting services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 39,
+    "vendor_name": "Planful, Inc.",
+    "cost_usd": 27741.0,
+    "cost_original": "$27,741",
+    "department": "Finance & Accounting",
+    "description": "Financial planning and analysis software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 40,
+    "vendor_name": "Cognism Limited",
+    "cost_usd": 27013.0,
+    "cost_original": "$27,013",
+    "department": "Sales & Marketing",
+    "description": "B2B sales intelligence and prospecting platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 41,
+    "vendor_name": "Uberflip",
+    "cost_usd": 26091.0,
+    "cost_original": "$26,091",
+    "department": "Sales & Marketing",
+    "description": "Content experience and marketing platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 42,
+    "vendor_name": "Agram Life Osiguranje D.O.O.",
+    "cost_usd": 24952.0,
+    "cost_original": "$24,952",
+    "department": "Insurance",
+    "description": "Insurance provider (Croatia)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 43,
+    "vendor_name": "Google Ireland Limited",
+    "cost_usd": 24798.0,
+    "cost_original": "$24,798",
+    "department": "Sales & Marketing",
+    "description": "Digital advertising platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 44,
+    "vendor_name": "Zuric I Partneri Odvjetnicko Drustvo D.O.O.",
+    "cost_usd": 24135.0,
+    "cost_original": "$24,135",
+    "department": "Legal",
+    "description": "Legal services (Croatian law firm)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 45,
+    "vendor_name": "Care Health Insurance Company Limited",
+    "cost_usd": 24045.0,
+    "cost_original": "$24,045",
+    "department": "Insurance",
+    "description": "Health insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 46,
+    "vendor_name": "New Star Networks(Nsn)",
+    "cost_usd": 23887.0,
+    "cost_original": "$23,887",
+    "department": "IT & Security",
+    "description": "Network services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 47,
+    "vendor_name": "Bupa- Supplier",
+    "cost_usd": 22800.0,
+    "cost_original": "$22,800",
+    "department": "Insurance",
+    "description": "Health insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 48,
+    "vendor_name": "Shree Info System Solutions Pvt Ltd",
+    "cost_usd": 22275.0,
+    "cost_original": "$22,275",
+    "department": "IT & Security",
+    "description": "IT services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 49,
+    "vendor_name": "Technet It Recruitment",
+    "cost_usd": 21952.0,
+    "cost_original": "$21,952",
+    "department": "HR & People",
+    "description": "IT recruitment agency",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 50,
+    "vendor_name": "Mightyhive Ltd",
+    "cost_usd": 19042.0,
+    "cost_original": "$19,042",
+    "department": "Sales & Marketing",
+    "description": "Digital advertising and marketing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 51,
+    "vendor_name": "Cedar Recruitment Ltd",
+    "cost_usd": 18537.0,
+    "cost_original": "$18,537",
+    "department": "HR & People",
+    "description": "Recruitment agency",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 52,
+    "vendor_name": "Eurofast International Ltd-Greec",
+    "cost_usd": 18164.0,
+    "cost_original": "$18,164",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 53,
+    "vendor_name": "Hrvatski Telekom D.D.",
+    "cost_usd": 18084.0,
+    "cost_original": "$18,084",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 54,
+    "vendor_name": "Sodexo Svc India Private Limited",
+    "cost_usd": 17810.0,
+    "cost_original": "$17,810",
+    "department": "HR & People",
+    "description": "Employee benefits and food services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 55,
+    "vendor_name": "Peakon Aps",
+    "cost_usd": 17108.0,
+    "cost_original": "$17,108",
+    "department": "HR & People",
+    "description": "Employee engagement platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 56,
+    "vendor_name": "Plus Your Business Ltd",
+    "cost_usd": 17074.0,
+    "cost_original": "$17,074",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 57,
+    "vendor_name": "Benefit Systems D.O.O.",
+    "cost_usd": 16900.0,
+    "cost_original": "$16,900",
+    "department": "HR & People",
+    "description": "Employee benefits platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 58,
+    "vendor_name": "Smart Group Services D.O.O.",
+    "cost_usd": 16438.0,
+    "cost_original": "$16,438",
+    "department": "HR & People",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 59,
+    "vendor_name": "Jones Lang Lasalle (Nsw) Pty Ltd",
+    "cost_usd": 16274.0,
+    "cost_original": "$16,274",
+    "department": "Facilities & Real Estate",
+    "description": "Commercial real estate services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 60,
+    "vendor_name": "Workato, Inc.",
+    "cost_usd": 16101.0,
+    "cost_original": "$16,101",
+    "department": "Engineering",
+    "description": "Enterprise automation platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 61,
+    "vendor_name": "Konzum Plus D.O.O.",
+    "cost_usd": 15684.0,
+    "cost_original": "$15,684",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 62,
+    "vendor_name": "Westbrook Advisers",
+    "cost_usd": 15360.0,
+    "cost_original": "$15,360",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 63,
+    "vendor_name": "Work Easy Space Solutions Private Limited",
+    "cost_usd": 14913.0,
+    "cost_original": "$14,913",
+    "department": "Facilities & Real Estate",
+    "description": "Office space provider (India)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 64,
+    "vendor_name": "Taxstudio, Ltd.",
+    "cost_usd": 14642.0,
+    "cost_original": "$14,642",
+    "department": "Finance & Accounting",
+    "description": "Tax preparation and compliance services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 65,
+    "vendor_name": "Pingo D.O.O.",
+    "cost_usd": 14508.0,
+    "cost_original": "$14,508",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 66,
+    "vendor_name": "Magazin Raunalni Sistemi D.O.O.",
+    "cost_usd": 13870.0,
+    "cost_original": "$13,870",
+    "department": "IT & Security",
+    "description": "IT systems and computer services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 67,
+    "vendor_name": "Tp Prime D.O.O.",
+    "cost_usd": 13785.0,
+    "cost_original": "$13,785",
+    "department": "Finance & Accounting",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 68,
+    "vendor_name": "Granttree Limited",
+    "cost_usd": 13659.0,
+    "cost_original": "$13,659",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 69,
+    "vendor_name": "Cigna Sg",
+    "cost_usd": 13249.0,
+    "cost_original": "$13,249",
+    "department": "Insurance",
+    "description": "Health insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 70,
+    "vendor_name": "Collards Chartered Accountants",
+    "cost_usd": 12879.0,
+    "cost_original": "$12,879",
+    "department": "Finance & Accounting",
+    "description": "Chartered accountants",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 71,
+    "vendor_name": "Bupa Australia",
+    "cost_usd": 12463.0,
+    "cost_original": "$12,463",
+    "department": "Insurance",
+    "description": "Health insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 72,
+    "vendor_name": "4I Management Consulting Private Limited",
+    "cost_usd": 12117.0,
+    "cost_original": "$12,117",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 73,
+    "vendor_name": "Grad Zagreb, Gradski Ured Za Prostorno Ureä‘Enje,..",
+    "cost_usd": 11637.0,
+    "cost_original": "$11,637",
+    "department": "Facilities & Real Estate",
+    "description": "Zagreb city government fees and services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 74,
+    "vendor_name": "Bijeli Pijesak Obrt Za Poslovno Savjetovanje",
+    "cost_usd": 11605.0,
+    "cost_original": "$11,605",
+    "department": "Finance & Accounting",
+    "description": "Business consulting services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 75,
+    "vendor_name": "Ramiro D.O.O.",
+    "cost_usd": 11516.0,
+    "cost_original": "$11,516",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 76,
+    "vendor_name": "Visalogic Limited",
+    "cost_usd": 11241.0,
+    "cost_original": "$11,241",
+    "department": "HR & People",
+    "description": "Immigration and visa services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 77,
+    "vendor_name": "Poles Ltd - Hanbury Manor",
+    "cost_usd": 10488.0,
+    "cost_original": "$10,488",
+    "department": "G&A",
+    "description": "Event venue and hospitality",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 78,
+    "vendor_name": "Shoff Darby Companies",
+    "cost_usd": 10100.0,
+    "cost_original": "$10,100",
+    "department": "Insurance",
+    "description": "Employee benefits consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 79,
+    "vendor_name": "Emerge Development Consultancy Ltd",
+    "cost_usd": 10046.0,
+    "cost_original": "$10,046",
+    "department": "HR & People",
+    "description": "Training and development consultancy",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 80,
+    "vendor_name": "Performancepro",
+    "cost_usd": 10018.0,
+    "cost_original": "$10,018",
+    "department": "HR & People",
+    "description": "Performance management software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 81,
+    "vendor_name": "Microsoft Ireland Operations Limited",
+    "cost_usd": 9822.0,
+    "cost_original": "$9,822",
+    "department": "IT & Security",
+    "description": "Enterprise software and cloud services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 82,
+    "vendor_name": "Catering Muring",
+    "cost_usd": 9603.0,
+    "cost_original": "$9,603",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 83,
+    "vendor_name": "Omonia D.O.O.",
+    "cost_usd": 9559.0,
+    "cost_original": "$9,559",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 84,
+    "vendor_name": "Outreach Corporation",
+    "cost_usd": 9206.0,
+    "cost_original": "$9,206",
+    "department": "Sales & Marketing",
+    "description": "Sales engagement and automation platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 85,
+    "vendor_name": "Cbre Limited",
+    "cost_usd": 8395.0,
+    "cost_original": "$8,395",
+    "department": "Facilities & Real Estate",
+    "description": "Commercial real estate services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 86,
+    "vendor_name": "Studentski Centar - Split",
+    "cost_usd": 8269.0,
+    "cost_original": "$8,269",
+    "department": "Facilities & Real Estate",
+    "description": "University student center facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 87,
+    "vendor_name": "The Guardian",
+    "cost_usd": 8070.0,
+    "cost_original": "$8,070",
+    "department": "Sales & Marketing",
+    "description": "Media advertising",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 88,
+    "vendor_name": "Intertrust Singapore Corporate Services Pte Ltd - Csc",
+    "cost_usd": 7360.0,
+    "cost_original": "$7,360",
+    "department": "G&A",
+    "description": "Corporate services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 89,
+    "vendor_name": "Goto Technologies Uk Limited",
+    "cost_usd": 7316.0,
+    "cost_original": "$7,316",
+    "department": "Engineering",
+    "description": "Video conferencing and webinar platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 90,
+    "vendor_name": "Hrsolution International Ag",
+    "cost_usd": 6987.0,
+    "cost_original": "$6,987",
+    "department": "HR & People",
+    "description": "HR consulting and staffing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 91,
+    "vendor_name": "Trello",
+    "cost_usd": 6674.0,
+    "cost_original": "$6,674",
+    "department": "Engineering",
+    "description": "Project management and collaboration tool",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 92,
+    "vendor_name": "Obrt Sjaj Sunca",
+    "cost_usd": 6596.0,
+    "cost_original": "$6,596",
+    "department": "Facilities & Real Estate",
+    "description": "Cleaning/facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 93,
+    "vendor_name": "Telefã³Nica Compras Electrã³Nicas S.L.",
+    "cost_usd": 6157.0,
+    "cost_original": "$6,157",
+    "department": "IT & Security",
+    "description": "Spanish telecommunications procurement services",
+    "recommendation": "Consolidate"
+  },
+  {
+    "row_num": 94,
+    "vendor_name": "Allianz Australia Workers' Compensation (Victoria) Limited",
+    "cost_usd": 6099.0,
+    "cost_original": "$6,099",
+    "department": "Insurance",
+    "description": "Insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 95,
+    "vendor_name": "Icici Lombard Gic Ltd",
+    "cost_usd": 5972.0,
+    "cost_original": "$5,972",
+    "department": "Insurance",
+    "description": "General insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 96,
+    "vendor_name": "Mosaic Concept D.O.O.",
+    "cost_usd": 5731.0,
+    "cost_original": "$5,731",
+    "department": "Facilities & Real Estate",
+    "description": "Facility/design services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 97,
+    "vendor_name": "Limes Plus D.O.O.",
+    "cost_usd": 5624.0,
+    "cost_original": "$5,624",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 98,
+    "vendor_name": "Mercer Limited",
+    "cost_usd": 5444.0,
+    "cost_original": "$5,444",
+    "department": "HR & People",
+    "description": "HR consulting and benefits",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 99,
+    "vendor_name": "Acclime Corporate Services",
+    "cost_usd": 5413.0,
+    "cost_original": "$5,413",
+    "department": "G&A",
+    "description": "Corporate services and compliance",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 100,
+    "vendor_name": "Green Commute Initiative",
+    "cost_usd": 5402.0,
+    "cost_original": "$5,402",
+    "department": "HR & People",
+    "description": "Cycle to work scheme provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 101,
+    "vendor_name": "Tattu Manchester Limited",
+    "cost_usd": 5366.0,
+    "cost_original": "$5,366",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 102,
+    "vendor_name": "Athlete Service Ltd",
+    "cost_usd": 5285.0,
+    "cost_original": "$5,285",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 103,
+    "vendor_name": "Amazon Web Services Inc.",
+    "cost_usd": 5153.0,
+    "cost_original": "$5,153",
+    "department": "Engineering",
+    "description": "Cloud infrastructure provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 104,
+    "vendor_name": "Telemach Hrvatska D.O.O.",
+    "cost_usd": 5134.0,
+    "cost_original": "$5,134",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 105,
+    "vendor_name": "Acclime Usa, Inc",
+    "cost_usd": 4995.0,
+    "cost_original": "$4,995",
+    "department": "G&A",
+    "description": "Corporate services and compliance",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 106,
+    "vendor_name": "Centar Za Sigurnost D.O.O.",
+    "cost_usd": 4991.0,
+    "cost_original": "$4,991",
+    "department": "IT & Security",
+    "description": "Security certification and compliance",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 107,
+    "vendor_name": "Profi Bar D.O.O.",
+    "cost_usd": 4917.0,
+    "cost_original": "$4,917",
+    "department": "G&A",
+    "description": "Bar/catering supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 108,
+    "vendor_name": "Pricewaterhousecoopers Llp",
+    "cost_usd": 4879.0,
+    "cost_original": "$4,879",
+    "department": "Finance & Accounting",
+    "description": "Global accounting and consulting firm",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 109,
+    "vendor_name": "Pinnacle Partnership Ca",
+    "cost_usd": 4836.0,
+    "cost_original": "$4,836",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 110,
+    "vendor_name": "The Virtual Legal Counsel Ltd",
+    "cost_usd": 4800.0,
+    "cost_original": "$4,800",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 111,
+    "vendor_name": "Australian Payroll Professionals Pty Ltd",
+    "cost_usd": 4399.0,
+    "cost_original": "$4,399",
+    "department": "HR & People",
+    "description": "Payroll services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 112,
+    "vendor_name": "Inter Continental Chennai Mahabalipuram Resort",
+    "cost_usd": 4393.0,
+    "cost_original": "$4,393",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 113,
+    "vendor_name": "Jetbrains S.R.O.",
+    "cost_usd": 4083.0,
+    "cost_original": "$4,083",
+    "department": "Engineering",
+    "description": "Software development IDE and tools provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 114,
+    "vendor_name": "Crowe Horwath Revizija D.O.O.",
+    "cost_usd": 4062.0,
+    "cost_original": "$4,062",
+    "department": "Finance & Accounting",
+    "description": "Audit, tax, and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 115,
+    "vendor_name": "Puducherry Backwater Resort Private Limited",
+    "cost_usd": 4056.0,
+    "cost_original": "$4,056",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 116,
+    "vendor_name": "Orionw Llc",
+    "cost_usd": 4025.0,
+    "cost_original": "$4,025",
+    "department": "Finance & Accounting",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 117,
+    "vendor_name": "Adobe Systems Software",
+    "cost_usd": 3929.0,
+    "cost_original": "$3,929",
+    "department": "IT & Security",
+    "description": "Creative and document software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 118,
+    "vendor_name": "Common Desk, Llc",
+    "cost_usd": 3842.0,
+    "cost_original": "$3,842",
+    "department": "Facilities & Real Estate",
+    "description": "Coworking office space",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 119,
+    "vendor_name": "Hep Elektra D.O.O.",
+    "cost_usd": 3735.0,
+    "cost_original": "$3,735",
+    "department": "Facilities & Real Estate",
+    "description": "Croatian electricity utility provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 120,
+    "vendor_name": "Zivi Napitak D.O.O.",
+    "cost_usd": 3700.0,
+    "cost_original": "$3,700",
+    "department": "G&A",
+    "description": "Beverage supplier",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 121,
+    "vendor_name": "Gym4You D.O.O.",
+    "cost_usd": 3692.0,
+    "cost_original": "$3,692",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 122,
+    "vendor_name": "Aha! Labs Inc",
+    "cost_usd": 3689.0,
+    "cost_original": "$3,689",
+    "department": "Engineering",
+    "description": "Product roadmap and management software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 123,
+    "vendor_name": "Apple Retail Uk Ltd",
+    "cost_usd": 3548.0,
+    "cost_original": "$3,548",
+    "department": "IT & Security",
+    "description": "Hardware and software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 124,
+    "vendor_name": "Kryterion, Inc.",
+    "cost_usd": 3541.0,
+    "cost_original": "$3,541",
+    "department": "HR & People",
+    "description": "Testing and certification platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 125,
+    "vendor_name": "Npm Inc",
+    "cost_usd": 3535.0,
+    "cost_original": "$3,535",
+    "department": "Engineering",
+    "description": "JavaScript package registry",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 126,
+    "vendor_name": "Pinsent Masons Mpillay Llp",
+    "cost_usd": 4078.0,
+    "cost_original": "$4,078",
+    "department": "Legal",
+    "description": "International law firm",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 127,
+    "vendor_name": "Calm Achiever(A Unit Of Mohsin Ali Vakil)",
+    "cost_usd": 4071.0,
+    "cost_original": "$4,071",
+    "department": "HR & People",
+    "description": "Training and coaching services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 128,
+    "vendor_name": "Pluxee India Private Limited",
+    "cost_usd": 3994.0,
+    "cost_original": "$3,994",
+    "department": "HR & People",
+    "description": "Employee benefits platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 129,
+    "vendor_name": "Oâ€™Donnell Salzano Lawyers",
+    "cost_usd": 3955.0,
+    "cost_original": "$3,955",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 130,
+    "vendor_name": "Papertrail Inc",
+    "cost_usd": 3900.0,
+    "cost_original": "$3,900",
+    "department": "Engineering",
+    "description": "Cloud-hosted log management service",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 131,
+    "vendor_name": "Sniper Systems And Solutions Private Limited",
+    "cost_usd": 3899.0,
+    "cost_original": "$3,899",
+    "department": "IT & Security",
+    "description": "IT security and solutions",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 132,
+    "vendor_name": "Trocadero (London) Hotel Ltd",
+    "cost_usd": 3868.0,
+    "cost_original": "$3,868",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 133,
+    "vendor_name": "Semrush Inc",
+    "cost_usd": 3730.0,
+    "cost_original": "$3,730",
+    "department": "Sales & Marketing",
+    "description": "SEO and digital marketing toolkit",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 134,
+    "vendor_name": "Golubica Parking D.O.O.",
+    "cost_usd": 3726.0,
+    "cost_original": "$3,726",
+    "department": "Facilities & Real Estate",
+    "description": "Parking services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 135,
+    "vendor_name": "Vodafone (Australian)",
+    "cost_usd": 3672.0,
+    "cost_original": "$3,672",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 136,
+    "vendor_name": "Ikea Hrvatska D.O.O.",
+    "cost_usd": 3610.0,
+    "cost_original": "$3,610",
+    "department": "Facilities & Real Estate",
+    "description": "Office furniture and supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 137,
+    "vendor_name": "Orcola D.O.O.",
+    "cost_usd": 3545.0,
+    "cost_original": "$3,545",
+    "department": "G&A",
+    "description": "Food/beverage services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 138,
+    "vendor_name": "Info Edge India Limited",
+    "cost_usd": 3536.0,
+    "cost_original": "$3,536",
+    "department": "HR & People",
+    "description": "Job portal and recruitment (Naukri)",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 139,
+    "vendor_name": "Grad Split",
+    "cost_usd": 3483.0,
+    "cost_original": "$3,483",
+    "department": "Facilities & Real Estate",
+    "description": "Split city government fees and services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 140,
+    "vendor_name": "T-Mobile",
+    "cost_usd": 3357.0,
+    "cost_original": "$3,357",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 141,
+    "vendor_name": "Akton D.O.O.",
+    "cost_usd": 3254.0,
+    "cost_original": "$3,254",
+    "department": "G&A",
+    "description": "Signage/printing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 142,
+    "vendor_name": "Bureau Veritas Croatia D.O.O.",
+    "cost_usd": 3200.0,
+    "cost_original": "$3,200",
+    "department": "Finance & Accounting",
+    "description": "Testing, inspection and certification",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 143,
+    "vendor_name": "Cici Prudential Life Insurance Co. Ltd.",
+    "cost_usd": 3195.0,
+    "cost_original": "$3,195",
+    "department": "Insurance",
+    "description": "Life insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 144,
+    "vendor_name": "Ncc Services Limited",
+    "cost_usd": 3036.0,
+    "cost_original": "$3,036",
+    "department": "IT & Security",
+    "description": "IT/security services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 145,
+    "vendor_name": "Smartsheet Inc.",
+    "cost_usd": 2995.0,
+    "cost_original": "$2,995",
+    "department": "Engineering",
+    "description": "Work management and collaboration platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 146,
+    "vendor_name": "Good Game Global D.O.O.",
+    "cost_usd": 2954.0,
+    "cost_original": "$2,954",
+    "department": "G&A",
+    "description": "Gaming/entertainment",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 147,
+    "vendor_name": "Garaå¾A Firule D.O.O.",
+    "cost_usd": 2930.0,
+    "cost_original": "$2,930",
+    "department": "G&A",
+    "description": "Croatian business services company",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 148,
+    "vendor_name": "Crossland",
+    "cost_usd": 2924.0,
+    "cost_original": "$2,924",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 149,
+    "vendor_name": "It London",
+    "cost_usd": 2838.0,
+    "cost_original": "$2,838",
+    "department": "IT & Security",
+    "description": "IT services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 150,
+    "vendor_name": "Terrapinn Holdings Ltd",
+    "cost_usd": 2838.0,
+    "cost_original": "$2,838",
+    "department": "Sales & Marketing",
+    "description": "B2B events and conferences",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 151,
+    "vendor_name": "Elemental Life Solutions Llp",
+    "cost_usd": 2807.0,
+    "cost_original": "$2,807",
+    "department": "HR & People",
+    "description": "Wellness services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 152,
+    "vendor_name": "United Flow Ltd (The Goodness Project)",
+    "cost_usd": 2744.0,
+    "cost_original": "$2,744",
+    "department": "HR & People",
+    "description": "Employee wellness program",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 153,
+    "vendor_name": "Mcburneys Charted Accountants",
+    "cost_usd": 2711.0,
+    "cost_original": "$2,711",
+    "department": "Finance & Accounting",
+    "description": "Chartered accountants",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 154,
+    "vendor_name": "Cleverland Winery Resort",
+    "cost_usd": 2663.0,
+    "cost_original": "$2,663",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 155,
+    "vendor_name": "Ag Grid Ltd",
+    "cost_usd": 2653.0,
+    "cost_original": "$2,653",
+    "department": "Engineering",
+    "description": "JavaScript data grid library",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 156,
+    "vendor_name": "Lusha",
+    "cost_usd": 2606.0,
+    "cost_original": "$2,606",
+    "department": "Sales & Marketing",
+    "description": "B2B contact and company data provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 157,
+    "vendor_name": "My Foodiverse Llp",
+    "cost_usd": 2489.0,
+    "cost_original": "$2,489",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 158,
+    "vendor_name": "4Imprint Direct Ltd",
+    "cost_usd": 2436.0,
+    "cost_original": "$2,436",
+    "department": "G&A",
+    "description": "Promotional products",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 159,
+    "vendor_name": "City Pantry Ltd",
+    "cost_usd": 2419.0,
+    "cost_original": "$2,419",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 160,
+    "vendor_name": "Stipe Piric",
+    "cost_usd": 2302.0,
+    "cost_original": "$2,302",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 161,
+    "vendor_name": "Office Move London",
+    "cost_usd": 2293.0,
+    "cost_original": "$2,293",
+    "department": "Facilities & Real Estate",
+    "description": "Office relocation services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 162,
+    "vendor_name": "Pink Ribbon Shop",
+    "cost_usd": 2251.0,
+    "cost_original": "$2,251",
+    "department": "G&A",
+    "description": "Charity merchandise/promotional items",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 163,
+    "vendor_name": "Starhub Ltd (Supplier)",
+    "cost_usd": 2205.0,
+    "cost_original": "$2,205",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 164,
+    "vendor_name": "N S Shastri And Co",
+    "cost_usd": 2194.0,
+    "cost_original": "$2,194",
+    "department": "Finance & Accounting",
+    "description": "Accounting services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 165,
+    "vendor_name": "John Smith",
+    "cost_usd": 2163.0,
+    "cost_original": "$2,163",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 166,
+    "vendor_name": "Fabiola Thistlewhaite",
+    "cost_usd": 2154.0,
+    "cost_original": "$2,154",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 167,
+    "vendor_name": "Hp Inc Uk Limited",
+    "cost_usd": 2136.0,
+    "cost_original": "$2,136",
+    "department": "IT & Security",
+    "description": "Computer hardware",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 168,
+    "vendor_name": "Cision Pr Newswire",
+    "cost_usd": 2110.0,
+    "cost_original": "$2,110",
+    "department": "Sales & Marketing",
+    "description": "PR distribution and media monitoring",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 169,
+    "vendor_name": "George Anchor",
+    "cost_usd": 2107.0,
+    "cost_original": "$2,107",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 170,
+    "vendor_name": "Yoxel, Inc",
+    "cost_usd": 2044.0,
+    "cost_original": "$2,044",
+    "department": "Engineering",
+    "description": "Technology services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 171,
+    "vendor_name": "Grt Hotels And Resorts P Ltd",
+    "cost_usd": 2032.0,
+    "cost_original": "$2,032",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 172,
+    "vendor_name": "Apple Pty Ltd",
+    "cost_usd": 2031.0,
+    "cost_original": "$2,031",
+    "department": "IT & Security",
+    "description": "Hardware and software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 173,
+    "vendor_name": "Slack Technologies Limited",
+    "cost_usd": 1989.0,
+    "cost_original": "$1,989",
+    "department": "Engineering",
+    "description": "Team communication and messaging platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 174,
+    "vendor_name": "G S Notary Public Limited",
+    "cost_usd": 1935.0,
+    "cost_original": "$1,935",
+    "department": "Legal",
+    "description": "Notary services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 175,
+    "vendor_name": "Apple Distribution International Ltd",
+    "cost_usd": 1913.0,
+    "cost_original": "$1,913",
+    "department": "IT & Security",
+    "description": "Hardware and software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 176,
+    "vendor_name": "Porezno Savjetniå¡Tvo Tuk D.O.O.",
+    "cost_usd": 1813.0,
+    "cost_original": "$1,813",
+    "department": "Finance & Accounting",
+    "description": "Croatian consulting company",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 177,
+    "vendor_name": "Susan Lee",
+    "cost_usd": 1762.0,
+    "cost_original": "$1,762",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 178,
+    "vendor_name": "Ansar Madovic",
+    "cost_usd": 1732.0,
+    "cost_original": "$1,732",
+    "department": "HR & People",
+    "description": "Contractor/consultant",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 179,
+    "vendor_name": "Radius Group, Inc",
+    "cost_usd": 1723.0,
+    "cost_original": "$1,723",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 180,
+    "vendor_name": "Aquila Remete D.O.O.",
+    "cost_usd": 1706.0,
+    "cost_original": "$1,706",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 181,
+    "vendor_name": "Clime India Private Limited",
+    "cost_usd": 1678.0,
+    "cost_original": "$1,678",
+    "department": "Finance & Accounting",
+    "description": "Corporate compliance and secretarial services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 182,
+    "vendor_name": "Golden Mean, Inc",
+    "cost_usd": 1659.0,
+    "cost_original": "$1,659",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 183,
+    "vendor_name": "Paint & Fun Vl. Martina Milkova Nikolova",
+    "cost_usd": 1654.0,
+    "cost_original": "$1,654",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 184,
+    "vendor_name": "Carrington Communications",
+    "cost_usd": 1654.0,
+    "cost_original": "$1,654",
+    "department": "Sales & Marketing",
+    "description": "Communications/PR services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 185,
+    "vendor_name": "Crayond Digital Private Limited",
+    "cost_usd": 1646.0,
+    "cost_original": "$1,646",
+    "department": "Engineering",
+    "description": "Digital development services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 186,
+    "vendor_name": "Studentski Centar Karlovac",
+    "cost_usd": 1549.0,
+    "cost_original": "$1,549",
+    "department": "Facilities & Real Estate",
+    "description": "University student center facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 187,
+    "vendor_name": "Lajnap Comedy Booking D.O.O.",
+    "cost_usd": 1536.0,
+    "cost_original": "$1,536",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 188,
+    "vendor_name": "British Telecommunications",
+    "cost_usd": 1493.0,
+    "cost_original": "$1,493",
+    "department": "IT & Security",
+    "description": "Telecommunications provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 189,
+    "vendor_name": "Etm Concessions Ltd",
+    "cost_usd": 1419.0,
+    "cost_original": "$1,419",
+    "department": "G&A",
+    "description": "Catering and concessions services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 190,
+    "vendor_name": "Radisson Grt - Unit Of Hotels & Resorts Pvt Ltd",
+    "cost_usd": 1406.0,
+    "cost_original": "$1,406",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 191,
+    "vendor_name": "Ariba Inc",
+    "cost_usd": 1363.0,
+    "cost_original": "$1,363",
+    "department": "Finance & Accounting",
+    "description": "Procurement and supply chain management",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 192,
+    "vendor_name": "Chamiers Recreation Club",
+    "cost_usd": 1338.0,
+    "cost_original": "$1,338",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 193,
+    "vendor_name": "Quadrant Law Llc",
+    "cost_usd": 1327.0,
+    "cost_original": "$1,327",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 194,
+    "vendor_name": "Docusign",
+    "cost_usd": 1308.0,
+    "cost_original": "$1,308",
+    "department": "Legal",
+    "description": "Electronic signature and agreement platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 195,
+    "vendor_name": "Inside Edge Novated Leasing",
+    "cost_usd": 1287.0,
+    "cost_original": "$1,287",
+    "department": "HR & People",
+    "description": "Novated leasing/salary packaging",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 196,
+    "vendor_name": "Rhea D.O.O.",
+    "cost_usd": 1253.0,
+    "cost_original": "$1,253",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 197,
+    "vendor_name": "P S Recreation Club",
+    "cost_usd": 1219.0,
+    "cost_original": "$1,219",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 198,
+    "vendor_name": "Fastspring",
+    "cost_usd": 1179.0,
+    "cost_original": "$1,179",
+    "department": "Finance & Accounting",
+    "description": "E-commerce payment platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 199,
+    "vendor_name": "Dsv Solutions A/S",
+    "cost_usd": 1162.0,
+    "cost_original": "$1,162",
+    "department": "G&A",
+    "description": "Logistics and supply chain",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 200,
+    "vendor_name": "Curzon Green Solicitors",
+    "cost_usd": 1158.0,
+    "cost_original": "$1,158",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 201,
+    "vendor_name": "Icare Nsw",
+    "cost_usd": 1150.0,
+    "cost_original": "$1,150",
+    "department": "Insurance",
+    "description": "Workers compensation insurance",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 202,
+    "vendor_name": "Thomas Mansfield Solicitors Limited",
+    "cost_usd": 1135.0,
+    "cost_original": "$1,135",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 203,
+    "vendor_name": "Amazon.Co.Uk",
+    "cost_usd": 1107.0,
+    "cost_original": "$1,107",
+    "department": "G&A",
+    "description": "Office supplies and general purchasing",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 204,
+    "vendor_name": "Backoffice Associates",
+    "cost_usd": 1080.0,
+    "cost_original": "$1,080",
+    "department": "IT & Security",
+    "description": "Data management services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 205,
+    "vendor_name": "Oladi D.O.O.",
+    "cost_usd": 1064.0,
+    "cost_original": "$1,064",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 206,
+    "vendor_name": "Integrated Personnel Services",
+    "cost_usd": 1054.0,
+    "cost_original": "$1,054",
+    "department": "HR & People",
+    "description": "HR and staffing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 207,
+    "vendor_name": "Mãœller Trgovina Zagreb D.O.O.",
+    "cost_usd": 1051.0,
+    "cost_original": "$1,051",
+    "department": "G&A",
+    "description": "Croatian business services company",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 208,
+    "vendor_name": "Lunch Nutrition D.O.O.",
+    "cost_usd": 1012.0,
+    "cost_original": "$1,012",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 209,
+    "vendor_name": "Winmaxi Tours & Travels",
+    "cost_usd": 1001.0,
+    "cost_original": "$1,001",
+    "department": "Travel & Expenses",
+    "description": "Travel agency",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 210,
+    "vendor_name": "Digitalna Produkcija J.D.O.O.",
+    "cost_usd": 993.0,
+    "cost_original": "$993",
+    "department": "Engineering",
+    "description": "Digital production services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 211,
+    "vendor_name": "Computershare-Caboodle Technology Limited",
+    "cost_usd": 981.0,
+    "cost_original": "$981",
+    "department": "G&A",
+    "description": "Share registry and corporate services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 212,
+    "vendor_name": "Allianz Wa",
+    "cost_usd": 971.0,
+    "cost_original": "$971",
+    "department": "Insurance",
+    "description": "Insurance provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 213,
+    "vendor_name": "Trending Technology Services Gmbh",
+    "cost_usd": 961.0,
+    "cost_original": "$961",
+    "department": "IT & Security",
+    "description": "Technology services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 214,
+    "vendor_name": "Godaddy.Com, Llc",
+    "cost_usd": 923.0,
+    "cost_original": "$923",
+    "department": "IT & Security",
+    "description": "Domain registration and web hosting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 215,
+    "vendor_name": "Time Out Group",
+    "cost_usd": 920.0,
+    "cost_original": "$920",
+    "department": "Sales & Marketing",
+    "description": "Media and advertising",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 216,
+    "vendor_name": "Raiffeisenbank Austria D.D.",
+    "cost_usd": 920.0,
+    "cost_original": "$920",
+    "department": "Finance & Accounting",
+    "description": "Banking services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 217,
+    "vendor_name": "Galop-Prijevoz D.O.O.",
+    "cost_usd": 908.0,
+    "cost_original": "$908",
+    "department": "Travel & Expenses",
+    "description": "Transportation services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 218,
+    "vendor_name": "Lane Ip Limited",
+    "cost_usd": 851.0,
+    "cost_original": "$851",
+    "department": "Legal",
+    "description": "Intellectual property legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 219,
+    "vendor_name": "Urbani Eventi D.O.O.",
+    "cost_usd": 851.0,
+    "cost_original": "$851",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 220,
+    "vendor_name": "Smashing Media Ag",
+    "cost_usd": 850.0,
+    "cost_original": "$850",
+    "department": "Engineering",
+    "description": "Web development resources and conferences",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 221,
+    "vendor_name": "Epignosis Llc",
+    "cost_usd": 833.0,
+    "cost_original": "$833",
+    "department": "HR & People",
+    "description": "Learning management system",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 222,
+    "vendor_name": "Croatia Airlines",
+    "cost_usd": 832.0,
+    "cost_original": "$832",
+    "department": "Travel & Expenses",
+    "description": "Airline services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 223,
+    "vendor_name": "Bb Football Scouting J.D.O.O.",
+    "cost_usd": 823.0,
+    "cost_original": "$823",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 224,
+    "vendor_name": "Boe Croatia D.O.O.",
+    "cost_usd": 814.0,
+    "cost_original": "$814",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 225,
+    "vendor_name": "Potomac D.O.O.",
+    "cost_usd": 806.0,
+    "cost_original": "$806",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 226,
+    "vendor_name": "President Hotel And Tower Co., Ltd",
+    "cost_usd": 803.0,
+    "cost_original": "$803",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 227,
+    "vendor_name": "Friends Sports Club",
+    "cost_usd": 797.0,
+    "cost_original": "$797",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 228,
+    "vendor_name": "The Cycle Gap Adyar",
+    "cost_usd": 765.0,
+    "cost_original": "$765",
+    "department": "HR & People",
+    "description": "Cycle to work scheme provider",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 229,
+    "vendor_name": "Apple - Amer",
+    "cost_usd": 764.0,
+    "cost_original": "$764",
+    "department": "IT & Security",
+    "description": "Hardware and software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 230,
+    "vendor_name": "Klg - Kalra Legal Group",
+    "cost_usd": 681.0,
+    "cost_original": "$681",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 231,
+    "vendor_name": "Kilgannon & Partners Llp",
+    "cost_usd": 681.0,
+    "cost_original": "$681",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 232,
+    "vendor_name": "Uk Postbox Limited",
+    "cost_usd": 670.0,
+    "cost_original": "$670",
+    "department": "G&A",
+    "description": "Mail forwarding services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 233,
+    "vendor_name": "Catering Iviä‡ D.O.O.",
+    "cost_usd": 669.0,
+    "cost_original": "$669",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 234,
+    "vendor_name": "Blink Events",
+    "cost_usd": 664.0,
+    "cost_original": "$664",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 235,
+    "vendor_name": "Grafo-Jan",
+    "cost_usd": 662.0,
+    "cost_original": "$662",
+    "department": "G&A",
+    "description": "Printing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 236,
+    "vendor_name": "Mesa Verde",
+    "cost_usd": 662.0,
+    "cost_original": "$662",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 237,
+    "vendor_name": "Pixsy Inc",
+    "cost_usd": 613.0,
+    "cost_original": "$613",
+    "department": "Legal",
+    "description": "Image copyright protection service",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 238,
+    "vendor_name": "Dun & Bradstreet D.O.O.",
+    "cost_usd": 610.0,
+    "cost_original": "$610",
+    "department": "Finance & Accounting",
+    "description": "Business credit and analytics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 239,
+    "vendor_name": "Induslaw",
+    "cost_usd": 596.0,
+    "cost_original": "$596",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 240,
+    "vendor_name": "Trans-Agram Obrt Za Dostavu",
+    "cost_usd": 581.0,
+    "cost_original": "$581",
+    "department": "G&A",
+    "description": "Croatian small business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 241,
+    "vendor_name": "Landu Law Solicitors",
+    "cost_usd": 568.0,
+    "cost_original": "$568",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 242,
+    "vendor_name": "Arena Center Zagreb D.O.O.",
+    "cost_usd": 567.0,
+    "cost_original": "$567",
+    "department": "Facilities & Real Estate",
+    "description": "Venue/facility rental",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 243,
+    "vendor_name": "Obrt Za Ugostiteljstvo Mirakul",
+    "cost_usd": 565.0,
+    "cost_original": "$565",
+    "department": "G&A",
+    "description": "Croatian small business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 244,
+    "vendor_name": "Oakberry Jr D.O.O.",
+    "cost_usd": 535.0,
+    "cost_original": "$535",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 245,
+    "vendor_name": "Tau On-Line D.O.O.",
+    "cost_usd": 534.0,
+    "cost_original": "$534",
+    "department": "IT & Security",
+    "description": "Online/IT services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 246,
+    "vendor_name": "Magic Mountain Saloon",
+    "cost_usd": 524.0,
+    "cost_original": "$524",
+    "department": "G&A",
+    "description": "Entertainment venue",
+    "recommendation": "Terminate"
+  },
+  {
+    "row_num": 247,
+    "vendor_name": "Hotel Zonar",
+    "cost_usd": 523.0,
+    "cost_original": "$523",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 248,
+    "vendor_name": "Roto Dinamic D.O.O.",
+    "cost_usd": 512.0,
+    "cost_original": "$512",
+    "department": "G&A",
+    "description": "Printing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 249,
+    "vendor_name": "Tm Forum",
+    "cost_usd": 510.0,
+    "cost_original": "$510",
+    "department": "Sales & Marketing",
+    "description": "Telecommunications industry association and events",
+    "recommendation": "Consolidate"
+  },
+  {
+    "row_num": 250,
+    "vendor_name": "Marvie Hotel - Krupa D.O.O.",
+    "cost_usd": 502.0,
+    "cost_original": "$502",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 251,
+    "vendor_name": "Merchandise Ltd",
+    "cost_usd": 490.0,
+    "cost_original": "$490",
+    "department": "G&A",
+    "description": "Promotional merchandise",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 252,
+    "vendor_name": "Yellow Submarine D.O.O.",
+    "cost_usd": 486.0,
+    "cost_original": "$486",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 253,
+    "vendor_name": "Streamlinereforms Inc",
+    "cost_usd": 483.0,
+    "cost_original": "$483",
+    "department": "G&A",
+    "description": "Business process services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 254,
+    "vendor_name": "Make And Grow Ltd",
+    "cost_usd": 483.0,
+    "cost_original": "$483",
+    "department": "Sales & Marketing",
+    "description": "Marketing/growth services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 255,
+    "vendor_name": "Obiteljski Hoteli D.O.O.",
+    "cost_usd": 474.0,
+    "cost_original": "$474",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 256,
+    "vendor_name": "Rudan D.O.O.",
+    "cost_usd": 473.0,
+    "cost_original": "$473",
+    "department": "G&A",
+    "description": "Supplies/services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 257,
+    "vendor_name": "Entrio Tehnologije D.O.O.",
+    "cost_usd": 473.0,
+    "cost_original": "$473",
+    "department": "G&A",
+    "description": "Event ticketing technology",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 258,
+    "vendor_name": "Vivat Fina Vina D.O.O.",
+    "cost_usd": 467.0,
+    "cost_original": "$467",
+    "department": "G&A",
+    "description": "Wine supplier",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 259,
+    "vendor_name": "Figma, Inc.",
+    "cost_usd": 460.0,
+    "cost_original": "$460",
+    "department": "Engineering",
+    "description": "Collaborative interface design tool",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 260,
+    "vendor_name": "E-Disti D.O.O.",
+    "cost_usd": 458.0,
+    "cost_original": "$458",
+    "department": "IT & Security",
+    "description": "IT distribution",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 261,
+    "vendor_name": "Greencell Express Private Limited",
+    "cost_usd": 457.0,
+    "cost_original": "$457",
+    "department": "G&A",
+    "description": "Courier/delivery services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 262,
+    "vendor_name": "Edwardian Pastoria Hotels Ltd (The Londoner)",
+    "cost_usd": 433.0,
+    "cost_original": "$433",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 263,
+    "vendor_name": "Tiganda J.D.O.O.",
+    "cost_usd": 432.0,
+    "cost_original": "$432",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 264,
+    "vendor_name": "Franklin, Gringer & Cohen, P.C.",
+    "cost_usd": 427.0,
+    "cost_original": "$427",
+    "department": "Legal",
+    "description": "Legal services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 265,
+    "vendor_name": "Blitz - Cinestar D.O.O.",
+    "cost_usd": 426.0,
+    "cost_original": "$426",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 266,
+    "vendor_name": "Lancefield Bus Service",
+    "cost_usd": 412.0,
+    "cost_original": "$412",
+    "department": "Travel & Expenses",
+    "description": "Transportation services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 267,
+    "vendor_name": "Super Odrediå¡Te D.O.O.",
+    "cost_usd": 378.0,
+    "cost_original": "$378",
+    "department": "G&A",
+    "description": "Croatian business services company",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 268,
+    "vendor_name": "Pmi Global Operations Center",
+    "cost_usd": 378.0,
+    "cost_original": "$378",
+    "department": "HR & People",
+    "description": "Project management certification",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 269,
+    "vendor_name": "Student Packers & Movers",
+    "cost_usd": 371.0,
+    "cost_original": "$371",
+    "department": "Travel & Expenses",
+    "description": "Moving and relocation services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 270,
+    "vendor_name": "Del Posto D.O.O.",
+    "cost_usd": 364.0,
+    "cost_original": "$364",
+    "department": "G&A",
+    "description": "Food services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 271,
+    "vendor_name": "Inicijativa Centar Za Edukaciju",
+    "cost_usd": 358.0,
+    "cost_original": "$358",
+    "department": "HR & People",
+    "description": "Education and training center",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 272,
+    "vendor_name": "Niva Transport J.D.O.O.",
+    "cost_usd": 358.0,
+    "cost_original": "$358",
+    "department": "Travel & Expenses",
+    "description": "Transportation services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 273,
+    "vendor_name": "Doctor Anywhere Operations Pte Ltd",
+    "cost_usd": 347.0,
+    "cost_original": "$347",
+    "department": "Insurance",
+    "description": "Telehealth and insurance services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 274,
+    "vendor_name": "Spar Hrvatska D.O.O.",
+    "cost_usd": 341.0,
+    "cost_original": "$341",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 275,
+    "vendor_name": "Pepe'S Italian And Liquor",
+    "cost_usd": 339.0,
+    "cost_original": "$339",
+    "department": "G&A",
+    "description": "Food services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 276,
+    "vendor_name": "Pluralsight, Llc",
+    "cost_usd": 318.0,
+    "cost_original": "$318",
+    "department": "Engineering",
+    "description": "Technology skills development platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 277,
+    "vendor_name": "Maniax Melbourne Cbd",
+    "cost_usd": 315.0,
+    "cost_original": "$315",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 278,
+    "vendor_name": "Dnsimple",
+    "cost_usd": 312.0,
+    "cost_original": "$312",
+    "department": "Engineering",
+    "description": "DNS hosting and domain management",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 279,
+    "vendor_name": "Treci Posao D.O.O.",
+    "cost_usd": 307.0,
+    "cost_original": "$307",
+    "department": "HR & People",
+    "description": "Job board/recruitment",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 280,
+    "vendor_name": "Gaucho Restaurants",
+    "cost_usd": 302.0,
+    "cost_original": "$302",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 281,
+    "vendor_name": "Formswift",
+    "cost_usd": 301.0,
+    "cost_original": "$301",
+    "department": "G&A",
+    "description": "Document templates and forms",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 282,
+    "vendor_name": "Safestore Ltd",
+    "cost_usd": 287.0,
+    "cost_original": "$287",
+    "department": "Facilities & Real Estate",
+    "description": "Self-storage facilities",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 283,
+    "vendor_name": "Split Tech City",
+    "cost_usd": 284.0,
+    "cost_original": "$284",
+    "department": "G&A",
+    "description": "Tech community/events",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 284,
+    "vendor_name": "National Securities Depository Limited(Nsdl)",
+    "cost_usd": 281.0,
+    "cost_original": "$281",
+    "department": "G&A",
+    "description": "Securities depository",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 285,
+    "vendor_name": "Adamma Info Services Private Limited",
+    "cost_usd": 273.0,
+    "cost_original": "$273",
+    "department": "IT & Security",
+    "description": "IT services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 286,
+    "vendor_name": "The Riding House Cafe",
+    "cost_usd": 265.0,
+    "cost_original": "$265",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 287,
+    "vendor_name": "Stillmark Zagreb D.O.O.",
+    "cost_usd": 263.0,
+    "cost_original": "$263",
+    "department": "Sales & Marketing",
+    "description": "Marketing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 288,
+    "vendor_name": "Lastpass Ireland Limited",
+    "cost_usd": 263.0,
+    "cost_original": "$263",
+    "department": "IT & Security",
+    "description": "Password management",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 289,
+    "vendor_name": "Taste Of Health",
+    "cost_usd": 259.0,
+    "cost_original": "$259",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 290,
+    "vendor_name": "Infodata",
+    "cost_usd": 241.0,
+    "cost_original": "$241",
+    "department": "IT & Security",
+    "description": "Data/IT services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 291,
+    "vendor_name": "Amazon (Aus)",
+    "cost_usd": 233.0,
+    "cost_original": "$233",
+    "department": "G&A",
+    "description": "Office supplies and general purchasing",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 292,
+    "vendor_name": "Regency Hampers Ltd",
+    "cost_usd": 248.0,
+    "cost_original": "$248",
+    "department": "G&A",
+    "description": "Corporate gifts",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 293,
+    "vendor_name": "Bella Operation A/S",
+    "cost_usd": 241.0,
+    "cost_original": "$241",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 294,
+    "vendor_name": "The Plant Man",
+    "cost_usd": 235.0,
+    "cost_original": "$235",
+    "department": "Facilities & Real Estate",
+    "description": "Office plants service",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 295,
+    "vendor_name": "Media Promo Plus D.O.O.",
+    "cost_usd": 226.0,
+    "cost_original": "$226",
+    "department": "Sales & Marketing",
+    "description": "Media and promotion",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 296,
+    "vendor_name": "Expert-Ing D.O.O.",
+    "cost_usd": 225.0,
+    "cost_original": "$225",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 297,
+    "vendor_name": "Atlassian Pty Ltd",
+    "cost_usd": 224.0,
+    "cost_original": "$224",
+    "department": "Engineering",
+    "description": "Software development and collaboration tools",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 298,
+    "vendor_name": "Djs For U",
+    "cost_usd": 220.0,
+    "cost_original": "$220",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 299,
+    "vendor_name": "Freepik Company",
+    "cost_usd": 203.0,
+    "cost_original": "$203",
+    "department": "Sales & Marketing",
+    "description": "Stock graphics and design resources",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 300,
+    "vendor_name": "Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar",
+    "cost_usd": 199.0,
+    "cost_original": "$199",
+    "department": "HR & People",
+    "description": "Public health services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 301,
+    "vendor_name": "Rishi Events And Entainment",
+    "cost_usd": 198.0,
+    "cost_original": "$198",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 302,
+    "vendor_name": "Kosmaz Technologies Croatia",
+    "cost_usd": 195.0,
+    "cost_original": "$195",
+    "department": "IT & Security",
+    "description": "Technology services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 303,
+    "vendor_name": "Dhl",
+    "cost_usd": 191.0,
+    "cost_original": "$191",
+    "department": "G&A",
+    "description": "Shipping and logistics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 304,
+    "vendor_name": "Hotel Laguna D.D.",
+    "cost_usd": 190.0,
+    "cost_original": "$190",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 305,
+    "vendor_name": "Bigshare Services Private Limited",
+    "cost_usd": 188.0,
+    "cost_original": "$188",
+    "department": "G&A",
+    "description": "Share registry services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 306,
+    "vendor_name": "Zettanet",
+    "cost_usd": 183.0,
+    "cost_original": "$183",
+    "department": "IT & Security",
+    "description": "Network services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 307,
+    "vendor_name": "Hahn Air",
+    "cost_usd": 183.0,
+    "cost_original": "$183",
+    "department": "Travel & Expenses",
+    "description": "Airline services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 308,
+    "vendor_name": "Vitality Works",
+    "cost_usd": 182.0,
+    "cost_original": "$182",
+    "department": "HR & People",
+    "description": "Employee wellness services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 309,
+    "vendor_name": "Avoxi Inc",
+    "cost_usd": 178.0,
+    "cost_original": "$178",
+    "department": "IT & Security",
+    "description": "Cloud communications platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 310,
+    "vendor_name": "Zapier Inc.",
+    "cost_usd": 167.0,
+    "cost_original": "$167",
+    "department": "Engineering",
+    "description": "Workflow automation platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 311,
+    "vendor_name": "Solarwinds, Inc",
+    "cost_usd": 166.0,
+    "cost_original": "$166",
+    "department": "Engineering",
+    "description": "IT management software",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 312,
+    "vendor_name": "Xenon Savjetovanje D.O.O.",
+    "cost_usd": 164.0,
+    "cost_original": "$164",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 313,
+    "vendor_name": "Floom Ltd",
+    "cost_usd": 162.0,
+    "cost_original": "$162",
+    "department": "G&A",
+    "description": "Flower delivery service",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 314,
+    "vendor_name": "Notino S.R.O.",
+    "cost_usd": 161.0,
+    "cost_original": "$161",
+    "department": "G&A",
+    "description": "Health and beauty retail",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 315,
+    "vendor_name": "Paint&Wine, Vl. Stevo Dosen",
+    "cost_usd": 159.0,
+    "cost_original": "$159",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 316,
+    "vendor_name": "Parcelforce Worldwide",
+    "cost_usd": 155.0,
+    "cost_original": "$155",
+    "department": "G&A",
+    "description": "Shipping and logistics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 317,
+    "vendor_name": "Advena",
+    "cost_usd": 154.0,
+    "cost_original": "$154",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 318,
+    "vendor_name": "Hrvatski Nezavisnici Izvoznici Softvera",
+    "cost_usd": 154.0,
+    "cost_original": "$154",
+    "department": "G&A",
+    "description": "Software industry association",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 319,
+    "vendor_name": "Monile J.D.O.O.",
+    "cost_usd": 152.0,
+    "cost_original": "$152",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 320,
+    "vendor_name": "Puzzle Promotion J.D.O.O.",
+    "cost_usd": 143.0,
+    "cost_original": "$143",
+    "department": "Sales & Marketing",
+    "description": "Promotional services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 321,
+    "vendor_name": "ZagrebaäKi Holding D.O.O.",
+    "cost_usd": 143.0,
+    "cost_original": "$143",
+    "department": "G&A",
+    "description": "Croatian business services company",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 322,
+    "vendor_name": "Event Ors",
+    "cost_usd": 143.0,
+    "cost_original": "$143",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 323,
+    "vendor_name": "Sportkart D.O.O.",
+    "cost_usd": 141.0,
+    "cost_original": "$141",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 324,
+    "vendor_name": "Interaction Design Foundation, Inc",
+    "cost_usd": 138.0,
+    "cost_original": "$138",
+    "department": "Engineering",
+    "description": "UX/design education platform",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 326,
+    "vendor_name": "Escape Art D.O.O.",
+    "cost_usd": 133.0,
+    "cost_original": "$133",
+    "department": "G&A",
+    "description": "Events and entertainment services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 327,
+    "vendor_name": "Fero-Term",
+    "cost_usd": 131.0,
+    "cost_original": "$131",
+    "department": "Facilities & Real Estate",
+    "description": "HVAC/facility equipment",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 328,
+    "vendor_name": "Ustanova Za Zdravstvenu Skrb P.P.",
+    "cost_usd": 131.0,
+    "cost_original": "$131",
+    "department": "HR & People",
+    "description": "Healthcare services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 329,
+    "vendor_name": "Vistaprint",
+    "cost_usd": 130.0,
+    "cost_original": "$130",
+    "department": "G&A",
+    "description": "Printing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 330,
+    "vendor_name": "Teb Poslovno Savjetovanje D.O.O.",
+    "cost_usd": 129.0,
+    "cost_original": "$129",
+    "department": "Finance & Accounting",
+    "description": "Business consulting",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 331,
+    "vendor_name": "Illunis D.O.O.",
+    "cost_usd": 128.0,
+    "cost_original": "$128",
+    "department": "G&A",
+    "description": "Printing/signage",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 332,
+    "vendor_name": "The Cook Kitchen",
+    "cost_usd": 123.0,
+    "cost_original": "$123",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 333,
+    "vendor_name": "Australian Taxation Office (Ato)",
+    "cost_usd": 123.0,
+    "cost_original": "$123",
+    "department": "Finance & Accounting",
+    "description": "Australian government tax authority",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 334,
+    "vendor_name": "Capitol Services",
+    "cost_usd": 120.0,
+    "cost_original": "$120",
+    "department": "G&A",
+    "description": "Registered agent services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 335,
+    "vendor_name": "Bonus Opinio D.O.O.",
+    "cost_usd": 120.0,
+    "cost_original": "$120",
+    "department": "Finance & Accounting",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 336,
+    "vendor_name": "Dhl Express (Uk) Ltd",
+    "cost_usd": 119.0,
+    "cost_original": "$119",
+    "department": "G&A",
+    "description": "Shipping and logistics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 337,
+    "vendor_name": "Kat'S Kitchen D.O.O.",
+    "cost_usd": 119.0,
+    "cost_original": "$119",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 338,
+    "vendor_name": "Soho Kitchen Ltd",
+    "cost_usd": 104.0,
+    "cost_original": "$104",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 339,
+    "vendor_name": "Fortis Trade J.D.O.O.",
+    "cost_usd": 95.0,
+    "cost_original": "$95",
+    "department": "G&A",
+    "description": "Trade/supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 340,
+    "vendor_name": "Till Trade D.O.O.",
+    "cost_usd": 93.0,
+    "cost_original": "$93",
+    "department": "G&A",
+    "description": "Trade/supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 341,
+    "vendor_name": "Pret A Manger",
+    "cost_usd": 92.0,
+    "cost_original": "$92",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 342,
+    "vendor_name": "Axil Coffee Roasters",
+    "cost_usd": 89.0,
+    "cost_original": "$89",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 343,
+    "vendor_name": "Pepco Croatia D.O.O.",
+    "cost_usd": 89.0,
+    "cost_original": "$89",
+    "department": "G&A",
+    "description": "Retail supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 344,
+    "vendor_name": "Lemia D.O.O.",
+    "cost_usd": 88.0,
+    "cost_original": "$88",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 345,
+    "vendor_name": "Retriever Llc",
+    "cost_usd": 88.0,
+    "cost_original": "$88",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 346,
+    "vendor_name": "Meluba Limited",
+    "cost_usd": 88.0,
+    "cost_original": "$88",
+    "department": "G&A",
+    "description": "Business services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 347,
+    "vendor_name": "London Waste Management",
+    "cost_usd": 86.0,
+    "cost_original": "$86",
+    "department": "G&A",
+    "description": "Waste management",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 348,
+    "vendor_name": "Hilton Garden Inn - Zagreb City Hotels D.O.O.",
+    "cost_usd": 82.0,
+    "cost_original": "$82",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 349,
+    "vendor_name": "Lider Media D.O.O.",
+    "cost_usd": 80.0,
+    "cost_original": "$80",
+    "department": "Sales & Marketing",
+    "description": "Media services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 350,
+    "vendor_name": "Uptime Robot Service Provider Ltd",
+    "cost_usd": 78.0,
+    "cost_original": "$78",
+    "department": "Engineering",
+    "description": "Website monitoring service",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 351,
+    "vendor_name": "Mithras Consultants",
+    "cost_usd": 77.0,
+    "cost_original": "$77",
+    "department": "Finance & Accounting",
+    "description": "Business consulting and advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 352,
+    "vendor_name": "6Sense Insights Inc",
+    "cost_usd": 76.0,
+    "cost_original": "$76",
+    "department": "Sales & Marketing",
+    "description": "Account-based marketing and sales intelligence",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 353,
+    "vendor_name": "Ico",
+    "cost_usd": 67.0,
+    "cost_original": "$67",
+    "department": "Legal",
+    "description": "UK Information Commissioner registration",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 354,
+    "vendor_name": "Sportska Udruga Split",
+    "cost_usd": 66.0,
+    "cost_original": "$66",
+    "department": "G&A",
+    "description": "Sports association",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 355,
+    "vendor_name": "Prezzee",
+    "cost_usd": 64.0,
+    "cost_original": "$64",
+    "department": "G&A",
+    "description": "Digital gift cards",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 356,
+    "vendor_name": "Inet Telecoms Ltd.",
+    "cost_usd": 63.0,
+    "cost_original": "$63",
+    "department": "IT & Security",
+    "description": "Telecommunications",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 357,
+    "vendor_name": "Wolt Enterprises Oy",
+    "cost_usd": 62.0,
+    "cost_original": "$62",
+    "department": "Travel & Expenses",
+    "description": "Food delivery",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 358,
+    "vendor_name": "Platinum Office D.O.O.",
+    "cost_usd": 62.0,
+    "cost_original": "$62",
+    "department": "Facilities & Real Estate",
+    "description": "Office services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 359,
+    "vendor_name": "Snappy Snaps",
+    "cost_usd": 59.0,
+    "cost_original": "$59",
+    "department": "G&A",
+    "description": "Photo printing",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 360,
+    "vendor_name": "New Block D.O.O.",
+    "cost_usd": 56.0,
+    "cost_original": "$56",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 361,
+    "vendor_name": "Cayman Islands Government",
+    "cost_usd": 56.0,
+    "cost_original": "$56",
+    "department": "G&A",
+    "description": "Government fees and registrations",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 362,
+    "vendor_name": "Officeworks",
+    "cost_usd": 56.0,
+    "cost_original": "$56",
+    "department": "G&A",
+    "description": "Office supplies",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 363,
+    "vendor_name": "Click Send Pty Ltd",
+    "cost_usd": 55.0,
+    "cost_original": "$55",
+    "department": "IT & Security",
+    "description": "SMS and communication services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 364,
+    "vendor_name": "Kall Kwik Centre 565",
+    "cost_usd": 55.0,
+    "cost_original": "$55",
+    "department": "G&A",
+    "description": "Printing services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 365,
+    "vendor_name": "Shilton Hospitality Llp",
+    "cost_usd": 55.0,
+    "cost_original": "$55",
+    "department": "Travel & Expenses",
+    "description": "Hotel and accommodation",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 366,
+    "vendor_name": "Axosoft Gitkraken",
+    "cost_usd": 54.0,
+    "cost_original": "$54",
+    "department": "Engineering",
+    "description": "Git client and development tools",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 367,
+    "vendor_name": "Istra Wine",
+    "cost_usd": 53.0,
+    "cost_original": "$53",
+    "department": "G&A",
+    "description": "Wine supplier",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 368,
+    "vendor_name": "Gophr",
+    "cost_usd": 52.0,
+    "cost_original": "$52",
+    "department": "G&A",
+    "description": "Courier services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 369,
+    "vendor_name": "Pan-Pek D.O.O.",
+    "cost_usd": 50.0,
+    "cost_original": "$50",
+    "department": "G&A",
+    "description": "Bakery products",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 370,
+    "vendor_name": "Uber *Eats",
+    "cost_usd": 50.0,
+    "cost_original": "$50",
+    "department": "Travel & Expenses",
+    "description": "Food delivery",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 371,
+    "vendor_name": "Fedex Express Uk Transportation Ltd",
+    "cost_usd": 47.0,
+    "cost_original": "$47",
+    "department": "G&A",
+    "description": "Shipping and logistics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 372,
+    "vendor_name": "Garden City D.O.O.",
+    "cost_usd": 45.0,
+    "cost_original": "$45",
+    "department": "Facilities & Real Estate",
+    "description": "Facility services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 373,
+    "vendor_name": "Livingstone",
+    "cost_usd": 41.0,
+    "cost_original": "$41",
+    "department": "Finance & Accounting",
+    "description": "Technology advisory services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 374,
+    "vendor_name": "Ekupi D.O.O.",
+    "cost_usd": 40.0,
+    "cost_original": "$40",
+    "department": "G&A",
+    "description": "Online retail",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 375,
+    "vendor_name": "Farmacia - Specijalizirana Prodavaonica D.O.O.",
+    "cost_usd": 36.0,
+    "cost_original": "$36",
+    "department": "G&A",
+    "description": "Pharmacy/health products",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 376,
+    "vendor_name": "Cupcake Central (Life Is Sweet Bakery)",
+    "cost_usd": 35.0,
+    "cost_original": "$35",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 377,
+    "vendor_name": "Post Office Ltd",
+    "cost_usd": 32.0,
+    "cost_original": "$32",
+    "department": "G&A",
+    "description": "Shipping and logistics",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 378,
+    "vendor_name": "Currys Pc World",
+    "cost_usd": 30.0,
+    "cost_original": "$30",
+    "department": "IT & Security",
+    "description": "Electronics retailer",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 379,
+    "vendor_name": "Brodomerkur D.D.",
+    "cost_usd": 29.0,
+    "cost_original": "$29",
+    "department": "G&A",
+    "description": "Hardware and supplies retailer",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 380,
+    "vendor_name": "Sport Vision D.O.O.",
+    "cost_usd": 26.0,
+    "cost_original": "$26",
+    "department": "G&A",
+    "description": "Sporting goods retailer",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 381,
+    "vendor_name": "Harissa D.O.O.",
+    "cost_usd": 21.0,
+    "cost_original": "$21",
+    "department": "G&A",
+    "description": "Food services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 382,
+    "vendor_name": "Specijalisticka Ordinacija Medicine Rada I Sporta Ina Kardos",
+    "cost_usd": 20.0,
+    "cost_original": "$20",
+    "department": "HR & People",
+    "description": "Occupational health clinic (Croatia)",
+    "recommendation": "Consolidate"
+  },
+  {
+    "row_num": 383,
+    "vendor_name": "Specijalisticka Ordinacija Medicine Rada Helena Blazic",
+    "cost_usd": 20.0,
+    "cost_original": "$20",
+    "department": "HR & People",
+    "description": "Occupational health clinic (Croatia)",
+    "recommendation": "Consolidate"
+  },
+  {
+    "row_num": 384,
+    "vendor_name": "Ustanova Za Medicinu Rada I Sporta Dr. Novacki",
+    "cost_usd": 20.0,
+    "cost_original": "$20",
+    "department": "HR & People",
+    "description": "Occupational health clinic (Croatia)",
+    "recommendation": "Consolidate"
+  },
+  {
+    "row_num": 385,
+    "vendor_name": "M&S Simply Food",
+    "cost_usd": 19.0,
+    "cost_original": "$19",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 386,
+    "vendor_name": "Bakemono Bakers Melbourne",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  },
+  {
+    "row_num": 387,
+    "vendor_name": "Coles",
+    "cost_usd": 18.0,
+    "cost_original": "$18",
+    "department": "G&A",
+    "description": "Food and catering services",
+    "recommendation": "Optimize"
+  }
+]

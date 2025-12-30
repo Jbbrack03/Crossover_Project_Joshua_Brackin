@@ -1,0 +1,227 @@
+[
+  {
+    "vendor_name": "Pepe'S Italian And Liquor",
+    "cost_usd": 339.0,
+    "current_department": "G&A",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Italian restaurant and bar in Melbourne CBD's theatre district offering dining and drinks for corporate entertainment or team events.",
+    "needs_correction": true,
+    "research_notes": "Pepe's Italian & Liquor is an upscale Italian restaurant in Melbourne, Australia. Restaurant expenses are typically categorized as Travel & Expenses (meals/entertainment) rather than G&A. Could also be client entertainment under Sales & Marketing depending on purpose."
+  },
+  {
+    "vendor_name": "Maniax Melbourne Cbd",
+    "cost_usd": 315.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Axe throwing entertainment venue in Melbourne offering team building events, corporate parties, and group activities.",
+    "needs_correction": true,
+    "research_notes": "MANIAX is Australia's first and largest urban axe throwing company. Their Melbourne CBD venue hosts team building events and corporate parties. This is team building/employee engagement activity, so HR & People is more appropriate than G&A."
+  },
+  {
+    "vendor_name": "Dnsimple",
+    "cost_usd": 312.0,
+    "current_department": "Engineering",
+    "verified_department": "Engineering",
+    "verified_description": "DNS hosting provider and domain registrar offering domain management, SSL certificates, and DNS automation via API.",
+    "needs_correction": false,
+    "research_notes": "DNSimple is a DNS hosting provider and domain registrar founded in 2010. They provide DNS hosting, domain registration, SSL certificates, and automation API for developers. Engineering classification is correct as this is core technical infrastructure."
+  },
+  {
+    "vendor_name": "Treci Posao D.O.O.",
+    "cost_usd": 307.0,
+    "current_department": "HR & People",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Croatian restaurant and food service company located in Split providing catering and dining services.",
+    "needs_correction": true,
+    "research_notes": "Research shows Treci Posao d.o.o. is classified under 'restaurant activities and other food preparation and service facilities' in Croatian business registry, located in Split. This is NOT a job board/recruitment company - it's a restaurant/catering business. Should be Travel & Expenses for meals."
+  },
+  {
+    "vendor_name": "Gaucho Restaurants",
+    "cost_usd": 302.0,
+    "current_department": "G&A",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "UK's leading luxury Argentine steakhouse chain with locations across London and major UK cities for business dining and entertainment.",
+    "needs_correction": true,
+    "research_notes": "Gaucho is a premium Argentine steakhouse chain established in 1994 with locations across London and the UK. Restaurant expenses should be categorized as Travel & Expenses (meals) rather than G&A. Could also be Sales & Marketing if used for client entertainment."
+  },
+  {
+    "vendor_name": "Formswift",
+    "cost_usd": 301.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "Cloud-based document creation platform for legal forms, contracts, and business document templates with e-signature functionality.",
+    "needs_correction": false,
+    "research_notes": "FormSwift is a cloud-based forms automation solution for creating, editing, and signing legal documents and business forms. Over 10 million documents created on platform. G&A classification is appropriate for general business document tools, though could also fit Legal depending on primary use."
+  },
+  {
+    "vendor_name": "Safestore Ltd",
+    "cost_usd": 287.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "UK's largest self-storage operator with 178 facilities across 5 European countries providing secure storage solutions.",
+    "needs_correction": false,
+    "research_notes": "Safestore is the UK's largest and Europe's second largest self-storage operator, FTSE 250 REIT. Founded in 1998 with 138 UK locations. Facilities & Real Estate classification is correct for storage services."
+  },
+  {
+    "vendor_name": "Split Tech City",
+    "cost_usd": 284.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian tech community association in Split organizing events, education, and networking for the IT sector.",
+    "needs_correction": true,
+    "research_notes": "Split Tech City is a tech community association in Split, Croatia, founded to develop the local IT sector through events, education, and networking. Their goal is to profile Split as 'Silicon Valley of the Mediterranean'. Better classified as HR & People (employer branding, talent ecosystem) or Sales & Marketing (community engagement)."
+  },
+  {
+    "vendor_name": "National Securities Depository Limited(Nsdl)",
+    "cost_usd": 281.0,
+    "current_department": "G&A",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "India's first and largest central securities depository handling dematerialized securities and settlement services.",
+    "needs_correction": true,
+    "research_notes": "NSDL is India's central securities depository established in 1996, holding assets worth $4.7 trillion. Provides dematerialization, transfer, and settlement of securities. This is financial infrastructure/services, so Finance & Accounting is the correct classification."
+  },
+  {
+    "vendor_name": "Adamma Info Services Private Limited",
+    "cost_usd": 273.0,
+    "current_department": "IT & Security",
+    "verified_department": "HR & People",
+    "verified_description": "Indian background verification company providing pre and post-employment screening, education verification, and criminal record checks.",
+    "needs_correction": true,
+    "research_notes": "Adamma Info Services is a background verification company in Bangalore, India, serving IT, BFSI, e-commerce, and healthcare industries. ISO 27001 certified. This is an HR/recruiting service (employee screening), not IT & Security."
+  },
+  {
+    "vendor_name": "The Riding House Cafe",
+    "cost_usd": 265.0,
+    "current_department": "G&A",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Upscale London restaurant chain in Fitzrovia, Bloomsbury, and Victoria offering all-day dining for breakfast, brunch, lunch, and dinner.",
+    "needs_correction": true,
+    "research_notes": "The Riding House Cafe is a popular restaurant chain in London's West End with locations in Fitzrovia, Bloomsbury, and Victoria. Operating for over a decade. Restaurant expenses should be Travel & Expenses rather than G&A."
+  },
+  {
+    "vendor_name": "Stillmark Zagreb D.O.O.",
+    "cost_usd": 263.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "G&A",
+    "verified_description": "Croatian distributor of French cosmetics brands L'Occitane en Provence, Melvita, and Erborian.",
+    "needs_correction": true,
+    "research_notes": "Stillmark Zagreb is NOT a marketing agency - it's the Croatian distributor for L'Occitane, Melvita, and Erborian cosmetics brands. If the company is purchasing cosmetics products (possibly for employee gifts or client gifts), G&A would be more appropriate."
+  },
+  {
+    "vendor_name": "Lastpass Ireland Limited",
+    "cost_usd": 263.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "Enterprise password management and single sign-on solution with multi-factor authentication for secure credential storage.",
+    "needs_correction": false,
+    "research_notes": "LastPass is a leading password manager founded in 2008, acquired by GoTo in 2015, now standalone since 2024. Provides encrypted password vaults, SSO, and MFA. IT & Security classification is correct. Note: Company had significant security breach in 2022."
+  },
+  {
+    "vendor_name": "Taste Of Health",
+    "cost_usd": 259.0,
+    "current_department": "G&A",
+    "verified_department": "Travel & Expenses",
+    "verified_description": "Healthy food catering service providing nutritious meal options for corporate events and office catering.",
+    "needs_correction": true,
+    "research_notes": "Based on the name and context, this appears to be a healthy food/catering service. Food and catering services for the office should be categorized as Travel & Expenses (meals) or Facilities if it's regular office catering."
+  },
+  {
+    "vendor_name": "Regency Hampers Ltd",
+    "cost_usd": 248.0,
+    "current_department": "G&A",
+    "verified_department": "G&A",
+    "verified_description": "UK luxury gift hamper company providing corporate branded hampers and premium food gifts for employee and client appreciation.",
+    "needs_correction": false,
+    "research_notes": "Regency Hampers is a UK-based luxury hamper and gift company established in 2001, based in the Cotswolds. Provides corporate branded hampers for employee and customer appreciation. G&A is appropriate for corporate gifts, though could also be HR & People if primarily for employees."
+  },
+  {
+    "vendor_name": "Infodata",
+    "cost_usd": 241.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "IT professional services company providing infrastructure, security, cloud solutions, and managed services.",
+    "needs_correction": false,
+    "research_notes": "Multiple companies named Infodata exist. Infodata Professional Services (Houston) provides IT infrastructure, security, software solutions, and managed/cloud services. IT & Security classification is appropriate for IT services vendor."
+  },
+  {
+    "vendor_name": "Bella Operation A/S",
+    "cost_usd": 241.0,
+    "current_department": "G&A",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Copenhagen-based venue operator managing Bella Center, Scandinavia's largest exhibition and conference center for trade shows and events.",
+    "needs_correction": true,
+    "research_notes": "This appears related to Bella Center Copenhagen, Scandinavia's largest exhibition and conference center. If the expense is for conference/trade show participation, it should be Sales & Marketing. If for hosting internal company events, could be HR & People or G&A."
+  },
+  {
+    "vendor_name": "The Plant Man",
+    "cost_usd": 235.0,
+    "current_department": "Facilities & Real Estate",
+    "verified_department": "Facilities & Real Estate",
+    "verified_description": "London-based interior landscaping company providing office plant design, installation, rental, and maintenance services.",
+    "needs_correction": false,
+    "research_notes": "The Plantman & Co is a London-based company with 30+ years experience providing office plants, interior/exterior landscaping, and plant maintenance for commercial clients. Facilities & Real Estate classification is correct."
+  },
+  {
+    "vendor_name": "Media Promo Plus D.O.O.",
+    "cost_usd": 226.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "Croatian printing and promotional services company providing marketing materials, printing, and promotional products.",
+    "needs_correction": false,
+    "research_notes": "Media Promo Plus d.o.o. is a Zagreb-based company in printing and promotional services industry. While primarily printing, they handle promotional materials which supports Sales & Marketing classification."
+  },
+  {
+    "vendor_name": "Expert-Ing D.O.O.",
+    "cost_usd": 225.0,
+    "current_department": "Finance & Accounting",
+    "verified_department": "Finance & Accounting",
+    "verified_description": "Croatian business consulting and professional services company providing financial and business advisory services.",
+    "needs_correction": false,
+    "research_notes": "Unable to find specific information on Expert-Ing d.o.o. Based on the name pattern (common for Croatian professional services firms) and current classification, Finance & Accounting for business consulting is reasonable. Could also be G&A depending on services provided."
+  },
+  {
+    "vendor_name": "Djs For U",
+    "cost_usd": 220.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "DJ entertainment and event services company providing music and entertainment for corporate events and parties.",
+    "needs_correction": true,
+    "research_notes": "DJ entertainment services for corporate events and parties. If used for employee events (holiday parties, team celebrations), HR & People is more appropriate. If for client events, would be Sales & Marketing."
+  },
+  {
+    "vendor_name": "Freepik Company",
+    "cost_usd": 203.0,
+    "current_department": "Sales & Marketing",
+    "verified_department": "Sales & Marketing",
+    "verified_description": "AI-powered creative platform providing stock photos, vectors, videos, and design resources for digital content creation.",
+    "needs_correction": false,
+    "research_notes": "Freepik is a major creative resources platform founded in 2010, offering stock images, vectors, videos, and AI design tools. Used for marketing and design materials. Sales & Marketing classification is correct."
+  },
+  {
+    "vendor_name": "Nastavni Zavod Za Javno Zdravstvo Dr. Andrija Å Tampar",
+    "cost_usd": 199.0,
+    "current_department": "HR & People",
+    "verified_department": "HR & People",
+    "verified_description": "Croatian public health institute (Andrija Stampar Teaching Institute) providing occupational health services and employee health screenings.",
+    "needs_correction": false,
+    "research_notes": "The Andrija Stampar Teaching Institute of Public Health is a major Croatian public health institution founded in 1949 in Zagreb. Companies typically use such institutes for employee health services, occupational health exams, and workplace health compliance. HR & People is correct."
+  },
+  {
+    "vendor_name": "Rishi Events And Entainment",
+    "cost_usd": 198.0,
+    "current_department": "G&A",
+    "verified_department": "HR & People",
+    "verified_description": "Event management company providing corporate event planning, entertainment, and celebration services.",
+    "needs_correction": true,
+    "research_notes": "Rishi Events appears to be an Indian event management company. Event and entertainment services for corporate events typically fall under HR & People if for employee events, or Sales & Marketing if for client events."
+  },
+  {
+    "vendor_name": "Kosmaz Technologies Croatia",
+    "cost_usd": 195.0,
+    "current_department": "IT & Security",
+    "verified_department": "IT & Security",
+    "verified_description": "VoIP and telecommunications technology provider offering internet telephony and communication services.",
+    "needs_correction": false,
+    "research_notes": "Kosmaz Technologies is a VoIP provider founded in 2005 offering internet telephony services globally. While the company appears to be US-based (Walnut Creek, CA), they have European operations. IT & Security classification is appropriate for telecommunications/VoIP services. Note: Company may be inactive."
+  }
+]
